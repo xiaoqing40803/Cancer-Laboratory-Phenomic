@@ -1,0 +1,81 @@
+dataset,variable,class,type,n_missing,n_unique,description
+effect_preservation,Domain,character,character,0,6,Host-system module/domain label.
+effect_preservation,Cancer_group,character,character,0,14,Merged cancer group label.
+effect_preservation,n_target,integer,integer,0,49,Number of target-cancer patients used in the aggregate model estimate.
+effect_preservation,n_other,integer,integer,0,76,Number of non-target comparison patients in the domain-specific model.
+effect_preservation,n_total_domain,integer,integer,0,6,Total patients in the domain-specific model.
+effect_preservation,unadjusted_effect,numeric,double,0,84,Cancer-module effect estimated without treatment adjustment.
+effect_preservation,unadjusted_se,numeric,double,0,84,Standard error of unadjusted effect.
+effect_preservation,unadjusted_p,numeric,double,0,84,P-value of unadjusted effect.
+effect_preservation,adjusted_effect,numeric,double,0,84,Cancer-module effect estimated after treatment/demographic adjustment.
+effect_preservation,adjusted_se,numeric,double,0,84,Standard error of adjusted effect.
+effect_preservation,adjusted_p,numeric,double,0,84,P-value of adjusted effect.
+effect_preservation,unadjusted_abs,numeric,double,0,84,
+effect_preservation,adjusted_abs,numeric,double,0,84,
+effect_preservation,signed_shift,numeric,double,0,84,Adjusted effect minus unadjusted effect.
+effect_preservation,abs_shift,numeric,double,0,84,Absolute shift after adjustment.
+effect_preservation,attenuation_ratio,numeric,double,0,84,Absolute adjusted effect divided by absolute unadjusted effect.
+effect_preservation,direction_preserved,logical,logical,0,2,Whether effect direction was preserved after adjustment.
+domain_preservation,Domain,character,character,0,6,Host-system module/domain label.
+domain_preservation,n_cancer_groups,integer,integer,0,1,
+domain_preservation,spearman_rho,numeric,double,0,5,Spearman correlation between unadjusted and adjusted effects.
+domain_preservation,pearson_r,numeric,double,0,6,Pearson correlation between unadjusted and adjusted effects.
+domain_preservation,mean_abs_shift,numeric,double,0,6,Mean absolute adjustment shift.
+domain_preservation,median_abs_shift,numeric,double,0,6,Median absolute adjustment shift.
+domain_preservation,mean_attenuation_ratio,numeric,double,0,6,
+domain_preservation,direction_preservation_rate,numeric,double,0,4,Fraction of effects preserving direction after adjustment.
+cancer_preservation,Cancer_group,character,character,0,14,Merged cancer group label.
+cancer_preservation,n_domains,integer,integer,0,1,
+cancer_preservation,spearman_rho,numeric,double,0,4,Spearman correlation between unadjusted and adjusted effects.
+cancer_preservation,pearson_r,numeric,double,0,14,Pearson correlation between unadjusted and adjusted effects.
+cancer_preservation,mean_abs_shift,numeric,double,0,14,Mean absolute adjustment shift.
+cancer_preservation,median_abs_shift,numeric,double,0,14,Median absolute adjustment shift.
+cancer_preservation,mean_attenuation_ratio,numeric,double,0,14,
+cancer_preservation,direction_preservation_rate,numeric,double,0,3,Fraction of effects preserving direction after adjustment.
+top_shift,Domain,character,character,0,4,Host-system module/domain label.
+top_shift,Cancer_group,character,character,0,8,Merged cancer group label.
+top_shift,n_target,integer,integer,0,14,Number of target-cancer patients used in the aggregate model estimate.
+top_shift,n_other,integer,integer,0,18,Number of non-target comparison patients in the domain-specific model.
+top_shift,n_total_domain,integer,integer,0,4,Total patients in the domain-specific model.
+top_shift,unadjusted_effect,numeric,double,0,18,Cancer-module effect estimated without treatment adjustment.
+top_shift,unadjusted_se,numeric,double,0,18,Standard error of unadjusted effect.
+top_shift,unadjusted_p,numeric,double,0,18,P-value of unadjusted effect.
+top_shift,adjusted_effect,numeric,double,0,18,Cancer-module effect estimated after treatment/demographic adjustment.
+top_shift,adjusted_se,numeric,double,0,18,Standard error of adjusted effect.
+top_shift,adjusted_p,numeric,double,0,18,P-value of adjusted effect.
+top_shift,unadjusted_abs,numeric,double,0,18,
+top_shift,adjusted_abs,numeric,double,0,18,
+top_shift,signed_shift,numeric,double,0,18,Adjusted effect minus unadjusted effect.
+top_shift,abs_shift,numeric,double,0,18,Absolute shift after adjustment.
+top_shift,attenuation_ratio,numeric,double,0,18,Absolute adjusted effect divided by absolute unadjusted effect.
+top_shift,direction_preserved,logical,logical,0,2,Whether effect direction was preserved after adjustment.
+top_shift,pair_label,character,character,0,18,Cancer-module pair label for plotting.
+top_shift_long,pair_label,character,character,0,18,Cancer-module pair label for plotting.
+top_shift_long,Cancer_group,character,character,0,8,Merged cancer group label.
+top_shift_long,Domain,character,character,0,4,Host-system module/domain label.
+top_shift_long,signed_shift,numeric,double,0,18,Adjusted effect minus unadjusted effect.
+top_shift_long,abs_shift,numeric,double,0,18,Absolute shift after adjustment.
+top_shift_long,effect_type,character,character,0,2,Unadjusted or treatment-adjusted effect type.
+top_shift_long,effect_value,numeric,double,0,36,Effect value used for paired plotting.
+label_points,Domain,character,character,0,3,Host-system module/domain label.
+label_points,Cancer_group,character,character,0,3,Merged cancer group label.
+label_points,n_target,integer,integer,0,4,Number of target-cancer patients used in the aggregate model estimate.
+label_points,n_other,integer,integer,0,4,Number of non-target comparison patients in the domain-specific model.
+label_points,n_total_domain,integer,integer,0,3,Total patients in the domain-specific model.
+label_points,unadjusted_effect,numeric,double,0,4,Cancer-module effect estimated without treatment adjustment.
+label_points,unadjusted_se,numeric,double,0,4,Standard error of unadjusted effect.
+label_points,unadjusted_p,numeric,double,0,4,P-value of unadjusted effect.
+label_points,adjusted_effect,numeric,double,0,4,Cancer-module effect estimated after treatment/demographic adjustment.
+label_points,adjusted_se,numeric,double,0,4,Standard error of adjusted effect.
+label_points,adjusted_p,numeric,double,0,4,P-value of adjusted effect.
+label_points,unadjusted_abs,numeric,double,0,4,
+label_points,adjusted_abs,numeric,double,0,4,
+label_points,signed_shift,numeric,double,0,4,Adjusted effect minus unadjusted effect.
+label_points,abs_shift,numeric,double,0,4,Absolute shift after adjustment.
+label_points,attenuation_ratio,numeric,double,0,4,Absolute adjusted effect divided by absolute unadjusted effect.
+label_points,direction_preserved,logical,logical,0,1,Whether effect direction was preserved after adjustment.
+analysis_pairs,Domain,character,character,0,6,Host-system module/domain label.
+analysis_pairs,Cancer_group,character,character,0,14,Merged cancer group label.
+analysis_pairs,n_patients_pair,integer,integer,0,49,Number of patients in a cancer-module analysis pair.
+global_summary,metric,character,character,0,6,Global summary metric name.
+global_summary,value,numeric,double,0,6,Global summary metric value.

@@ -1,0 +1,7 @@
+metric,value
+global_spearman,0.9811886200263238
+global_pearson,0.9918986294100531
+global_direction_preserved,0.9285714285714286
+n_effect_pairs,84
+n_domains,6
+n_cancer_groups,14

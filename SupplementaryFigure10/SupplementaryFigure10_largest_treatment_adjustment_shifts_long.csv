@@ -1,0 +1,37 @@
+pair_label,Cancer_group,Domain,signed_shift,abs_shift,effect_type,effect_value
+Gynecologic | Acute inflammation,Gynecologic,Acute inflammation,0.3950017697750354,0.3950017697750354,Unadjusted,3.6476675970259995
+Gynecologic | Acute inflammation,Gynecologic,Acute inflammation,0.3950017697750354,0.3950017697750354,Treatment-adjusted,4.042669366801035
+CNS | LDH burden,CNS,LDH burden,-0.3527418708903465,0.3527418708903465,Unadjusted,-0.8015566034533117
+CNS | LDH burden,CNS,LDH burden,-0.3527418708903465,0.3527418708903465,Treatment-adjusted,-1.1542984743436582
+Gynecologic | Hematopoietic impairment,Gynecologic,Hematopoietic impairment,-0.2045008358182687,0.2045008358182687,Unadjusted,0.34176460704056744
+Gynecologic | Hematopoietic impairment,Gynecologic,Hematopoietic impairment,-0.2045008358182687,0.2045008358182687,Treatment-adjusted,0.13726377122229874
+Breast | LDH burden,Breast,LDH burden,-0.1905108631516314,0.1905108631516314,Unadjusted,-0.10075198041169299
+Breast | LDH burden,Breast,LDH burden,-0.1905108631516314,0.1905108631516314,Treatment-adjusted,-0.2912628435633244
+Breast | Hematopoietic impairment,Breast,Hematopoietic impairment,-0.1709369282905338,0.1709369282905338,Unadjusted,-0.07359908962272457
+Breast | Hematopoietic impairment,Breast,Hematopoietic impairment,-0.1709369282905338,0.1709369282905338,Treatment-adjusted,-0.24453601791325838
+Breast | Nutritional depletion,Breast,Nutritional depletion,0.14627999378712353,0.14627999378712353,Unadjusted,-0.6790765589799986
+Breast | Nutritional depletion,Breast,Nutritional depletion,0.14627999378712353,0.14627999378712353,Treatment-adjusted,-0.5327965651928751
+Gynecologic | LDH burden,Gynecologic,LDH burden,-0.1458510480759977,0.1458510480759977,Unadjusted,-0.6055445633128801
+Gynecologic | LDH burden,Gynecologic,LDH burden,-0.1458510480759977,0.1458510480759977,Treatment-adjusted,-0.7513956113888778
+Gynecologic | Nutritional depletion,Gynecologic,Nutritional depletion,0.13778017792722314,0.13778017792722314,Unadjusted,0.0655357749712931
+Gynecologic | Nutritional depletion,Gynecologic,Nutritional depletion,0.13778017792722314,0.13778017792722314,Treatment-adjusted,0.20331595289851623
+Sarcoma/Bone | LDH burden,Sarcoma/Bone,LDH burden,-0.1328729755629019,0.1328729755629019,Unadjusted,-0.456283325173124
+Sarcoma/Bone | LDH burden,Sarcoma/Bone,LDH burden,-0.1328729755629019,0.1328729755629019,Treatment-adjusted,-0.5891563007360259
+Genitourinary | Acute inflammation,Genitourinary,Acute inflammation,0.12099174950795438,0.12099174950795438,Unadjusted,-0.1736226002933624
+Genitourinary | Acute inflammation,Genitourinary,Acute inflammation,0.12099174950795438,0.12099174950795438,Treatment-adjusted,-0.05263085078540803
+Thoracic non-lung | Acute inflammation,Thoracic non-lung,Acute inflammation,-0.12064687168148658,0.12064687168148658,Unadjusted,-0.31306252684648894
+Thoracic non-lung | Acute inflammation,Thoracic non-lung,Acute inflammation,-0.12064687168148658,0.12064687168148658,Treatment-adjusted,-0.4337093985279755
+Hematologic | Acute inflammation,Hematologic,Acute inflammation,-0.11327821363648716,0.11327821363648716,Unadjusted,-0.46221794093579105
+Hematologic | Acute inflammation,Hematologic,Acute inflammation,-0.11327821363648716,0.11327821363648716,Treatment-adjusted,-0.5754961545722782
+Thoracic non-lung | Hematopoietic impairment,Thoracic non-lung,Hematopoietic impairment,0.11003016036920081,0.11003016036920081,Unadjusted,-0.0048725441410182825
+Thoracic non-lung | Hematopoietic impairment,Thoracic non-lung,Hematopoietic impairment,0.11003016036920081,0.11003016036920081,Treatment-adjusted,0.10515761622818252
+Esophageal | LDH burden,Esophageal,LDH burden,0.09652008901657994,0.09652008901657994,Unadjusted,-0.6787561664267897
+Esophageal | LDH burden,Esophageal,LDH burden,0.09652008901657994,0.09652008901657994,Treatment-adjusted,-0.5822360774102098
+Hematologic | LDH burden,Hematologic,LDH burden,0.09616522366650138,0.09616522366650138,Unadjusted,0.26493373433224165
+Hematologic | LDH burden,Hematologic,LDH burden,0.09616522366650138,0.09616522366650138,Treatment-adjusted,0.36109895799874303
+Breast | Acute inflammation,Breast,Acute inflammation,-0.09306232681312765,0.09306232681312765,Unadjusted,-1.4276212650539302
+Breast | Acute inflammation,Breast,Acute inflammation,-0.09306232681312765,0.09306232681312765,Treatment-adjusted,-1.5206835918670578
+Thoracic non-lung | LDH burden,Thoracic non-lung,LDH burden,-0.09113923980138422,0.09113923980138422,Unadjusted,0.4937017720183809
+Thoracic non-lung | LDH burden,Thoracic non-lung,LDH burden,-0.09113923980138422,0.09113923980138422,Treatment-adjusted,0.40256253221699667
+Genitourinary | Nutritional depletion,Genitourinary,Nutritional depletion,-0.0874540271295268,0.0874540271295268,Unadjusted,0.16994696525569167
+Genitourinary | Nutritional depletion,Genitourinary,Nutritional depletion,-0.0874540271295268,0.0874540271295268,Treatment-adjusted,0.08249293812616487

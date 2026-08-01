@@ -1,0 +1,85 @@
+Domain,Cancer_group,n_patients_pair
+Acute inflammation,Breast,8
+Acute inflammation,CNS,9
+Acute inflammation,Colorectal/Intestinal,54
+Acute inflammation,Esophageal,48
+Acute inflammation,Gastric/Cardia,28
+Acute inflammation,Genitourinary,27
+Acute inflammation,Gynecologic,13
+Acute inflammation,Head and neck,32
+Acute inflammation,Hematologic,5
+Acute inflammation,Hepatobiliary,70
+Acute inflammation,Lung,200
+Acute inflammation,Pancreatic,15
+Acute inflammation,Sarcoma/Bone,22
+Acute inflammation,Thoracic non-lung,9
+CBC inflammation,Breast,20
+CBC inflammation,CNS,13
+CBC inflammation,Colorectal/Intestinal,108
+CBC inflammation,Esophageal,99
+CBC inflammation,Gastric/Cardia,73
+CBC inflammation,Genitourinary,58
+CBC inflammation,Gynecologic,34
+CBC inflammation,Head and neck,62
+CBC inflammation,Hematologic,10
+CBC inflammation,Hepatobiliary,120
+CBC inflammation,Lung,300
+CBC inflammation,Pancreatic,38
+CBC inflammation,Sarcoma/Bone,34
+CBC inflammation,Thoracic non-lung,14
+Coagulation burden,Breast,19
+Coagulation burden,CNS,10
+Coagulation burden,Colorectal/Intestinal,84
+Coagulation burden,Esophageal,82
+Coagulation burden,Gastric/Cardia,59
+Coagulation burden,Genitourinary,50
+Coagulation burden,Gynecologic,24
+Coagulation burden,Head and neck,49
+Coagulation burden,Hematologic,9
+Coagulation burden,Hepatobiliary,115
+Coagulation burden,Lung,258
+Coagulation burden,Pancreatic,32
+Coagulation burden,Sarcoma/Bone,27
+Coagulation burden,Thoracic non-lung,12
+Hematopoietic impairment,Breast,20
+Hematopoietic impairment,CNS,13
+Hematopoietic impairment,Colorectal/Intestinal,108
+Hematopoietic impairment,Esophageal,99
+Hematopoietic impairment,Gastric/Cardia,73
+Hematopoietic impairment,Genitourinary,58
+Hematopoietic impairment,Gynecologic,34
+Hematopoietic impairment,Head and neck,62
+Hematopoietic impairment,Hematologic,10
+Hematopoietic impairment,Hepatobiliary,120
+Hematopoietic impairment,Lung,301
+Hematopoietic impairment,Pancreatic,38
+Hematopoietic impairment,Sarcoma/Bone,34
+Hematopoietic impairment,Thoracic non-lung,14
+LDH burden,Breast,7
+LDH burden,CNS,6
+LDH burden,Colorectal/Intestinal,40
+LDH burden,Esophageal,73
+LDH burden,Gastric/Cardia,37
+LDH burden,Genitourinary,38
+LDH burden,Gynecologic,14
+LDH burden,Head and neck,42
+LDH burden,Hematologic,9
+LDH burden,Hepatobiliary,55
+LDH burden,Lung,218
+LDH burden,Pancreatic,14
+LDH burden,Sarcoma/Bone,20
+LDH burden,Thoracic non-lung,8
+Nutritional depletion,Breast,19
+Nutritional depletion,CNS,13
+Nutritional depletion,Colorectal/Intestinal,105
+Nutritional depletion,Esophageal,96
+Nutritional depletion,Gastric/Cardia,71
+Nutritional depletion,Genitourinary,56
+Nutritional depletion,Gynecologic,30
+Nutritional depletion,Head and neck,62
+Nutritional depletion,Hematologic,10
+Nutritional depletion,Hepatobiliary,120
+Nutritional depletion,Lung,287
+Nutritional depletion,Pancreatic,37
+Nutritional depletion,Sarcoma/Bone,34
+Nutritional depletion,Thoracic non-lung,14

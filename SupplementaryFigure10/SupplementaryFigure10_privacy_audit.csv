@@ -1,0 +1,9 @@
+dataset,n_rows,n_cols,flagged_columns,privacy_audit_pass
+effect_preservation,84,17,,TRUE
+domain_preservation,6,8,,TRUE
+cancer_preservation,14,8,,TRUE
+top_shift,18,18,,TRUE
+top_shift_long,36,7,,TRUE
+label_points,4,17,,TRUE
+analysis_pairs,84,3,,TRUE
+global_summary,6,2,,TRUE
