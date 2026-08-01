@@ -1,0 +1,34 @@
+dataset,variable,class,type,n_missing,n_unique,description
+patient_embedding_plot,row_index,integer,integer,0,2414,De-identified row index for plotting; not a patient identifier.
+patient_embedding_plot,Primary_cancer_group,character,character,0,15,Merged cancer group label.
+patient_embedding_plot,Cancer_group_plot,character,character,0,11,Cancer group used for plotting after collapsing rare groups.
+patient_embedding_plot,n_domains_available,integer,integer,0,9,Number of host-system domains available for the patient.
+patient_embedding_plot,vulnerability_burden,numeric,double,0,1130,Mean host-system vulnerability burden used for color scale.
+patient_embedding_plot,vulnerability_burden_z,numeric,double,0,1130,Standardized vulnerability burden.
+patient_embedding_plot,vulnerability_burden_group,character,character,0,4,Quartile group of vulnerability burden.
+patient_embedding_plot,UMAP1,numeric,double,0,1130,UMAP coordinate 1.
+patient_embedding_plot,UMAP2,numeric,double,0,1130,UMAP coordinate 2.
+patient_embedding_plot,PC1,numeric,double,0,1130,PCA coordinate 1.
+patient_embedding_plot,PC2,numeric,double,0,1130,PCA coordinate 2.
+patient_embedding_plot,Treatment_exposure,character,character,0,1,Treatment exposure availability category used for audit only.
+patient_embedding_plot,Domain_coverage_label,character,character,0,9,Text label of available domain count.
+pca_loadings,Domain,character,character,0,12,Host-system domain.
+pca_loadings,PC1_loading,numeric,double,0,12,PCA loading on PC1.
+pca_loadings,PC2_loading,numeric,double,0,12,PCA loading on PC2.
+pca_loadings,Domain_label,character,character,0,12,Display label for host-system domain.
+pca_loadings,Domain_label_wrap,character,character,0,12,Wrapped display label.
+pca_loadings,loading_strength,numeric,double,0,12,Euclidean loading strength in PC1-PC2 space.
+pca_loadings_plot,Domain,character,character,0,12,Host-system domain.
+pca_loadings_plot,PC1_loading,numeric,double,0,12,PCA loading on PC1.
+pca_loadings_plot,PC2_loading,numeric,double,0,12,PCA loading on PC2.
+pca_loadings_plot,Domain_label,character,character,0,12,Display label for host-system domain.
+pca_loadings_plot,Domain_label_wrap,character,character,0,12,Wrapped display label.
+pca_loadings_plot,loading_strength,numeric,double,0,12,Euclidean loading strength in PC1-PC2 space.
+pca_loadings_plot,xend,numeric,double,0,12,Arrow endpoint x-coordinate for PCA loading plot.
+pca_loadings_plot,yend,numeric,double,0,12,Arrow endpoint y-coordinate for PCA loading plot.
+pca_loadings_plot,label_domain,logical,logical,0,2,Whether the domain is labelled in panel D.
+treatment_availability,Treatment_exposure,character,character,0,1,Treatment exposure availability category used for audit only.
+treatment_availability,n,integer,integer,0,1,Count.
+treatment_availability,proportion,numeric,double,0,1,Proportion.
+cancer_group_counts,Primary_cancer_group,character,character,0,15,Merged cancer group label.
+cancer_group_counts,n,integer,integer,0,15,Count.
