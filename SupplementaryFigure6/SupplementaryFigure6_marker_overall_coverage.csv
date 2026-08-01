@@ -1,0 +1,41 @@
+Marker_clean,Domain,n_patients_with_marker,overall_coverage
+ALP,Cholestatic / biliary,1035,0.9782608695652174
+ALT,Liver injury,1035,0.9782608695652174
+APTT,Coagulation,872,0.8241965973534972
+AST,Liver injury,1040,0.9829867674858223
+Albumin,Nutrition / protein,1012,0.9565217391304348
+BUN,Renal / metabolic,1031,0.9744801512287334
+CRP,Inflammation,481,0.4546313799621928
+Calcium,Electrolyte,997,0.94234404536862
+Chloride,Electrolyte,1014,0.9584120982986768
+Creatinine,Renal / metabolic,1031,0.9744801512287334
+D-dimer,Coagulation,790,0.7466918714555766
+Direct bilirubin,Bilirubin,1032,0.9754253308128544
+FDP,Coagulation,781,0.7381852551984878
+Fibrinogen,Coagulation,872,0.8241965973534972
+GGT,Cholestatic / biliary,1035,0.9782608695652174
+Hematocrit,Hematopoietic,1046,0.9886578449905482
+Hemoglobin,Hematopoietic,1045,0.9877126654064272
+IL-6,Inflammation,245,0.23156899810964082
+INR,Coagulation,872,0.8241965973534972
+Indirect bilirubin,Bilirubin,331,0.31285444234404536
+LDH,Tissue injury / LDH,599,0.5661625708884688
+Lymphocyte %,CBC / immune,1045,0.9877126654064272
+Lymphocyte absolute,CBC / immune,1045,0.9877126654064272
+MPV,Platelet,1043,0.9858223062381852
+Monocyte %,CBC / immune,1045,0.9877126654064272
+Monocyte absolute,CBC / immune,1045,0.9877126654064272
+Neutrophil %,CBC / immune,1045,0.9877126654064272
+Neutrophil absolute,CBC / immune,1045,0.9877126654064272
+PDW,Platelet,1043,0.9858223062381852
+PT,Coagulation,872,0.8241965973534972
+Platelet,Platelet,1045,0.9877126654064272
+Plateletcrit,Platelet,1043,0.9858223062381852
+Potassium,Electrolyte,997,0.94234404536862
+Prealbumin,Nutrition / protein,643,0.6077504725897921
+Procalcitonin,Inflammation,341,0.3223062381852552
+RBC,Hematopoietic,1045,0.9877126654064272
+Sodium,Electrolyte,1014,0.9584120982986768
+Total bilirubin,Bilirubin,1032,0.9754253308128544
+Uric acid,Renal / metabolic,1029,0.9725897920604915
+WBC,CBC / immune,1045,0.9877126654064272

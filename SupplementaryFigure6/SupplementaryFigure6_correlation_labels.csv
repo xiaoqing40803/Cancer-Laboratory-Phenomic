@@ -1,0 +1,6 @@
+panel,label
+B,Spearman rho = 0.99
+C,Spearman rho = 0.98
+D,Spearman rho = 0.98
+F_marker_availability,Spearman rho = -0.43
+F_records_per_marker,Spearman rho = -0.41
