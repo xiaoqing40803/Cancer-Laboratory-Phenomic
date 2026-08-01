@@ -1,0 +1,10 @@
+item,value
+n_marker_summary_rows,32
+n_bubble_rows,480
+n_cancer_burden_rows,15
+n_sparse_marker_panel_rows,12
+n_sparse_vs_full_patients,1129
+n_cancer_rank_long_rows,30
+n_cancer_groups,15
+n_markers_main,32
+n_domains,12

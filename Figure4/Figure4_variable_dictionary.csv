@@ -1,0 +1,51 @@
+dataset,variable,class,type,n_missing,n_unique,description
+marker_summary,Marker_clean,character,character,0,32,Standardized host-system laboratory marker name.
+marker_summary,Domain,character,character,0,12,Host-system domain assigned to the marker.
+marker_summary,marker_heterogeneity,numeric,double,0,32,Across-cancer-group heterogeneity of mean marker z-scores.
+marker_summary,mean_abs_group_perturbation,numeric,double,0,32,Mean absolute group-level marker perturbation.
+marker_summary,max_abs_group_perturbation,numeric,double,0,32,Maximum absolute group-level marker perturbation.
+marker_summary,n_groups_available,integer,integer,0,3,Number of cancer groups with sufficient marker data.
+marker_summary,total_patients_with_marker,integer,integer,0,19,Total patients contributing to marker across included groups.
+marker_summary,total_patients_with_marker_global,integer,integer,0,19,Global number of patients with available marker.
+marker_summary,label_marker,character,character,17,15,
+marker_summary,label_marker_v2,character,character,26,6,
+bubble_data,Primary_cancer_group,character,character,0,15,Merged cancer group label.
+bubble_data,Marker_clean,character,character,0,32,Standardized host-system laboratory marker name.
+bubble_data,Domain,character,character,0,12,Host-system domain assigned to the marker.
+bubble_data,mean_marker_z,numeric,double,0,480,Cancer-group mean marker z-score.
+bubble_data,median_marker_z,numeric,double,0,448,Cancer-group median marker z-score.
+bubble_data,sd_marker_z,numeric,double,0,480,Standard deviation of marker z-score within cancer-marker group.
+bubble_data,n_patients_marker,integer,integer,0,103,Number of patients with the marker in the cancer group.
+bubble_data,mean_records_per_patient,numeric,double,0,297,
+bubble_data,N_group_patients,integer,integer,0,14,Total patients in the cancer group within marker atlas.
+bubble_data,coverage_fraction,numeric,double,0,163,Fraction of cancer-group patients with available marker.
+bubble_data,se_marker_z,numeric,double,0,480,
+bubble_data,lower,numeric,double,0,480,
+bubble_data,upper,numeric,double,0,480,
+bubble_data,sufficient_n,logical,logical,0,2,
+bubble_data,mean_marker_z_plot,numeric,double,5,475,Mean marker z-score used for plotting after sample-size filter.
+bubble_data,strong_perturbation,logical,logical,0,2,Indicator of strong marker perturbation.
+bubble_data,Cancer_group_y,character,character,0,15,Cancer group factor/order used for y-axis plotting.
+bubble_data,coverage_fraction_plot,numeric,double,5,159,Coverage fraction used for bubble size.
+bubble_data,mean_marker_z_plot_clipped,numeric,double,5,475,Clipped plotting value for mean marker z-score.
+cancer_burden,Primary_cancer_group,character,character,0,15,Merged cancer group label.
+cancer_burden,host_system_perturbation_burden,numeric,double,0,15,Mean absolute marker perturbation burden across selected markers.
+cancer_burden,directional_shift,numeric,double,0,15,Mean signed marker perturbation across selected markers.
+cancer_burden,n_markers_available,integer,integer,0,3,Number of markers available for the burden estimate.
+cancer_burden,mean_coverage_fraction,numeric,double,0,15,Mean marker coverage fraction across selected markers.
+cancer_burden,Cancer_group_y,character,character,0,15,Cancer group factor/order used for y-axis plotting.
+sparse_marker_panel,Marker_clean,character,character,0,12,Standardized host-system laboratory marker name.
+sparse_marker_panel,coefficient,numeric,double,0,12,Sparse-panel model coefficient.
+sparse_marker_panel,abs_coefficient,numeric,double,0,12,Absolute sparse-panel model coefficient.
+sparse_marker_panel,Domain,character,character,0,8,Host-system domain assigned to the marker.
+sparse_marker_panel,patient_coverage,integer,integer,0,8,Number of patients with the selected marker.
+sparse_marker_panel,Marker_label,character,character,0,12,Display label for marker.
+sparse_vs_full_burden,Patient_ID,character,character,0,1048,Irreversible SHA-256 hashed patient identifier used only for panel E burden comparison.
+sparse_vs_full_burden,Primary_cancer_group,character,character,0,15,Merged cancer group label.
+sparse_vs_full_burden,full_marker_burden,numeric,double,0,1129,Patient-level full marker burden derived from selected host-system markers.
+sparse_vs_full_burden,n_markers_available,integer,integer,0,23,Number of markers available for the burden estimate.
+sparse_vs_full_burden,sparse_marker_burden,numeric,double,0,1129,Patient-level sparse-panel marker burden.
+sparse_vs_full_burden,n_sparse_markers_available,integer,integer,0,9,Number of selected sparse markers available for the patient.
+cancer_rank_long,Primary_cancer_group,character,character,0,15,Merged cancer group label.
+cancer_rank_long,Burden_type,character,character,0,2,Burden type: full burden or sparse-panel burden.
+cancer_rank_long,Mean_burden,numeric,double,0,30,Cancer-group mean burden used in ranking preservation panel.
