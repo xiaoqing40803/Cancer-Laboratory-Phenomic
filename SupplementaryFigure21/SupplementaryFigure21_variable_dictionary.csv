@@ -1,0 +1,53 @@
+dataset,variable,class,type,n_missing,n_unique,description
+age_correlation,Score,character,character,0,2,Vulnerability score label.
+age_correlation,rho,numeric,double,0,2,Spearman correlation coefficient.
+age_correlation,p_value,numeric,double,0,2,P-value.
+age_correlation,label,character,character,0,2,Plot annotation label.
+age_binned,Score,character,character,0,2,Vulnerability score label.
+age_binned,age_bin_start,numeric,double,0,37,Lower bound of age bin.
+age_binned,age_bin_end,numeric,double,0,37,Upper bound of age bin.
+age_binned,age_mid,numeric,double,0,37,Midpoint of age bin.
+age_binned,vulnerability_mean,numeric,double,0,73,Mean vulnerability z-score in age bin.
+age_binned,vulnerability_se,numeric,double,7,66,Standard error of vulnerability z-score in age bin.
+age_binned,vulnerability_median,numeric,double,0,73,Median vulnerability z-score in age bin.
+age_binned,n_patients,integer,integer,0,40,Number of patients in aggregate bin or group.
+age_adjusted_by_cancer,Primary_cancer_group,character,character,0,14,Cancer group.
+age_adjusted_by_cancer,N,integer,integer,0,13,Number of patients in group or model.
+age_adjusted_by_cancer,mean_resid,numeric,double,0,14,Mean age-adjusted residual vulnerability.
+age_adjusted_by_cancer,se,numeric,double,0,14,Standard error.
+km_tertile_curve,Age_adjusted_vulnerability_tertile,character,character,0,3,Age-adjusted vulnerability tertile group.
+km_tertile_curve,time,numeric,double,0,436,Survival time in months for aggregate KM curve.
+km_tertile_curve,survival,numeric,double,0,509,Kaplan-Meier survival probability.
+km_tertile_curve,n_risk,integer,integer,0,277,Number at risk at KM time point.
+km_tertile_curve,n_event,integer,integer,0,3,Number of events at KM time point.
+km_tertile_curve,n_censor,integer,integer,0,11,Number censored at KM time point.
+km_tertile_summary,Age_adjusted_vulnerability_tertile,character,character,0,3,Age-adjusted vulnerability tertile group.
+km_tertile_summary,N_patients,integer,integer,0,2,Number of patients in aggregate group.
+km_tertile_summary,Events,integer,integer,0,3,Number of events.
+age_adjusted_cox,Variable,character,character,0,4,Model predictor variable.
+age_adjusted_cox,Label,character,character,0,4,Display label.
+age_adjusted_cox,N,integer,integer,0,2,Number of patients in group or model.
+age_adjusted_cox,Events,integer,integer,0,2,Number of events.
+age_adjusted_cox,hazard_ratio,numeric,double,0,4,Hazard ratio per one standard deviation increase.
+age_adjusted_cox,conf_low,numeric,double,0,4,Lower 95% confidence interval bound.
+age_adjusted_cox,conf_high,numeric,double,0,4,Upper 95% confidence interval bound.
+age_adjusted_cox,p_value,numeric,double,0,4,P-value.
+km_2x2_curve,AgeVuln_group,character,character,0,4,Joint chronological-age and biological-vulnerability group.
+km_2x2_curve,time,numeric,double,0,436,Survival time in months for aggregate KM curve.
+km_2x2_curve,survival,numeric,double,0,522,Kaplan-Meier survival probability.
+km_2x2_curve,n_risk,integer,integer,0,241,Number at risk at KM time point.
+km_2x2_curve,n_event,integer,integer,0,3,Number of events at KM time point.
+km_2x2_curve,n_censor,integer,integer,0,9,Number censored at KM time point.
+km_2x2_summary,AgeVuln_group,character,character,0,4,Joint chronological-age and biological-vulnerability group.
+km_2x2_summary,N_patients,integer,integer,0,4,Number of patients in aggregate group.
+km_2x2_summary,Events,integer,integer,0,4,Number of events.
+aging_overlap_cox,Variable,character,character,0,2,Model predictor variable.
+aging_overlap_cox,Label,character,character,0,2,Display label.
+aging_overlap_cox,N,integer,integer,0,2,Number of patients in group or model.
+aging_overlap_cox,Events,integer,integer,0,2,Number of events.
+aging_overlap_cox,hazard_ratio,numeric,double,0,2,Hazard ratio per one standard deviation increase.
+aging_overlap_cox,conf_low,numeric,double,0,2,Lower 95% confidence interval bound.
+aging_overlap_cox,conf_high,numeric,double,0,2,Upper 95% confidence interval bound.
+aging_overlap_cox,p_value,numeric,double,0,2,P-value.
+verification,item,character,character,0,9,
+verification,verification_value,integer,integer,0,7,Aggregate verification value.

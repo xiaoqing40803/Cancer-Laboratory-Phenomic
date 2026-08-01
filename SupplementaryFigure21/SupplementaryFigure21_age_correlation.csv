@@ -1,0 +1,5 @@
+Score,rho,p_value,label
+Core vulnerability,0.11420152101967933,3.0026910834720673e-4,"rho=0.11
+P=<0.001"
+Extended vulnerability,0.058056824254293704,0.08223886928361095,"rho=0.06
+P=0.082"

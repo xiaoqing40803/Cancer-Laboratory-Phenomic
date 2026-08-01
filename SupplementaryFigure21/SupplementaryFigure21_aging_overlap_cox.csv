@@ -1,0 +1,3 @@
+Variable,Label,N,Events,hazard_ratio,conf_low,conf_high,p_value
+std_Aging_overlap_burden_proxy,Aging-overlap marker burden,1032,585,1.1772055158051038,1.0795956903255988,1.2836405692060597,2.2060966689113794e-4
+std_Core_residual_after_aging_overlap,Core residual beyond aging-overlap markers,998,562,1.0179868113475175,0.9407628144023408,1.1015498616788306,0.6578445199151088
