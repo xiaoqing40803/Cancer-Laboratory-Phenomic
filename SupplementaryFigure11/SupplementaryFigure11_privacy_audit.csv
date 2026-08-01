@@ -1,0 +1,9 @@
+dataset,n_rows,n_cols,flagged_columns,privacy_audit_pass
+marker_pair_correlations,1600,9,,TRUE
+domain_pair_associations,66,12,,TRUE
+domain_heatmap_data,144,8,,TRUE
+domain_network_nodes,12,7,,TRUE
+domain_network_edges,12,8,,TRUE
+top_domain_pairs,12,13,,TRUE
+marker_summary,40,4,,TRUE
+domain_node_summary,12,5,,TRUE

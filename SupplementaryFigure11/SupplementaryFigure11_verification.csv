@@ -1,0 +1,13 @@
+item,value
+n_marker_pair_rows,1600
+n_unique_markers,40
+n_domain_pair_rows,66
+n_domain_heatmap_rows,144
+n_network_nodes,12
+n_network_edges,12
+n_top_domain_pairs,12
+n_domains,12
+min_marker_pair_n,118
+min_domain_pair_n,396
+max_domain_spearman_rho,0.22165722454360623
+rho_edge_threshold,0.13

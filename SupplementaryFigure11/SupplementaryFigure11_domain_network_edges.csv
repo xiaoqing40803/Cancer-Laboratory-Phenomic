@@ -1,0 +1,13 @@
+from,to,weight,abs_weight,n_pair,p_adj,expected_pair,Edge_type
+Liver injury,Cholestatic / biliary,0.22165722454360623,0.22165722454360623,1113,3.916775605165489e-12,TRUE,Domain-score correlation
+Renal / metabolic,Electrolyte,0.20463088218008466,0.20463088218008466,1073,3.7132415262277853e-10,TRUE,Domain-score correlation
+Liver injury,Bilirubin,0.1720797207625732,0.1720797207625732,1109,1.6405382803751433e-7,FALSE,Domain-score correlation
+CBC / immune,Platelet,0.16295851515043308,0.16295851515043308,1123,6.17152593116702e-7,FALSE,Domain-score correlation
+CBC / immune,Electrolyte,0.1620787182084052,0.1620787182084052,1077,1.1052849853522226e-6,FALSE,Domain-score correlation
+Nutrition / protein,Electrolyte,0.1517672423518556,0.1517672423518556,1061,6.153389689156533e-6,FALSE,Domain-score correlation
+Cholestatic / biliary,Bilirubin,0.15122172796699598,0.15122172796699598,1109,4.4224869662005714e-06,TRUE,Domain-score correlation
+Nutrition / protein,Inflammation,0.14464993468430556,0.14464993468430556,571,0.0024375944249652158,FALSE,Domain-score correlation
+Nutrition / protein,Coagulation,0.1373460392900474,0.1373460392900474,908,2.1180725980456415e-4,FALSE,Domain-score correlation
+Inflammation,Coagulation,0.1370698840028327,0.1370698840028327,533,0.005805683905079133,TRUE,Domain-score correlation
+Hematopoietic,Electrolyte,0.13587440397190786,0.13587440397190786,1078,6.0816629848601926e-5,FALSE,Domain-score correlation
+Tissue injury / LDH,Cholestatic / biliary,0.13375523578653184,0.13375523578653184,614,0.003632271575250714,FALSE,Domain-score correlation

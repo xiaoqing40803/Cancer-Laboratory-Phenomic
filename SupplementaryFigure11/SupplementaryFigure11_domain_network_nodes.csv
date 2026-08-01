@@ -1,0 +1,14 @@
+name,N_patients_domain,mean_domain_score,median_domain_score,Domain_label,Domain_label_wrap,Domain
+Hematopoietic,1046,0.8021170999466458,0.6767722018872693,Hematopoietic,Hematopoietic,Hematopoietic
+CBC / immune,1045,0.7595292042230589,0.7076453810972768,CBC/immune,CBC/immune,CBC / immune
+Platelet,1045,0.7980980717076885,0.7469963892046901,Platelet,Platelet,Platelet
+Nutrition / protein,1020,0.8135808020039405,0.7335853440973849,Nutrition/protein,Nutrition/protein,Nutrition / protein
+Inflammation,558,0.7676893169196793,0.6867911614642005,Inflammation,Inflammation,Inflammation
+Coagulation,873,0.7334042936446944,0.6735175629215847,Coagulation,Coagulation,Coagulation
+Tissue injury / LDH,599,0.6890764759491598,0.5344462010710366,Tissue injury/LDH,"Tissue
+injury/LDH",Tissue injury / LDH
+Liver injury,1040,0.5437638591854564,0.44497584091119446,Liver injury,Liver injury,Liver injury
+Cholestatic / biliary,1035,0.741287951222851,0.6223993092504209,Cholestatic/biliary,Cholestatic/biliary,Cholestatic / biliary
+Bilirubin,1032,0.5823684288602301,0.4526965527385726,Bilirubin,Bilirubin,Bilirubin
+Renal / metabolic,1031,0.7683501688451098,0.6829148812795318,Renal/metabolic,Renal/metabolic,Renal / metabolic
+Electrolyte,1014,0.7698323201236906,0.7034344615078262,Electrolyte,Electrolyte,Electrolyte
