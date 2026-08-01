@@ -1,0 +1,29 @@
+dataset,variable,class,type,n_missing,n_unique,description
+record_composition,Sample_type,character,character,0,3,"Blood-derived biospecimen type: whole blood, serum, or plasma."
+record_composition,n_records,integer,integer,0,3,Number of laboratory records.
+record_composition,n_patients,integer,integer,0,3,Number of patients contributing records.
+record_composition,n_markers,integer,integer,0,3,Number of unique markers.
+record_composition,n_domains,integer,integer,0,3,Number of unique host-system domains.
+record_composition,record_percent,numeric,double,0,3,Percentage of records in the sample type.
+record_composition,patient_percent,numeric,double,0,3,Percentage of patients represented in the sample type.
+marker_sample_composition,Marker_clean,character,character,0,40,Standardized host-system laboratory marker.
+marker_sample_composition,Domain,character,character,0,12,Host-system domain assigned to the marker.
+marker_sample_composition,Sample_type,character,character,0,3,"Blood-derived biospecimen type: whole blood, serum, or plasma."
+marker_sample_composition,n_records,integer,integer,0,30,Number of laboratory records.
+marker_sample_composition,n_patients,integer,integer,0,20,Number of patients contributing records.
+marker_sample_composition,marker_total_records,integer,integer,0,30,Total number of records for the marker.
+marker_sample_composition,sample_record_percent,numeric,double,0,1,Percentage of marker or domain records from the sample type.
+domain_sample_composition,Domain,character,character,0,12,Host-system domain assigned to the marker.
+domain_sample_composition,Sample_type,character,character,0,3,"Blood-derived biospecimen type: whole blood, serum, or plasma."
+domain_sample_composition,n_records,integer,integer,0,12,Number of laboratory records.
+domain_sample_composition,n_patients,integer,integer,0,11,Number of patients contributing records.
+domain_sample_composition,n_markers,integer,integer,0,6,Number of unique markers.
+domain_sample_composition,domain_total_records,integer,integer,0,12,Total number of records for the domain.
+domain_sample_composition,sample_record_percent,numeric,double,0,1,Percentage of marker or domain records from the sample type.
+marker_record_summary,Marker_clean,character,character,0,40,Standardized host-system laboratory marker.
+marker_record_summary,Domain,character,character,0,12,Host-system domain assigned to the marker.
+marker_record_summary,n_records,integer,integer,0,30,Number of laboratory records.
+marker_record_summary,n_patients,integer,integer,0,20,Number of patients contributing records.
+marker_domain_strip,Marker_clean,character,character,0,40,Standardized host-system laboratory marker.
+marker_domain_strip,Domain,character,character,0,12,Host-system domain assigned to the marker.
+marker_domain_strip,y,character,character,0,1,Helper variable for marker-domain strip plotting.

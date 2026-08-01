@@ -1,0 +1,6 @@
+dataset,n_rows,n_cols,flagged_columns,privacy_audit_pass
+record_composition,3,7,,TRUE
+marker_sample_composition,40,7,,TRUE
+domain_sample_composition,12,7,,TRUE
+marker_record_summary,40,4,,TRUE
+marker_domain_strip,40,3,,TRUE

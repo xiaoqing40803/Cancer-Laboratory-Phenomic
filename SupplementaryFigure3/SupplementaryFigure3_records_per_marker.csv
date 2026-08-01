@@ -1,0 +1,41 @@
+Marker_clean,Domain,n_records,n_patients
+Hematocrit,Hematopoietic,11993,1046
+RBC,Hematopoietic,11896,1045
+Hemoglobin,Hematopoietic,11858,1045
+Lymphocyte %,CBC / immune,11858,1045
+Lymphocyte absolute,CBC / immune,11858,1045
+Monocyte %,CBC / immune,11858,1045
+Monocyte absolute,CBC / immune,11858,1045
+Neutrophil %,CBC / immune,11858,1045
+Neutrophil absolute,CBC / immune,11858,1045
+WBC,CBC / immune,11858,1045
+Platelet,Platelet,11898,1045
+MPV,Platelet,11730,1043
+PDW,Platelet,11704,1043
+Plateletcrit,Platelet,11700,1043
+CRP,Inflammation,1515,481
+Procalcitonin,Inflammation,1079,341
+IL-6,Inflammation,631,245
+Fibrinogen,Coagulation,3245,872
+APTT,Coagulation,3243,872
+INR,Coagulation,3241,872
+PT,Coagulation,3241,872
+D-dimer,Coagulation,2537,790
+FDP,Coagulation,2464,781
+Albumin,Nutrition / protein,6921,1012
+Prealbumin,Nutrition / protein,2205,643
+Creatinine,Renal / metabolic,7418,1031
+BUN,Renal / metabolic,7416,1031
+Uric acid,Renal / metabolic,7333,1029
+Chloride,Electrolyte,7341,1014
+Sodium,Electrolyte,7341,1014
+Potassium,Electrolyte,7108,997
+Calcium,Electrolyte,7080,997
+AST,Liver injury,8571,1040
+ALT,Liver injury,7873,1035
+ALP,Cholestatic / biliary,7879,1035
+GGT,Cholestatic / biliary,7879,1035
+Total bilirubin,Bilirubin,7675,1032
+Direct bilirubin,Bilirubin,7674,1032
+Indirect bilirubin,Bilirubin,1569,331
+LDH,Tissue injury / LDH,2108,599
