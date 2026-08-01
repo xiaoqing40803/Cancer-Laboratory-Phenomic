@@ -1,0 +1,17 @@
+Analysis,Score,N,Events,hazard_ratio,conf_low,conf_high,p_value,Diagnostic,Diagnostic_P,P_formatted,Diagnostic_P_formatted
+PH assumption,Core vulnerability,998,562,1.1271035518597923,1.037912916806213,1.223958576914162,0.0044458342534852814,Global cox.zph,1.6758891172291884e-6,0.004,<0.001
+PH assumption,Extended vulnerability,897,497,1.20071458445829,1.1025519041505996,1.3076169093749237,2.628706093836629e-5,Global cox.zph,1.2310404715577764e-6,<0.001,<0.001
+Additional adjustment for baseline year,Core vulnerability,998,562,1.1106909940694307,1.0238530216205375,1.2048941188397964,0.011488001168449965,baseline_year adjusted,,0.011,
+Additional adjustment for baseline year,Extended vulnerability,897,497,1.1713246589387214,1.0763596914306124,1.2746681871878314,2.466363292835945e-4,baseline_year adjusted,,<0.001,
+Additional adjustment for marker availability: N_core_modules_available + n_sparse_markers_available,Core vulnerability,998,562,1.110577182262002,1.023812770260534,1.2046945629005428,0.011504585318951497,marker availability adjusted,,0.012,
+Additional adjustment for marker availability: N_extended_modules_available + n_sparse_markers_available,Extended vulnerability,897,497,1.2278984952690812,1.1270902929122537,1.3377230947382974,2.636920199808632e-6,marker availability adjusted,,<0.001,
+High-coverage complete-case sensitivity,Core vulnerability,821,445,1.2120458165948353,1.096855502927316,1.3393332645953724,1.60392986621401e-4,complete-case,,<0.001,
+High-coverage complete-case sensitivity,Extended vulnerability,821,445,1.2171674995640063,1.1116832659973315,1.3326608102405773,2.146407512277721e-5,complete-case,,<0.001,
+No exclusion,Core vulnerability,998,562,1.1271035518597923,1.037912916806213,1.223958576914162,0.0044458342534852814,early-death exclusion,,0.004,
+No exclusion,Extended vulnerability,897,497,1.20071458445829,1.1025519041505996,1.3076169093749237,2.628706093836629e-5,early-death exclusion,,<0.001,
+Exclude deaths within 1 month,Core vulnerability,996,560,1.1250019759662164,1.0357898285885918,1.221897928513633,0.005203676982979735,early-death exclusion,,0.005,
+Exclude deaths within 1 month,Extended vulnerability,895,495,1.1979414089983127,1.0994910759516205,1.3052071551838662,3.664357861774817e-5,early-death exclusion,,<0.001,
+Exclude deaths within 3 months,Core vulnerability,990,554,1.1239688246409645,1.0342962462322538,1.2214159370361983,0.005871516963496911,early-death exclusion,,0.006,
+Exclude deaths within 3 months,Extended vulnerability,889,489,1.1989132164180913,1.0997614009106342,1.307004318674733,3.8039575176597275e-5,early-death exclusion,,<0.001,
+Exclude deaths within 6 months,Core vulnerability,945,509,1.1049441363116888,1.011918326441218,1.2065218234196151,0.026148267836336767,early-death exclusion,,0.026,
+Exclude deaths within 6 months,Extended vulnerability,853,453,1.2048000758490425,1.0979837192117026,1.3220079654805754,8.375816401944449e-5,early-death exclusion,,<0.001,
