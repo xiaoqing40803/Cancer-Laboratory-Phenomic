@@ -1,0 +1,29 @@
+Primary_cancer_group,Domain,Domain_label,association_label,hazard_ratio,conf_low,conf_high,p_value,N_model,Events_model,Model_covariates,Model_status,N_patients,N_events,point_fill,HR_label
+Gastric/Cardia,LDH_burden_proxy_v2,"LDH
+burden",Gastric/Cardia | LDH burden,1.8809641206072898,1.1876790894293991,2.978941074656574,0.007077621221306945,37,20,Age_num + Sex_factor,Estimated,75,43,P < 0.05,1.88 (1.19-2.98)
+Hepatobiliary,CBC_inflammatory_burden_v2,"CBC inflammatory
+burden",Hepatobiliary | CBC inflammatory burden,1.355680707872097,1.0842609349337018,1.695044174776036,0.00759193780421473,117,64,Age_num + Sex_factor,Estimated,122,67,P < 0.05,1.36 (1.08-1.70)
+Hepatobiliary,Nutritional_depletion_v2,"Nutritional
+depletion",Hepatobiliary | Nutritional depletion,1.4598827389848799,1.1025455005750024,1.9330337028943436,0.008253622216616484,118,65,Age_num + Sex_factor,Estimated,122,67,P < 0.05,1.46 (1.10-1.93)
+Gynecologic,CBC_inflammatory_burden_v2,"CBC inflammatory
+burden",Gynecologic | CBC inflammatory burden,1.6187935738649346,1.1117395778704116,2.357110142472468,0.01198855945828191,32,19,Age_num,Estimated,32,19,P < 0.05,1.62 (1.11-2.36)
+Genitourinary,Hematopoietic_impairment_v2,"Hematopoietic
+impairment",Genitourinary | Hematopoietic impairment,1.6963850365370696,1.1195045495989606,2.5705319314850117,0.012691277588979305,58,35,Age_num + Sex_factor,Estimated,58,35,P < 0.05,1.70 (1.12-2.57)
+Gastric/Cardia,Coagulation_burden_v2,"Coagulation
+burden",Gastric/Cardia | Coagulation burden,1.613801333939633,1.1039454995913287,2.3591334412699263,0.013495364538303222,59,32,Age_num + Sex_factor,Estimated,75,43,P < 0.05,1.61 (1.10-2.36)
+Hepatobiliary,Coagulation_burden_v2,"Coagulation
+burden",Hepatobiliary | Coagulation burden,1.3245698117331255,1.0583893214696283,1.6576935826587273,0.01405906939833228,112,62,Age_num + Sex_factor,Estimated,122,67,P < 0.05,1.32 (1.06-1.66)
+Esophageal,LDH_burden_proxy_v2,"LDH
+burden",Esophageal | LDH burden,1.461306202729746,1.069720873804062,1.996236467315649,0.017151524949108477,70,36,Age_num + Sex_factor,Estimated,95,55,P < 0.05,1.46 (1.07-2.00)
+Hepatobiliary,Hematopoietic_impairment_v2,"Hematopoietic
+impairment",Hepatobiliary | Hematopoietic impairment,1.349139935405435,1.0508609209315678,1.732083217722311,0.018817889650425943,117,64,Age_num + Sex_factor,Estimated,122,67,P < 0.05,1.35 (1.05-1.73)
+Lung,Coagulation_burden_v2,"Coagulation
+burden",Lung | Coagulation burden,1.188800389504616,1.0162857239850842,1.3905994473135674,0.03062553151434837,251,154,Age_num + Sex_factor,Estimated,294,188,P < 0.05,1.19 (1.02-1.39)
+Esophageal,Nutritional_depletion_v2,"Nutritional
+depletion",Esophageal | Nutritional depletion,1.4007395225869956,1.027038505956849,1.9104164047961032,0.0332981958732336,91,52,Age_num + Sex_factor,Estimated,95,55,P < 0.05,1.40 (1.03-1.91)
+Other/Unclassified,CBC_inflammatory_burden_v2,"CBC inflammatory
+burden",Other/Unclassified | CBC inflammatory burden,1.5893480871580532,1.0334665537275507,2.4442274721344206,0.03486971241943867,61,27,Age_num + Sex_factor,Estimated,62,28,P < 0.05,1.59 (1.03-2.44)
+Hepatobiliary,Acute_inflammatory_burden_v2,"Acute inflammatory
+burden",Hepatobiliary | Acute inflammatory burden,1.3383921957615414,1.0063591579658933,1.7799745304609325,0.04511957357698389,69,39,Age_num + Sex_factor,Estimated,122,67,P < 0.05,1.34 (1.01-1.78)
+Lung,Acute_inflammatory_burden_v2,"Acute inflammatory
+burden",Lung | Acute inflammatory burden,1.1635094860711341,0.9938228553123729,1.3621686369368213,0.059710809935116724,196,120,Age_num + Sex_factor,Estimated,294,188,P < 0.10,1.16 (0.99-1.36)

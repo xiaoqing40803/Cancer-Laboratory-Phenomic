@@ -1,0 +1,6 @@
+dataset,n_rows,n_cols,raw_flagged_columns,non_allowlisted_flagged_columns,privacy_audit_pass
+cancer_group_summary,15,5,,,TRUE
+score_cancer_cox,30,20,,,TRUE
+cancer_domain_cox,90,20,,,TRUE
+heatmap_data,90,12,,,TRUE
+selected_cancer_domain_forest,14,16,,,TRUE
