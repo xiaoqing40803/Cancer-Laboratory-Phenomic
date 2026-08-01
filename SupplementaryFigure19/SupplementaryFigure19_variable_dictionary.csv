@@ -1,0 +1,64 @@
+dataset,variable,class,type,n_missing,n_unique,description
+trajectory_centers,trajectory_archetype,character,character,0,3,Pre-landmark trajectory archetype.
+trajectory_centers,Time_months,numeric,double,0,5,Pre-landmark time point in months.
+trajectory_centers,Mean_burden_z,numeric,double,0,12,Mean standardized burden at time point.
+trajectory_centers,SE_burden_z,numeric,double,0,12,Standard error of standardized burden at time point.
+trajectory_centers,N_patients,integer,integer,0,3,Number of patients in aggregate group.
+trajectory_counts,trajectory_archetype,character,character,0,3,Pre-landmark trajectory archetype.
+trajectory_counts,N_patients,integer,integer,0,3,Number of patients in aggregate group.
+panelB_histogram,Feature,character,character,0,2,Longitudinal feature name.
+panelB_histogram,bin_start,numeric,double,0,40,Histogram bin lower bound.
+panelB_histogram,bin_end,numeric,double,0,39,Histogram bin upper bound.
+panelB_histogram,bin_mid,numeric,double,0,41,Histogram bin midpoint.
+panelB_histogram,count,integer,integer,0,25,Histogram bin count.
+km_curve,trajectory_archetype,character,character,0,3,Pre-landmark trajectory archetype.
+km_curve,time,numeric,double,0,218,Landmark survival time in months.
+km_curve,survival,numeric,double,0,229,Kaplan-Meier survival probability.
+km_curve,n_risk,integer,integer,0,180,Number at risk at KM time point.
+km_curve,n_event,integer,integer,0,3,Number of events at KM time point.
+km_curve,n_censor,integer,integer,0,9,Number censored at KM time point.
+trajectory_survival_summary,trajectory_archetype,character,character,0,3,Pre-landmark trajectory archetype.
+trajectory_survival_summary,N_patients,integer,integer,0,3,Number of patients in aggregate group.
+trajectory_survival_summary,Events,integer,integer,0,3,Number of events in aggregate group.
+continuous_feature_cox,Feature,character,character,0,5,Longitudinal feature name.
+continuous_feature_cox,Feature_label,character,character,0,5,Display label for longitudinal feature.
+continuous_feature_cox,hazard_ratio,numeric,double,0,5,Hazard ratio.
+continuous_feature_cox,conf_low,numeric,double,0,5,Lower 95% confidence interval bound.
+continuous_feature_cox,conf_high,numeric,double,0,5,Upper 95% confidence interval bound.
+continuous_feature_cox,p_value,numeric,double,0,5,Wald test p-value.
+continuous_feature_cox,N_model,integer,integer,0,1,Number of patients in Cox model.
+continuous_feature_cox,Events_model,integer,integer,0,1,Number of events in Cox model.
+continuous_feature_cox,Model_status,character,character,0,1,Model estimation status.
+continuous_feature_cox,HR_label,character,character,0,5,Display label for hazard ratio.
+continuous_feature_cox,P_label,character,character,0,5,Display label for p-value.
+continuous_feature_cox,Text_label,character,character,0,5,Plot annotation label.
+continuous_feature_cox,Significance,character,character,0,3,Nominal significance category.
+worsening_summary,worsening_binary,character,character,0,2,Worsening versus non-worsening group.
+worsening_summary,N_patients,integer,integer,0,2,Number of patients in aggregate group.
+worsening_summary,Events,integer,integer,0,2,Number of events in aggregate group.
+worsening_summary,Event_rate,numeric,double,0,2,Aggregate event rate.
+worsening_cox,Contrast,character,character,0,1,Cox model contrast.
+worsening_cox,hazard_ratio,numeric,double,0,1,Hazard ratio.
+worsening_cox,conf_low,numeric,double,0,1,Lower 95% confidence interval bound.
+worsening_cox,conf_high,numeric,double,0,1,Upper 95% confidence interval bound.
+worsening_cox,p_value,numeric,double,0,1,Wald test p-value.
+worsening_cox,N_model,integer,integer,0,1,Number of patients in Cox model.
+worsening_cox,Events_model,integer,integer,0,1,Number of events in Cox model.
+worsening_cox,Model_status,character,character,0,1,Model estimation status.
+worsening_cox,HR_label,character,character,0,1,Display label for hazard ratio.
+worsening_cox,P_label,character,character,0,1,Display label for p-value.
+worsening_cox,Text_label,character,character,0,1,Plot annotation label.
+time_window_cox,Window_label,character,character,0,3,Longitudinal time-window label.
+time_window_cox,hazard_ratio,numeric,double,0,3,Hazard ratio.
+time_window_cox,conf_low,numeric,double,0,3,Lower 95% confidence interval bound.
+time_window_cox,conf_high,numeric,double,0,3,Upper 95% confidence interval bound.
+time_window_cox,p_value,numeric,double,0,3,Wald test p-value.
+time_window_cox,N_model,integer,integer,0,3,Number of patients in Cox model.
+time_window_cox,Events_model,integer,integer,0,3,Number of events in Cox model.
+time_window_cox,Model_status,character,character,0,1,Model estimation status.
+time_window_cox,HR_label,character,character,0,3,Display label for hazard ratio.
+time_window_cox,P_label,character,character,0,3,Display label for p-value.
+time_window_cox,Text_label,character,character,0,3,Plot annotation label.
+time_window_cox,Significance,character,character,0,3,Nominal significance category.
+verification,item,character,character,0,11,
+verification,verification_value,numeric,double,0,8,Aggregate verification value.

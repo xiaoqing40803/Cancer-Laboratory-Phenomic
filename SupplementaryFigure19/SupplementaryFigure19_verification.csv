@@ -1,0 +1,12 @@
+item,verification_value
+n_trajectory_center_rows,15
+n_trajectory_archetypes,3
+n_panelB_histogram_rows,41
+n_km_curve_rows,229
+n_continuous_feature_cox_rows,5
+n_worsening_summary_rows,2
+n_worsening_cox_rows,1
+n_time_window_cox_rows,3
+landmark_time,12
+n_trajectory_clusters,3
+min_longitudinal_points,2

@@ -1,0 +1,10 @@
+dataset,n_rows,n_cols,raw_flagged_columns,non_allowlisted_flagged_columns,privacy_audit_pass
+trajectory_centers,15,5,,,TRUE
+trajectory_counts,3,2,,,TRUE
+panelB_histogram,41,5,,,TRUE
+km_curve,229,6,,,TRUE
+trajectory_survival_summary,3,3,,,TRUE
+continuous_feature_cox,5,13,,,TRUE
+worsening_summary,2,4,,,TRUE
+worsening_cox,1,11,,,TRUE
+time_window_cox,3,12,,,TRUE
