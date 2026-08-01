@@ -1,0 +1,232 @@
+Example_patient,Example_label,Cancer_group_plot,Domain,Domain_label,domain_score,vulnerability_burden,domain_heterogeneity_sd,dominant_domain_label
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,Hematopoietic,Hematopoietic,0.380284179816219,1.2131121746092408,0.8025758214883545,Liver injury
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,CBC / immune,CBC/immune,1.80223928114073,1.2131121746092408,0.8025758214883545,Liver injury
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,Platelet,Platelet,1.1801953233356,1.2131121746092408,0.8025758214883545,Liver injury
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,Nutrition / protein,Nutrition/protein,2.00437836721009,1.2131121746092408,0.8025758214883545,Liver injury
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,Liver injury,Liver injury,2.21089722090623,1.2131121746092408,0.8025758214883545,Liver injury
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,Cholestatic / biliary,Cholestatic/biliary,0.289640719609408,1.2131121746092408,0.8025758214883545,Liver injury
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,Bilirubin,Bilirubin,0.0421586922660414,1.2131121746092408,0.8025758214883545,Liver injury
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,Renal / metabolic,Renal/metabolic,1.28467559296501,1.2131121746092408,0.8025758214883545,Liver injury
+Example 5,"Example 5
+Lung
+Het=0.80, burden=1.21",Lung,Electrolyte,Electrolyte,1.72354019423384,1.2131121746092408,0.8025758214883545,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Hematopoietic,Hematopoietic,0.481571808287279,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,CBC / immune,CBC/immune,1.15923975220873,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Platelet,Platelet,1.11604319098521,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Nutrition / protein,Nutrition/protein,1.04621901483559,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Inflammation,Inflammation,0.105908478598696,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Coagulation,Coagulation,1.39745661138145,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Liver injury,Liver injury,2.5,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Cholestatic / biliary,Cholestatic/biliary,2.5,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Bilirubin,Bilirubin,2.5,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Renal / metabolic,Renal/metabolic,0.429235476672337,1.3191230354145602,0.8542882892144678,Liver injury
+Example 4,"Example 4
+Other/Unclassified
+Het=0.85, burden=1.32",Other/Unclassified,Electrolyte,Electrolyte,1.27467905659087,1.3191230354145602,0.8542882892144678,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Hematopoietic,Hematopoietic,1.6685351574957,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,CBC / immune,CBC/immune,1.37686679228424,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Platelet,Platelet,1.00941394869387,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Nutrition / protein,Nutrition/protein,1.22174852913347,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Inflammation,Inflammation,1.79971369675786,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Coagulation,Coagulation,1.48180261185631,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Liver injury,Liver injury,2.38188407021283,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Cholestatic / biliary,Cholestatic/biliary,2.29341858039144,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Bilirubin,Bilirubin,2.5,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Renal / metabolic,Renal/metabolic,1.97430832728736,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Electrolyte,Electrolyte,1.28103607928223,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Hematopoietic,Hematopoietic,1.66592368584317,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,CBC / immune,CBC/immune,0.134909999269504,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Platelet,Platelet,0.859857868141545,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Nutrition / protein,Nutrition/protein,0.888543519434271,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Coagulation,Coagulation,0.594194281707012,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Liver injury,Liver injury,2.5,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Cholestatic / biliary,Cholestatic/biliary,2.5,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Bilirubin,Bilirubin,2.5,1.4029746838133874,0.9136024716798264,Liver injury
+Example 2,"Example 2
+Pancreatic
+Het=0.91, burden=1.40",Pancreatic,Renal / metabolic,Renal/metabolic,0.983342799924984,1.4029746838133874,0.9136024716798264,Liver injury
+Example 6,"Example 6
+Sarcoma/Bone
+Het=0.78, burden=0.93",Sarcoma/Bone,Hematopoietic,Hematopoietic,2.21873923230098,0.9276197472632178,0.7789143222904944,Hematopoietic
+Example 6,"Example 6
+Sarcoma/Bone
+Het=0.78, burden=0.93",Sarcoma/Bone,CBC / immune,CBC/immune,0.838991270763512,0.9276197472632178,0.7789143222904944,Hematopoietic
+Example 6,"Example 6
+Sarcoma/Bone
+Het=0.78, burden=0.93",Sarcoma/Bone,Platelet,Platelet,0.399350875406164,0.9276197472632178,0.7789143222904944,Hematopoietic
+Example 6,"Example 6
+Sarcoma/Bone
+Het=0.78, burden=0.93",Sarcoma/Bone,Nutrition / protein,Nutrition/protein,2.11140748848689,0.9276197472632178,0.7789143222904944,Hematopoietic
+Example 6,"Example 6
+Sarcoma/Bone
+Het=0.78, burden=0.93",Sarcoma/Bone,Liver injury,Liver injury,0.525669017435603,0.9276197472632178,0.7789143222904944,Hematopoietic
+Example 6,"Example 6
+Sarcoma/Bone
+Het=0.78, burden=0.93",Sarcoma/Bone,Cholestatic / biliary,Cholestatic/biliary,0.434711176763905,0.9276197472632178,0.7789143222904944,Hematopoietic
+Example 6,"Example 6
+Sarcoma/Bone
+Het=0.78, burden=0.93",Sarcoma/Bone,Bilirubin,Bilirubin,0.554058198166607,0.9276197472632178,0.7789143222904944,Hematopoietic
+Example 6,"Example 6
+Sarcoma/Bone
+Het=0.78, burden=0.93",Sarcoma/Bone,Renal / metabolic,Renal/metabolic,0.338030718782082,0.9276197472632178,0.7789143222904944,Hematopoietic
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,Hematopoietic,Hematopoietic,2.11180248953438,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,CBC / immune,CBC/immune,0.62389872272229,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,Platelet,Platelet,0.400474508627753,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,Nutrition / protein,Nutrition/protein,0.93596632857258,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,Inflammation,Inflammation,0.0856306256712724,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,Coagulation,Coagulation,0.291217486930914,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,Liver injury,Liver injury,1.44720707781489,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,Cholestatic / biliary,Cholestatic/biliary,2.5,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 1,"Example 1
+Hepatobiliary
+Het=0.96, burden=1.21",Hepatobiliary,Bilirubin,Bilirubin,2.5,1.210688582208231,0.9604698809905962,Cholestatic/biliary
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Hematopoietic,Hematopoietic,0.882205288440804,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,CBC / immune,CBC/immune,1.51865648703524,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Platelet,Platelet,0.220626219933699,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Nutrition / protein,Nutrition/protein,0.83746025408827,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Coagulation,Coagulation,0.958223138572781,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Liver injury,Liver injury,2.5,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Cholestatic / biliary,Cholestatic/biliary,2.5,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Bilirubin,Bilirubin,2.5,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Renal / metabolic,Renal/metabolic,0.964849133464508,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Electrolyte,Electrolyte,2.32158331314343,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Hematopoietic,Hematopoietic,1.46451527870084,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,CBC / immune,CBC/immune,1.16001141429161,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Platelet,Platelet,0.664960416902095,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Nutrition / protein,Nutrition/protein,0.214534105468523,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Inflammation,Inflammation,0.690338086418431,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Coagulation,Coagulation,0.404492680215204,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Liver injury,Liver injury,2.5,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Cholestatic / biliary,Cholestatic/biliary,2.16672443482687,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Bilirubin,Bilirubin,0.257327555301338,1.5203603834678732,0.863361444844168,Liver injury
+Example 3,"Example 3
+Gastric/Cardia
+Het=0.86, burden=1.52",Gastric/Cardia,Electrolyte,Electrolyte,0.835114362536181,1.5203603834678732,0.863361444844168,Liver injury

@@ -1,0 +1,13 @@
+item,value
+n_patient_heterogeneity_plot_rows,1130
+n_cancer_group_summary_rows,11
+n_high_heterogeneity_examples,6
+n_domain_profile_example_rows,77
+n_scatter_label_rows,5
+n_primary_cancer_groups,15
+n_plot_cancer_groups,11
+n_domains_in_examples,11
+high_heterogeneity_cutoff,0.5709880949361829
+min_domains_available,4
+max_domains_available,12
+median_domain_heterogeneity_sd,0.3782246970400853
