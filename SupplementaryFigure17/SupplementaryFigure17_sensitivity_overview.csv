@@ -1,0 +1,11 @@
+Model_id,Model_label_short,Marker,Marker_label,hazard_ratio,conf_low,conf_high,p_value,N_model,Events_model,Model_status
+A,Unadjusted,Core_systemic_vulnerability_v2,Core vulnerability,1.1686028544630322,1.0824204691810433,1.2616470866375815,6.713886687824339e-5,998,562,Estimated
+A,Unadjusted,Extended_systemic_vulnerability_v2,Extended vulnerability,1.2127184715558526,1.1217477063262244,1.3110667246820837,1.2489799888478409e-6,897,497,Estimated
+B,Age/sex,Core_systemic_vulnerability_v2,Core vulnerability,1.1450216948664056,1.0587161454465785,1.2383627919093554,7.066896477287288e-4,998,562,Estimated
+B,Age/sex,Extended_systemic_vulnerability_v2,Extended vulnerability,1.231106215293867,1.1371945111838857,1.332773328071499,2.812778621786102e-7,897,497,Estimated
+C,Age/sex/cancer,Core_systemic_vulnerability_v2,Core vulnerability,1.141161538371774,1.052957218460321,1.236754574476671,0.0012943649127173768,998,562,Estimated
+C,Age/sex/cancer,Extended_systemic_vulnerability_v2,Extended vulnerability,1.2250623362203215,1.128913858658709,1.3293996845859468,1.1296473936332865e-6,897,497,Estimated
+D,Fully adjusted,Core_systemic_vulnerability_v2,Core vulnerability,1.1271035518597923,1.037912916806213,1.223958576914162,0.0044458342534852814,998,562,Estimated
+D,Fully adjusted,Extended_systemic_vulnerability_v2,Extended vulnerability,1.20071458445829,1.1025519041505996,1.3076169093749237,2.628706093836629e-5,897,497,Estimated
+E,Exclude small groups,Core_systemic_vulnerability_v2,Core vulnerability,1.1250630551025285,1.0306529782455496,1.2281213023915314,0.00841039940119606,844,481,Estimated
+E,Exclude small groups,Extended_systemic_vulnerability_v2,Extended vulnerability,1.1896589781122442,1.0828833971073515,1.306962954629883,2.9511381002901067e-4,762,431,Estimated

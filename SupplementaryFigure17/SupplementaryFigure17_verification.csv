@@ -1,0 +1,9 @@
+item,verification_value
+n_cancer_groups,15
+n_excluded_small_cancer_groups,7
+n_large_cancer_groups,8
+n_sensitivity_result_rows,10
+n_estimated_models,10
+n_model_specs,5
+small_group_min_patients,50
+small_group_min_events,20

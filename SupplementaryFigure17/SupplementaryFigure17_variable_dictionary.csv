@@ -1,0 +1,48 @@
+dataset,variable,class,type,n_missing,n_unique,description
+cancer_group_summary,Primary_cancer_group,character,character,0,15,Cancer group.
+cancer_group_summary,N_patients,integer,integer,0,13,Number of patients in cancer group or model stratum.
+cancer_group_summary,N_events,integer,integer,0,15,Number of death events in cancer group.
+cancer_group_summary,N_censored,integer,integer,0,15,Number of censored patients in cancer group.
+cancer_group_summary,Event_rate,numeric,double,0,15,Death event fraction in cancer group.
+excluded_small_cancer_groups,Primary_cancer_group,character,character,0,7,Cancer group.
+excluded_small_cancer_groups,N_patients,integer,integer,0,6,Number of patients in cancer group or model stratum.
+excluded_small_cancer_groups,N_events,integer,integer,0,7,Number of death events in cancer group.
+excluded_small_cancer_groups,N_censored,integer,integer,0,7,Number of censored patients in cancer group.
+excluded_small_cancer_groups,Event_rate,numeric,double,0,7,Death event fraction in cancer group.
+cox_sensitivity_results,Model_id,character,character,0,5,Panel/model identifier.
+cox_sensitivity_results,Model_label,character,character,0,5,Model adjustment specification label.
+cox_sensitivity_results,Panel_title,character,character,0,5,Panel title.
+cox_sensitivity_results,Marker,character,character,0,2,Prognostic score variable.
+cox_sensitivity_results,Marker_label,character,character,0,2,Display label for prognostic score.
+cox_sensitivity_results,term,character,character,0,1,Cox model term.
+cox_sensitivity_results,hazard_ratio,numeric,double,0,10,Hazard ratio per one standard deviation increase.
+cox_sensitivity_results,conf_low,numeric,double,0,10,Lower 95% confidence interval bound.
+cox_sensitivity_results,conf_high,numeric,double,0,10,Upper 95% confidence interval bound.
+cox_sensitivity_results,p_value,numeric,double,0,10,Wald test p-value.
+cox_sensitivity_results,N_model,integer,integer,0,4,Number of patients included in Cox model.
+cox_sensitivity_results,Events_model,integer,integer,0,4,Number of events included in Cox model.
+cox_sensitivity_results,Model_covariates,character,character,0,4,Covariates included in Cox model.
+cox_sensitivity_results,Model_status,character,character,0,1,Model estimation status.
+cox_sensitivity_results,HR_label,character,character,0,10,Display label for hazard ratio and confidence interval.
+cox_sensitivity_results,P_label,character,character,0,4,Display label for p-value.
+cox_sensitivity_results,Text_label,character,character,0,10,Plot annotation text.
+model_N_event_summary,Model_id,character,character,0,5,Panel/model identifier.
+model_N_event_summary,Marker_label,character,character,0,2,Display label for prognostic score.
+model_N_event_summary,N_model,integer,integer,0,4,Number of patients included in Cox model.
+model_N_event_summary,Events_model,integer,integer,0,4,Number of events included in Cox model.
+sensitivity_overview,Model_id,character,character,0,5,Panel/model identifier.
+sensitivity_overview,Model_label_short,character,character,0,5,Short model adjustment label.
+sensitivity_overview,Marker,character,character,0,2,Prognostic score variable.
+sensitivity_overview,Marker_label,character,character,0,2,Display label for prognostic score.
+sensitivity_overview,hazard_ratio,numeric,double,0,10,Hazard ratio per one standard deviation increase.
+sensitivity_overview,conf_low,numeric,double,0,10,Lower 95% confidence interval bound.
+sensitivity_overview,conf_high,numeric,double,0,10,Upper 95% confidence interval bound.
+sensitivity_overview,p_value,numeric,double,0,10,Wald test p-value.
+sensitivity_overview,N_model,integer,integer,0,4,Number of patients included in Cox model.
+sensitivity_overview,Events_model,integer,integer,0,4,Number of events included in Cox model.
+sensitivity_overview,Model_status,character,character,0,1,Model estimation status.
+model_specs,Model_id,character,character,0,5,Panel/model identifier.
+model_specs,Panel_title,character,character,0,5,Panel title.
+model_specs,Model_label,character,character,0,5,Model adjustment specification label.
+verification,item,character,character,0,8,
+verification,verification_value,numeric,double,0,7,Aggregate verification value.
