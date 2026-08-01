@@ -1,0 +1,10 @@
+item,value
+n_panelA_km_curve_rows,512
+n_panelB_baseline_cox_rows,8
+n_panelC_cindex_rows,4
+n_panelD_prelandmark_cox_rows,6
+n_panelE_adjusted_curve_rows,1308
+n_panelF_cancer_stratified_rows,9
+panelA_n_strata,3
+panelE_n_strata,3
+panelF_n_cancer_groups,9

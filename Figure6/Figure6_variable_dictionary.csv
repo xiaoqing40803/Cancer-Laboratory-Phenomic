@@ -1,0 +1,61 @@
+dataset,variable,class,type,n_missing,n_unique,description
+km_curve_baseline,strata,factor,integer,0,3,Survival curve stratum.
+km_curve_baseline,time,numeric,double,0,437,Survival curve time in months.
+km_curve_baseline,n_risk,integer,integer,0,279,Number at risk at the curve time point.
+km_curve_baseline,n_event,integer,integer,0,4,Number of events at the curve time point.
+km_curve_baseline,n_censor,integer,integer,0,11,Number censored at the curve time point.
+km_curve_baseline,surv,numeric,double,0,508,Estimated survival probability.
+km_curve_baseline,std_err,numeric,double,0,508,Standard error of survival estimate.
+km_curve_baseline,lower,numeric,double,0,508,Lower confidence bound.
+km_curve_baseline,upper,numeric,double,0,501,Upper confidence bound.
+baseline_cox_results,term,character,character,0,8,Model term.
+baseline_cox_results,estimate,numeric,double,0,8,Hazard ratio estimate.
+baseline_cox_results,std.error,numeric,double,0,8,
+baseline_cox_results,statistic,numeric,double,0,8,
+baseline_cox_results,p.value,numeric,double,0,8,Model p value.
+baseline_cox_results,conf.low,numeric,double,0,8,Lower 95% confidence interval for hazard ratio.
+baseline_cox_results,conf.high,numeric,double,0,8,Upper 95% confidence interval for hazard ratio.
+baseline_cox_results,Variable_label,character,character,0,8,Display label for forest plot.
+baseline_cox_results,N_model,integer,integer,0,8,Number of patients included in model.
+baseline_cox_results,Events_model,integer,integer,0,8,Number of events included in model.
+baseline_cox_results,HR_label,character,character,0,7,Formatted hazard-ratio label.
+baseline_cox_results,P_label,character,character,0,8,Formatted p-value label.
+cindex_summary,Model,character,character,0,4,Prognostic model label.
+cindex_summary,C_index,numeric,double,0,4,Harrell's C-index.
+cindex_summary,SE,numeric,double,0,4,Standard error of C-index.
+cindex_summary,lower,numeric,double,0,4,Lower confidence bound.
+cindex_summary,upper,numeric,double,0,4,Upper confidence bound.
+cindex_summary,Delta_vs_clinical,numeric,double,0,4,C-index improvement relative to clinical covariates model.
+cindex_summary,Cindex_label,character,character,0,3,Formatted C-index label.
+prelandmark_cox_results,term,character,character,0,3,Model term.
+prelandmark_cox_results,estimate,numeric,double,0,6,Hazard ratio estimate.
+prelandmark_cox_results,std.error,numeric,double,0,6,
+prelandmark_cox_results,statistic,numeric,double,0,6,
+prelandmark_cox_results,p.value,numeric,double,0,6,Model p value.
+prelandmark_cox_results,conf.low,numeric,double,0,6,Lower 95% confidence interval for hazard ratio.
+prelandmark_cox_results,conf.high,numeric,double,0,6,Upper 95% confidence interval for hazard ratio.
+prelandmark_cox_results,Variable_label,character,character,0,6,Display label for forest plot.
+prelandmark_cox_results,Model_type,character,character,0,2,Model/exposure category.
+prelandmark_cox_results,N_model,integer,integer,0,2,Number of patients included in model.
+prelandmark_cox_results,Events_model,integer,integer,0,2,Number of events included in model.
+prelandmark_cox_results,HR_label,character,character,0,6,Formatted hazard-ratio label.
+adjusted_survival_curves,time,numeric,double,0,436,Survival curve time in months.
+adjusted_survival_curves,surv,numeric,double,0,1308,Estimated survival probability.
+adjusted_survival_curves,lower,numeric,double,0,1308,Lower confidence bound.
+adjusted_survival_curves,upper,numeric,double,0,1297,Upper confidence bound.
+adjusted_survival_curves,strata,factor,integer,0,3,Survival curve stratum.
+cancer_stratified_cox,term,character,character,0,1,Model term.
+cancer_stratified_cox,estimate,numeric,double,0,9,Hazard ratio estimate.
+cancer_stratified_cox,std.error,numeric,double,0,9,
+cancer_stratified_cox,statistic,numeric,double,0,9,
+cancer_stratified_cox,p.value,numeric,double,0,9,Model p value.
+cancer_stratified_cox,conf.low,numeric,double,0,9,Lower 95% confidence interval for hazard ratio.
+cancer_stratified_cox,conf.high,numeric,double,0,9,Upper 95% confidence interval for hazard ratio.
+cancer_stratified_cox,Primary_cancer_group,character,character,0,9,Merged cancer group label.
+cancer_stratified_cox,N_model,integer,integer,0,9,Number of patients included in model.
+cancer_stratified_cox,Events_model,integer,integer,0,8,Number of events included in model.
+cancer_stratified_cox,Model_covariates,character,character,0,1,Covariates included in cancer-specific Cox model.
+cancer_stratified_cox,N_patients,integer,integer,0,9,
+cancer_stratified_cox,N_events,integer,integer,0,8,
+cancer_stratified_cox,HR_label,character,character,0,9,Formatted hazard-ratio label.
+cancer_stratified_cox,P_label,character,character,0,9,Formatted p-value label.
