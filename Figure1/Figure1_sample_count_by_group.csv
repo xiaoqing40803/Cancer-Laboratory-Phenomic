@@ -1,0 +1,186 @@
+TCGA_group_merged,SAMPLE,count
+Breast,Ascites,14
+Breast,Bone_marrow,8
+Breast,Feces,194
+Breast,Plasma,4830
+Breast,Pleural_effusion,64
+Breast,Puncture_fluid,21
+Breast,Serum,332
+Breast,Sputum,43
+Breast,Throat_swab,28
+Breast,Tissue,1
+Breast,Urine,1998
+Breast,Whole_blood,6373
+CNS,Cerebrospinal_fluid,27
+CNS,Feces,7
+CNS,Plasma,3296
+CNS,Pleural_effusion,8
+CNS,Puncture_fluid,7
+CNS,Serum,149
+CNS,Sputum,115
+CNS,Throat_swab,28
+CNS,Urine,923
+CNS,Whole_blood,3074
+Colorectal/Intestinal,Ascites,50
+Colorectal/Intestinal,Bone_marrow,164
+Colorectal/Intestinal,Feces,1910
+Colorectal/Intestinal,Plasma,30163
+Colorectal/Intestinal,Pleural_effusion,26
+Colorectal/Intestinal,Secretion,39
+Colorectal/Intestinal,Serum,2029
+Colorectal/Intestinal,Sputum,180
+Colorectal/Intestinal,Throat_swab,105
+Colorectal/Intestinal,Urine,11876
+Colorectal/Intestinal,Whole_blood,37455
+Esophageal,Ascites,38
+Esophageal,Feces,1386
+Esophageal,Lavage_fluid,71
+Esophageal,Plasma,25030
+Esophageal,Pleural_effusion,51
+Esophageal,Puncture_fluid,21
+Esophageal,Secretion,6
+Esophageal,Serum,1154
+Esophageal,Sputum,1023
+Esophageal,Throat_swab,191
+Esophageal,Tissue,1
+Esophageal,Urine,7119
+Esophageal,Whole_blood,32767
+Gastric/Cardia,Ascites,44
+Gastric/Cardia,Bone_marrow,8
+Gastric/Cardia,Feces,1309
+Gastric/Cardia,Plasma,13170
+Gastric/Cardia,Pleural_effusion,7
+Gastric/Cardia,Puncture_fluid,7
+Gastric/Cardia,Secretion,4
+Gastric/Cardia,Serum,1062
+Gastric/Cardia,Sputum,109
+Gastric/Cardia,Throat_swab,75
+Gastric/Cardia,Urine,4376
+Gastric/Cardia,Whole_blood,17334
+Genitourinary,Ascites,40
+Genitourinary,Bone_marrow,12
+Genitourinary,Feces,353
+Genitourinary,Lavage_fluid,10
+Genitourinary,Plasma,10763
+Genitourinary,Pleural_effusion,19
+Genitourinary,Puncture_fluid,22
+Genitourinary,Secretion,15
+Genitourinary,Serum,470
+Genitourinary,Sputum,71
+Genitourinary,Throat_swab,43
+Genitourinary,Urine,3705
+Genitourinary,Whole_blood,12491
+Gynecologic,Ascites,18
+Gynecologic,Feces,132
+Gynecologic,Plasma,5028
+Gynecologic,Pleural_effusion,6
+Gynecologic,Puncture_fluid,8
+Gynecologic,Secretion,17
+Gynecologic,Serum,402
+Gynecologic,Sputum,44
+Gynecologic,Throat_swab,47
+Gynecologic,Urine,2074
+Gynecologic,Whole_blood,7391
+Head and neck,Ascites,3
+Head and neck,Bone_marrow,147
+Head and neck,Feces,1189
+Head and neck,Lavage_fluid,26
+Head and neck,Plasma,15835
+Head and neck,Pleural_effusion,55
+Head and neck,Puncture_fluid,26
+Head and neck,Secretion,47
+Head and neck,Serum,831
+Head and neck,Sputum,356
+Head and neck,Throat_swab,132
+Head and neck,Urine,7540
+Head and neck,Whole_blood,17335
+Hematologic,Ascites,15
+Hematologic,Bone_marrow,678
+Hematologic,Cerebrospinal_fluid,72
+Hematologic,Feces,30
+Hematologic,Plasma,6294
+Hematologic,Pleural_effusion,21
+Hematologic,Puncture_fluid,9
+Hematologic,Serum,418
+Hematologic,Sputum,62
+Hematologic,Throat_swab,28
+Hematologic,Urine,1611
+Hematologic,Whole_blood,7219
+Hepatobiliary,Ascites,125
+Hepatobiliary,Bone_marrow,8
+Hepatobiliary,Feces,2343
+Hepatobiliary,Plasma,30973
+Hepatobiliary,Pleural_effusion,99
+Hepatobiliary,Puncture_fluid,100
+Hepatobiliary,Secretion,39
+Hepatobiliary,Serum,2060
+Hepatobiliary,Sputum,334
+Hepatobiliary,Throat_swab,109
+Hepatobiliary,Urine,12136
+Hepatobiliary,Whole_blood,28332
+Lung,Ascites,14
+Lung,Bone_marrow,31
+Lung,Cerebrospinal_fluid,250
+Lung,Feces,4557
+Lung,Lavage_fluid,579
+Lung,Pericardial_effusion,58
+Lung,Plasma,73233
+Lung,Pleural_effusion,519
+Lung,Puncture_fluid,161
+Lung,Secretion,16
+Lung,Serum,4309
+Lung,Sputum,3203
+Lung,Throat_swab,402
+Lung,Tissue,51
+Lung,Urine,27288
+Lung,Whole_blood,88004
+Other/Unclassified,Ascites,7
+Other/Unclassified,Bone_marrow,20
+Other/Unclassified,Cerebrospinal_fluid,21
+Other/Unclassified,Feces,304
+Other/Unclassified,Lavage_fluid,11
+Other/Unclassified,Plasma,4833
+Other/Unclassified,Pleural_effusion,6
+Other/Unclassified,Puncture_fluid,15
+Other/Unclassified,Secretion,11
+Other/Unclassified,Serum,349
+Other/Unclassified,Sputum,84
+Other/Unclassified,Throat_swab,33
+Other/Unclassified,Tissue,1
+Other/Unclassified,Urine,1993
+Other/Unclassified,Whole_blood,6706
+Pancreatic,Ascites,13
+Pancreatic,Feces,491
+Pancreatic,Lavage_fluid,5
+Pancreatic,Plasma,6861
+Pancreatic,Pleural_effusion,14
+Pancreatic,Puncture_fluid,14
+Pancreatic,Serum,476
+Pancreatic,Sputum,46
+Pancreatic,Throat_swab,17
+Pancreatic,Urine,3109
+Pancreatic,Whole_blood,8249
+Sarcoma/Bone,Ascites,1
+Sarcoma/Bone,Bone_marrow,16
+Sarcoma/Bone,Feces,255
+Sarcoma/Bone,Lavage_fluid,4
+Sarcoma/Bone,Plasma,4786
+Sarcoma/Bone,Pleural_effusion,13
+Sarcoma/Bone,Puncture_fluid,15
+Sarcoma/Bone,Serum,404
+Sarcoma/Bone,Sputum,59
+Sarcoma/Bone,Throat_swab,27
+Sarcoma/Bone,Tissue,1
+Sarcoma/Bone,Urine,1850
+Sarcoma/Bone,Whole_blood,5965
+Thoracic non-lung,Feces,323
+Thoracic non-lung,Lavage_fluid,5
+Thoracic non-lung,Plasma,3277
+Thoracic non-lung,Pleural_effusion,26
+Thoracic non-lung,Puncture_fluid,7
+Thoracic non-lung,Serum,99
+Thoracic non-lung,Sputum,165
+Thoracic non-lung,Throat_swab,19
+Thoracic non-lung,Tissue,1
+Thoracic non-lung,Urine,1456
+Thoracic non-lung,Whole_blood,4935

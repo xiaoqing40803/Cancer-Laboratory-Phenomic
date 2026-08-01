@@ -1,0 +1,19 @@
+dataset,variable,class,type,n_missing,n_unique,description
+patient_data,Patient_ID,character,character,0,1062,Irreversible SHA-256 hashed patient identifier.
+patient_data,Age,numeric,double,0,69,"Age at diagnosis or cohort entry, in years."
+patient_data,Sex,character,character,0,2,Cleaned biological sex label.
+patient_data,Primary_cancer_group,character,character,0,15,Primary merged cancer group assigned at patient level.
+patient_data,N_records_group,integer,integer,0,711,Number of diagnosis/laboratory records supporting the assigned primary cancer group.
+patient_data,N_height_weight_records,integer,integer,36,36,Number of height/weight records available for the patient.
+patient_data,HEIGHT_median,numeric,double,36,74,Median recorded height in centimeters.
+patient_data,WEIGHT_median,numeric,double,36,139,Median recorded weight in kilograms.
+patient_data,HEIGHT_m,numeric,double,36,74,Median height converted to meters.
+patient_data,BMI,numeric,double,36,690,Body mass index calculated from median height and weight.
+patient_data,BMI_category,character,character,36,4,BMI category.
+patient_data,received_chemo,logical,logical,0,2,Indicator for recorded chemotherapy or targeted systemic therapy exposure.
+patient_data,received_immuno,logical,logical,0,2,Indicator for recorded immunotherapy exposure.
+patient_data,received_radiotherapy,logical,logical,0,2,Indicator for recorded radiotherapy exposure.
+patient_data,Treatment_category,character,character,0,8,Composite treatment exposure category.
+sample_count_by_group,TCGA_group_merged,character,character,0,15,Merged cancer group in the laboratory record aggregation.
+sample_count_by_group,SAMPLE,character,character,0,16,Standardized biospecimen/sample type.
+sample_count_by_group,count,integer,integer,0,137,Number of laboratory records for a cancer group and biospecimen type.
