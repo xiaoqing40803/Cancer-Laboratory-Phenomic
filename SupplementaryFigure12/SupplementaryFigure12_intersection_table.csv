@@ -1,0 +1,9 @@
+set_signature,n_markers,intersection_id
+Organ-aging chemistry,11,I1
+Inflammaging / immune,7,I2
+PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,2,I3
+PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,2,I4
+KDM / BioAge labs,1,I5
+KDM / BioAge labs + Organ-aging chemistry,1,I6
+PhenoAge labs + Inflammaging / immune,1,I7
+PhenoAge labs + KDM / BioAge labs + Inflammaging / immune + Organ-aging chemistry,1,I8

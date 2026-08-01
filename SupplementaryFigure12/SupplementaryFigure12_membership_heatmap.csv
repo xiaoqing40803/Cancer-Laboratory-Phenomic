@@ -1,0 +1,105 @@
+Marker,n_sets,set_signature,Domain,mean_marker_burden,median_marker_burden,p90_marker_burden,n_patients,Aging_set,member
+Albumin,4,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune + Organ-aging chemistry,Nutrition / protein,0.8136198287778645,0.714641868235017,1.663962588617782,1012,PhenoAge labs,1
+Albumin,4,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune + Organ-aging chemistry,Nutrition / protein,0.8136198287778645,0.714641868235017,1.663962588617782,1012,KDM / BioAge labs,1
+Albumin,4,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune + Organ-aging chemistry,Nutrition / protein,0.8136198287778645,0.714641868235017,1.663962588617782,1012,Inflammaging / immune,1
+Albumin,4,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune + Organ-aging chemistry,Nutrition / protein,0.8136198287778645,0.714641868235017,1.663962588617782,1012,Organ-aging chemistry,1
+CRP,3,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,Inflammation,0.8632531383171274,0.8769528720091645,1.5751728547509951,481,PhenoAge labs,1
+CRP,3,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,Inflammation,0.8632531383171274,0.8769528720091645,1.5751728547509951,481,KDM / BioAge labs,1
+CRP,3,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,Inflammation,0.8632531383171274,0.8769528720091645,1.5751728547509951,481,Inflammaging / immune,1
+CRP,3,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,Inflammation,0.8632531383171274,0.8769528720091645,1.5751728547509951,481,Organ-aging chemistry,0
+Creatinine,3,PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,Renal / metabolic,0.7549740351595025,0.616914514089193,1.6010194226197085,1031,PhenoAge labs,1
+Creatinine,3,PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,Renal / metabolic,0.7549740351595025,0.616914514089193,1.6010194226197085,1031,KDM / BioAge labs,1
+Creatinine,3,PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,Renal / metabolic,0.7549740351595025,0.616914514089193,1.6010194226197085,1031,Inflammaging / immune,0
+Creatinine,3,PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,Renal / metabolic,0.7549740351595025,0.616914514089193,1.6010194226197085,1031,Organ-aging chemistry,1
+ALP,3,PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,Cholestatic / biliary,0.7134421609001217,0.558497190507441,1.48160567950267,1035,PhenoAge labs,1
+ALP,3,PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,Cholestatic / biliary,0.7134421609001217,0.558497190507441,1.48160567950267,1035,KDM / BioAge labs,1
+ALP,3,PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,Cholestatic / biliary,0.7134421609001217,0.558497190507441,1.48160567950267,1035,Inflammaging / immune,0
+ALP,3,PhenoAge labs + KDM / BioAge labs + Organ-aging chemistry,Cholestatic / biliary,0.7134421609001217,0.558497190507441,1.48160567950267,1035,Organ-aging chemistry,1
+WBC,3,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,CBC / immune,0.7115320021048329,0.604199250174843,1.3246503595801964,1045,PhenoAge labs,1
+WBC,3,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,CBC / immune,0.7115320021048329,0.604199250174843,1.3246503595801964,1045,KDM / BioAge labs,1
+WBC,3,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,CBC / immune,0.7115320021048329,0.604199250174843,1.3246503595801964,1045,Inflammaging / immune,1
+WBC,3,PhenoAge labs + KDM / BioAge labs + Inflammaging / immune,CBC / immune,0.7115320021048329,0.604199250174843,1.3246503595801964,1045,Organ-aging chemistry,0
+Lymphocyte %,2,PhenoAge labs + Inflammaging / immune,CBC / immune,0.7954647030390023,0.682799243052263,1.64552461336227,1045,PhenoAge labs,1
+Lymphocyte %,2,PhenoAge labs + Inflammaging / immune,CBC / immune,0.7954647030390023,0.682799243052263,1.64552461336227,1045,KDM / BioAge labs,0
+Lymphocyte %,2,PhenoAge labs + Inflammaging / immune,CBC / immune,0.7954647030390023,0.682799243052263,1.64552461336227,1045,Inflammaging / immune,1
+Lymphocyte %,2,PhenoAge labs + Inflammaging / immune,CBC / immune,0.7954647030390023,0.682799243052263,1.64552461336227,1045,Organ-aging chemistry,0
+BUN,2,KDM / BioAge labs + Organ-aging chemistry,Renal / metabolic,0.7787395330047773,0.637551387309817,1.6695962897427106,1031,PhenoAge labs,0
+BUN,2,KDM / BioAge labs + Organ-aging chemistry,Renal / metabolic,0.7787395330047773,0.637551387309817,1.6695962897427106,1031,KDM / BioAge labs,1
+BUN,2,KDM / BioAge labs + Organ-aging chemistry,Renal / metabolic,0.7787395330047773,0.637551387309817,1.6695962897427106,1031,Inflammaging / immune,0
+BUN,2,KDM / BioAge labs + Organ-aging chemistry,Renal / metabolic,0.7787395330047773,0.637551387309817,1.6695962897427106,1031,Organ-aging chemistry,1
+Fibrinogen,1,Inflammaging / immune,Coagulation,0.8036439070834591,0.713979970402876,1.6226437780266811,872,PhenoAge labs,0
+Fibrinogen,1,Inflammaging / immune,Coagulation,0.8036439070834591,0.713979970402876,1.6226437780266811,872,KDM / BioAge labs,0
+Fibrinogen,1,Inflammaging / immune,Coagulation,0.8036439070834591,0.713979970402876,1.6226437780266811,872,Inflammaging / immune,1
+Fibrinogen,1,Inflammaging / immune,Coagulation,0.8036439070834591,0.713979970402876,1.6226437780266811,872,Organ-aging chemistry,0
+Neutrophil %,1,Inflammaging / immune,CBC / immune,0.8023247332498378,0.718346127052192,1.6271810975521503,1045,PhenoAge labs,0
+Neutrophil %,1,Inflammaging / immune,CBC / immune,0.8023247332498378,0.718346127052192,1.6271810975521503,1045,KDM / BioAge labs,0
+Neutrophil %,1,Inflammaging / immune,CBC / immune,0.8023247332498378,0.718346127052192,1.6271810975521503,1045,Inflammaging / immune,1
+Neutrophil %,1,Inflammaging / immune,CBC / immune,0.8023247332498378,0.718346127052192,1.6271810975521503,1045,Organ-aging chemistry,0
+Hemoglobin,1,KDM / BioAge labs,Hematopoietic,0.7997854519482674,0.666047750618513,1.66283673273594,1045,PhenoAge labs,0
+Hemoglobin,1,KDM / BioAge labs,Hematopoietic,0.7997854519482674,0.666047750618513,1.66283673273594,1045,KDM / BioAge labs,1
+Hemoglobin,1,KDM / BioAge labs,Hematopoietic,0.7997854519482674,0.666047750618513,1.66283673273594,1045,Inflammaging / immune,0
+Hemoglobin,1,KDM / BioAge labs,Hematopoietic,0.7997854519482674,0.666047750618513,1.66283673273594,1045,Organ-aging chemistry,0
+Monocyte %,1,Inflammaging / immune,CBC / immune,0.7941847427841051,0.681395959922197,1.63582585760751,1045,PhenoAge labs,0
+Monocyte %,1,Inflammaging / immune,CBC / immune,0.7941847427841051,0.681395959922197,1.63582585760751,1045,KDM / BioAge labs,0
+Monocyte %,1,Inflammaging / immune,CBC / immune,0.7941847427841051,0.681395959922197,1.63582585760751,1045,Inflammaging / immune,1
+Monocyte %,1,Inflammaging / immune,CBC / immune,0.7941847427841051,0.681395959922197,1.63582585760751,1045,Organ-aging chemistry,0
+Platelet,1,Inflammaging / immune,Platelet,0.7739852665569259,0.63406384876763,1.6143780866863544,1045,PhenoAge labs,0
+Platelet,1,Inflammaging / immune,Platelet,0.7739852665569259,0.63406384876763,1.6143780866863544,1045,KDM / BioAge labs,0
+Platelet,1,Inflammaging / immune,Platelet,0.7739852665569259,0.63406384876763,1.6143780866863544,1045,Inflammaging / immune,1
+Platelet,1,Inflammaging / immune,Platelet,0.7739852665569259,0.63406384876763,1.6143780866863544,1045,Organ-aging chemistry,0
+Potassium,1,Organ-aging chemistry,Electrolyte,0.773559899705682,0.615579135077249,1.65845558952864,997,PhenoAge labs,0
+Potassium,1,Organ-aging chemistry,Electrolyte,0.773559899705682,0.615579135077249,1.65845558952864,997,KDM / BioAge labs,0
+Potassium,1,Organ-aging chemistry,Electrolyte,0.773559899705682,0.615579135077249,1.65845558952864,997,Inflammaging / immune,0
+Potassium,1,Organ-aging chemistry,Electrolyte,0.773559899705682,0.615579135077249,1.65845558952864,997,Organ-aging chemistry,1
+Uric acid,1,Organ-aging chemistry,Renal / metabolic,0.7717341312667595,0.621773170458685,1.6610686297307162,1029,PhenoAge labs,0
+Uric acid,1,Organ-aging chemistry,Renal / metabolic,0.7717341312667595,0.621773170458685,1.6610686297307162,1029,KDM / BioAge labs,0
+Uric acid,1,Organ-aging chemistry,Renal / metabolic,0.7717341312667595,0.621773170458685,1.6610686297307162,1029,Inflammaging / immune,0
+Uric acid,1,Organ-aging chemistry,Renal / metabolic,0.7717341312667595,0.621773170458685,1.6610686297307162,1029,Organ-aging chemistry,1
+Chloride,1,Organ-aging chemistry,Electrolyte,0.7717257637974039,0.627755533172355,1.643954884116102,1014,PhenoAge labs,0
+Chloride,1,Organ-aging chemistry,Electrolyte,0.7717257637974039,0.627755533172355,1.643954884116102,1014,KDM / BioAge labs,0
+Chloride,1,Organ-aging chemistry,Electrolyte,0.7717257637974039,0.627755533172355,1.643954884116102,1014,Inflammaging / immune,0
+Chloride,1,Organ-aging chemistry,Electrolyte,0.7717257637974039,0.627755533172355,1.643954884116102,1014,Organ-aging chemistry,1
+GGT,1,Organ-aging chemistry,Cholestatic / biliary,0.7691337415455802,0.64662782135347,1.4523826615717066,1035,PhenoAge labs,0
+GGT,1,Organ-aging chemistry,Cholestatic / biliary,0.7691337415455802,0.64662782135347,1.4523826615717066,1035,KDM / BioAge labs,0
+GGT,1,Organ-aging chemistry,Cholestatic / biliary,0.7691337415455802,0.64662782135347,1.4523826615717066,1035,Inflammaging / immune,0
+GGT,1,Organ-aging chemistry,Cholestatic / biliary,0.7691337415455802,0.64662782135347,1.4523826615717066,1035,Organ-aging chemistry,1
+Sodium,1,Organ-aging chemistry,Electrolyte,0.7677927899932904,0.621431562763626,1.6442427032126259,1014,PhenoAge labs,0
+Sodium,1,Organ-aging chemistry,Electrolyte,0.7677927899932904,0.621431562763626,1.6442427032126259,1014,KDM / BioAge labs,0
+Sodium,1,Organ-aging chemistry,Electrolyte,0.7677927899932904,0.621431562763626,1.6442427032126259,1014,Inflammaging / immune,0
+Sodium,1,Organ-aging chemistry,Electrolyte,0.7677927899932904,0.621431562763626,1.6442427032126259,1014,Organ-aging chemistry,1
+Lymphocyte absolute,1,Inflammaging / immune,CBC / immune,0.7673655664299466,0.664556912226513,1.5929760987205166,1045,PhenoAge labs,0
+Lymphocyte absolute,1,Inflammaging / immune,CBC / immune,0.7673655664299466,0.664556912226513,1.5929760987205166,1045,KDM / BioAge labs,0
+Lymphocyte absolute,1,Inflammaging / immune,CBC / immune,0.7673655664299466,0.664556912226513,1.5929760987205166,1045,Inflammaging / immune,1
+Lymphocyte absolute,1,Inflammaging / immune,CBC / immune,0.7673655664299466,0.664556912226513,1.5929760987205166,1045,Organ-aging chemistry,0
+Calcium,1,Organ-aging chemistry,Electrolyte,0.7556838926337673,0.590735079927552,1.5910706614247156,997,PhenoAge labs,0
+Calcium,1,Organ-aging chemistry,Electrolyte,0.7556838926337673,0.590735079927552,1.5910706614247156,997,KDM / BioAge labs,0
+Calcium,1,Organ-aging chemistry,Electrolyte,0.7556838926337673,0.590735079927552,1.5910706614247156,997,Inflammaging / immune,0
+Calcium,1,Organ-aging chemistry,Electrolyte,0.7556838926337673,0.590735079927552,1.5910706614247156,997,Organ-aging chemistry,1
+Monocyte absolute,1,Inflammaging / immune,CBC / immune,0.7291740747737986,0.599361076465187,1.50227765347994,1045,PhenoAge labs,0
+Monocyte absolute,1,Inflammaging / immune,CBC / immune,0.7291740747737986,0.599361076465187,1.50227765347994,1045,KDM / BioAge labs,0
+Monocyte absolute,1,Inflammaging / immune,CBC / immune,0.7291740747737986,0.599361076465187,1.50227765347994,1045,Inflammaging / immune,1
+Monocyte absolute,1,Inflammaging / immune,CBC / immune,0.7291740747737986,0.599361076465187,1.50227765347994,1045,Organ-aging chemistry,0
+Neutrophil absolute,1,Inflammaging / immune,CBC / immune,0.7166586071798893,0.626151796380896,1.30295389904393,1045,PhenoAge labs,0
+Neutrophil absolute,1,Inflammaging / immune,CBC / immune,0.7166586071798893,0.626151796380896,1.30295389904393,1045,KDM / BioAge labs,0
+Neutrophil absolute,1,Inflammaging / immune,CBC / immune,0.7166586071798893,0.626151796380896,1.30295389904393,1045,Inflammaging / immune,1
+Neutrophil absolute,1,Inflammaging / immune,CBC / immune,0.7166586071798893,0.626151796380896,1.30295389904393,1045,Organ-aging chemistry,0
+LDH,1,Organ-aging chemistry,Tissue injury / LDH,0.6890764759491598,0.534446201071037,1.4159476129531496,599,PhenoAge labs,0
+LDH,1,Organ-aging chemistry,Tissue injury / LDH,0.6890764759491598,0.534446201071037,1.4159476129531496,599,KDM / BioAge labs,0
+LDH,1,Organ-aging chemistry,Tissue injury / LDH,0.6890764759491598,0.534446201071037,1.4159476129531496,599,Inflammaging / immune,0
+LDH,1,Organ-aging chemistry,Tissue injury / LDH,0.6890764759491598,0.534446201071037,1.4159476129531496,599,Organ-aging chemistry,1
+ALT,1,Organ-aging chemistry,Liver injury,0.597520396355875,0.497945949020832,1.0135654803451075,1035,PhenoAge labs,0
+ALT,1,Organ-aging chemistry,Liver injury,0.597520396355875,0.497945949020832,1.0135654803451075,1035,KDM / BioAge labs,0
+ALT,1,Organ-aging chemistry,Liver injury,0.597520396355875,0.497945949020832,1.0135654803451075,1035,Inflammaging / immune,0
+ALT,1,Organ-aging chemistry,Liver injury,0.597520396355875,0.497945949020832,1.0135654803451075,1035,Organ-aging chemistry,1
+Total bilirubin,1,Organ-aging chemistry,Bilirubin,0.59019410816591,0.451617622534944,1.157195729812508,1032,PhenoAge labs,0
+Total bilirubin,1,Organ-aging chemistry,Bilirubin,0.59019410816591,0.451617622534944,1.157195729812508,1032,KDM / BioAge labs,0
+Total bilirubin,1,Organ-aging chemistry,Bilirubin,0.59019410816591,0.451617622534944,1.157195729812508,1032,Inflammaging / immune,0
+Total bilirubin,1,Organ-aging chemistry,Bilirubin,0.59019410816591,0.451617622534944,1.157195729812508,1032,Organ-aging chemistry,1
+Direct bilirubin,1,Organ-aging chemistry,Bilirubin,0.5562872801928709,0.429180487373386,1.10558237016774,1032,PhenoAge labs,0
+Direct bilirubin,1,Organ-aging chemistry,Bilirubin,0.5562872801928709,0.429180487373386,1.10558237016774,1032,KDM / BioAge labs,0
+Direct bilirubin,1,Organ-aging chemistry,Bilirubin,0.5562872801928709,0.429180487373386,1.10558237016774,1032,Inflammaging / immune,0
+Direct bilirubin,1,Organ-aging chemistry,Bilirubin,0.5562872801928709,0.429180487373386,1.10558237016774,1032,Organ-aging chemistry,1
+AST,1,Organ-aging chemistry,Liver injury,0.48928137004346894,0.390745188271356,0.672911827485828,1040,PhenoAge labs,0
+AST,1,Organ-aging chemistry,Liver injury,0.48928137004346894,0.390745188271356,0.672911827485828,1040,KDM / BioAge labs,0
+AST,1,Organ-aging chemistry,Liver injury,0.48928137004346894,0.390745188271356,0.672911827485828,1040,Inflammaging / immune,0
+AST,1,Organ-aging chemistry,Liver injury,0.48928137004346894,0.390745188271356,0.672911827485828,1040,Organ-aging chemistry,1
