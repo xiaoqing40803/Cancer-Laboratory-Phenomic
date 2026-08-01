@@ -1,0 +1,13 @@
+item,verification_value
+n_marker_time_rows,160
+n_markers,40
+n_domains,12
+n_time_windows,4
+n_marker_early_late_rows,40
+n_top_increasing,12
+n_top_decreasing,12
+n_cancer_marker_shift_panel_rows,110
+n_cancer_groups_in_panel_E,14
+n_tumor_markers_excluded,0
+min_patients_per_marker_window,20
+min_windows_per_marker,3
