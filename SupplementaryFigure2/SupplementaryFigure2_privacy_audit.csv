@@ -1,0 +1,10 @@
+dataset,n_rows,n_cols,flagged_columns,privacy_audit_pass
+sample_record_counts,240,5,,TRUE
+sample_patient_counts,240,4,,TRUE
+sample_composition,32,5,,TRUE
+blood_nonblood_by_cancer,30,4,,TRUE
+blood_nonblood_patient_by_cancer,30,4,,TRUE
+nonblood_enrichment,195,9,,TRUE
+nonblood_patient_prop,195,6,,TRUE
+nonblood_profile,140,4,,TRUE
+expected_enrichment_examples,10,7,,TRUE

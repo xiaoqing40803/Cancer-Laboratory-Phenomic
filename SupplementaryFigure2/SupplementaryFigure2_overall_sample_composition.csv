@@ -1,0 +1,33 @@
+Sample_type,Biospecimen_layer,n,metric,proportion
+Whole blood,Blood-derived,283630,Records,0.43515482723756543
+Plasma,Blood-derived,238372,Records,0.36571845883112836
+Serum,Blood-derived,14544,Records,0.0223139012352119
+Urine,Non-blood compartmental,89054,Records,0.13662968650993954
+Feces,Non-blood compartmental,14783,Records,0.022680583193078762
+Sputum,Non-blood compartmental,5894,Records,0.00904277598187149
+Throat swab,Non-blood compartmental,1284,Records,0.0019699566272010508
+Bone marrow,Non-blood compartmental,1092,Records,0.0016753836736008935
+Pleural effusion,Non-blood compartmental,934,Records,0.0014329746805340977
+Lavage fluid,Non-blood compartmental,711,Records,0.0010908404688005817
+Puncture fluid,Non-blood compartmental,433,Records,6.643233797336876e-4
+Ascites,Non-blood compartmental,382,Records,5.860774389336459e-4
+Cerebrospinal fluid,Non-blood compartmental,370,Records,5.676666293336361e-4
+Secretion,Non-blood compartmental,194,Records,2.976414218668254e-4
+Pericardial effusion,Non-blood compartmental,58,Records,8.89855797333808e-5
+Tissue,Non-blood compartmental,56,Records,8.591711146671249e-5
+Whole blood,Blood-derived,1050,Patients,0.18878101402373246
+Plasma,Blood-derived,1053,Patients,0.18932038834951456
+Serum,Blood-derived,953,Patients,0.17134124415677815
+Urine,Non-blood compartmental,821,Patients,0.14760877382236606
+Feces,Non-blood compartmental,536,Patients,0.09636821287306724
+Sputum,Non-blood compartmental,385,Patients,0.06921970514203524
+Throat swab,Non-blood compartmental,390,Patients,0.07011866235167206
+Bone marrow,Non-blood compartmental,22,Patients,0.003955411722402014
+Pleural effusion,Non-blood compartmental,76,Patients,0.013664149586479683
+Lavage fluid,Non-blood compartmental,93,Patients,0.016720604099244876
+Puncture fluid,Non-blood compartmental,53,Patients,0.009528946422150306
+Ascites,Non-blood compartmental,35,Patients,0.006292700467457749
+Cerebrospinal fluid,Non-blood compartmental,10,Patients,0.0017979144192736426
+Secretion,Non-blood compartmental,28,Patients,0.005034160373966199
+Pericardial effusion,Non-blood compartmental,4,Patients,7.19165767709457e-4
+Tissue,Non-blood compartmental,53,Patients,0.009528946422150306

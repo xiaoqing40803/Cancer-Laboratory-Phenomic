@@ -1,0 +1,141 @@
+Cancer_group,Sample_type,n_records,proportion
+Lung,Urine,27288,0.7349511163780333
+Lung,Feces,4557,0.12273425085512672
+Lung,Sputum,3203,0.08626679953675025
+Lung,Throat swab,402,0.010827116270300844
+Lung,Bone marrow,31,8.349268765654879e-4
+Lung,Pleural effusion,519,0.013978291901209297
+Lung,Lavage fluid,579,0.015594279404239273
+Lung,Puncture fluid,161,0.004336233133130437
+Lung,Ascites,14,3.770637507069945e-4
+Lung,Cerebrospinal fluid,250,0.0067332812626249025
+Lung,Secretion,16,4.3093000080799375e-4
+Lung,Pericardial effusion,58,0.0015621212529289773
+Lung,Tissue,51,0.0013735893775754801
+Hepatobiliary,Urine,12136,0.7935656836461126
+Hepatobiliary,Feces,2343,0.15320734976786765
+Hepatobiliary,Sputum,334,0.021840057542666578
+Hepatobiliary,Throat swab,109,0.007127443928594782
+Hepatobiliary,Bone marrow,8,5.231151507225528e-4
+Hepatobiliary,Pleural effusion,99,0.0064735499901915905
+Hepatobiliary,Puncture fluid,100,0.00653893938403191
+Hepatobiliary,Ascites,125,0.008173674230039887
+Hepatobiliary,Secretion,39,0.0025501863597724448
+Colorectal/Intestinal,Urine,11876,0.8275958188153311
+Colorectal/Intestinal,Feces,1910,0.13310104529616726
+Colorectal/Intestinal,Sputum,180,0.012543554006968641
+Colorectal/Intestinal,Throat swab,105,0.007317073170731708
+Colorectal/Intestinal,Bone marrow,164,0.011428571428571429
+Colorectal/Intestinal,Pleural effusion,26,0.0018118466898954704
+Colorectal/Intestinal,Ascites,50,0.003484320557491289
+Colorectal/Intestinal,Secretion,39,0.0027177700348432056
+Esophageal,Urine,7119,0.7185828202281215
+Esophageal,Feces,1386,0.13990108004441304
+Esophageal,Sputum,1023,0.10326032098516201
+Esophageal,Throat swab,191,0.019279297466437872
+Esophageal,Pleural effusion,51,0.005147875239729484
+Esophageal,Lavage fluid,71,0.007166649843544968
+Esophageal,Puncture fluid,21,0.002119713334006258
+Esophageal,Ascites,38,0.0038356717472494196
+Esophageal,Secretion,6,6.056323811446452e-4
+Esophageal,Tissue,1,1.009387301907742e-4
+Gastric/Cardia,Urine,4376,0.7368243812089578
+Gastric/Cardia,Feces,1309,0.22040747600606161
+Gastric/Cardia,Sputum,109,0.018353258124263343
+Gastric/Cardia,Throat swab,75,0.012628388617612393
+Gastric/Cardia,Bone marrow,8,0.0013470281192119885
+Gastric/Cardia,Pleural effusion,7,0.00117864960431049
+Gastric/Cardia,Puncture fluid,7,0.00117864960431049
+Gastric/Cardia,Ascites,44,0.007408654655665937
+Gastric/Cardia,Secretion,4,6.735140596059942e-4
+Other/Unclassified,Urine,1993,0.795291300877893
+Other/Unclassified,Feces,304,0.12130885873902633
+Other/Unclassified,Sputum,84,0.0335195530726257
+Other/Unclassified,Throat swab,33,0.013168395849960097
+Other/Unclassified,Bone marrow,20,0.007980845969672785
+Other/Unclassified,Pleural effusion,6,0.0023942537909018356
+Other/Unclassified,Lavage fluid,11,0.004389465283320032
+Other/Unclassified,Puncture fluid,15,0.005985634477254589
+Other/Unclassified,Ascites,7,0.002793296089385475
+Other/Unclassified,Cerebrospinal fluid,21,0.008379888268156424
+Other/Unclassified,Secretion,11,0.004389465283320032
+Other/Unclassified,Tissue,1,3.990422984836393e-4
+Head and neck,Urine,7540,0.7919336204180233
+Head and neck,Feces,1189,0.12488184014284213
+Head and neck,Sputum,356,0.03739103035395441
+Head and neck,Throat swab,132,0.013864089906522424
+Head and neck,Bone marrow,147,0.015439554668627245
+Head and neck,Pleural effusion,55,0.005776704127717676
+Head and neck,Lavage fluid,26,0.0027308055876483564
+Head and neck,Puncture fluid,26,0.0027308055876483564
+Head and neck,Ascites,3,3.150929524209642e-4
+Head and neck,Secretion,47,0.004936456254595106
+Genitourinary,Urine,3705,0.8636363636363636
+Genitourinary,Feces,353,0.08228438228438228
+Genitourinary,Sputum,71,0.01655011655011655
+Genitourinary,Throat swab,43,0.010023310023310023
+Genitourinary,Bone marrow,12,0.002797202797202797
+Genitourinary,Pleural effusion,19,0.004428904428904429
+Genitourinary,Lavage fluid,10,0.002331002331002331
+Genitourinary,Puncture fluid,22,0.005128205128205128
+Genitourinary,Ascites,40,0.009324009324009324
+Genitourinary,Secretion,15,0.0034965034965034965
+Sarcoma/Bone,Urine,1850,0.8255243195002231
+Sarcoma/Bone,Feces,255,0.11378848728246319
+Sarcoma/Bone,Sputum,59,0.026327532351628737
+Sarcoma/Bone,Throat swab,27,0.012048192771084338
+Sarcoma/Bone,Bone marrow,16,0.0071396697902722
+Sarcoma/Bone,Pleural effusion,13,0.005800981704596163
+Sarcoma/Bone,Lavage fluid,4,0.00178491744756805
+Sarcoma/Bone,Puncture fluid,15,0.006693440428380187
+Sarcoma/Bone,Ascites,1,4.462293618920125e-4
+Sarcoma/Bone,Tissue,1,4.462293618920125e-4
+Pancreatic,Urine,3109,0.838231329199245
+Pancreatic,Feces,491,0.13238069560528445
+Pancreatic,Sputum,46,0.01240226476139121
+Pancreatic,Throat swab,17,0.004583445672688056
+Pancreatic,Pleural effusion,14,0.0037746023186842814
+Pancreatic,Lavage fluid,5,0.0013480722566729577
+Pancreatic,Puncture fluid,14,0.0037746023186842814
+Pancreatic,Ascites,13,0.00350498786734969
+Gynecologic,Urine,2074,0.8840579710144928
+Gynecologic,Feces,132,0.056265984654731455
+Gynecologic,Sputum,44,0.01875532821824382
+Gynecologic,Throat swab,47,0.020034100596760442
+Gynecologic,Pleural effusion,6,0.0025575447570332483
+Gynecologic,Puncture fluid,8,0.0034100596760443308
+Gynecologic,Ascites,18,0.0076726342710997444
+Gynecologic,Secretion,17,0.007246376811594203
+CNS,Urine,923,0.8278026905829596
+CNS,Feces,7,0.006278026905829596
+CNS,Sputum,115,0.1031390134529148
+CNS,Throat swab,28,0.025112107623318385
+CNS,Pleural effusion,8,0.007174887892376682
+CNS,Puncture fluid,7,0.006278026905829596
+CNS,Cerebrospinal fluid,27,0.0242152466367713
+Breast,Urine,1998,0.8426824124841839
+Breast,Feces,194,0.08182201602699284
+Breast,Sputum,43,0.018135807676086038
+Breast,Throat swab,28,0.01180936313791649
+Breast,Bone marrow,8,0.003374103753690426
+Breast,Pleural effusion,64,0.026992830029523407
+Breast,Puncture fluid,21,0.008857022353437369
+Breast,Ascites,14,0.005904681568958245
+Breast,Tissue,1,4.2176296921130323e-4
+Thoracic non-lung,Urine,1456,0.7272727272727273
+Thoracic non-lung,Feces,323,0.16133866133866134
+Thoracic non-lung,Sputum,165,0.08241758241758242
+Thoracic non-lung,Throat swab,19,0.00949050949050949
+Thoracic non-lung,Pleural effusion,26,0.012987012987012988
+Thoracic non-lung,Lavage fluid,5,0.0024975024975024975
+Thoracic non-lung,Puncture fluid,7,0.0034965034965034965
+Thoracic non-lung,Tissue,1,4.995004995004995e-4
+Hematologic,Urine,1611,0.6377672209026128
+Hematologic,Feces,30,0.011876484560570071
+Hematologic,Sputum,62,0.02454473475851148
+Hematologic,Throat swab,28,0.011084718923198733
+Hematologic,Bone marrow,678,0.2684085510688836
+Hematologic,Pleural effusion,21,0.00831353919239905
+Hematologic,Puncture fluid,9,0.0035629453681710215
+Hematologic,Ascites,15,0.0059382422802850355
+Hematologic,Cerebrospinal fluid,72,0.028503562945368172

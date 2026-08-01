@@ -1,0 +1,13 @@
+item,value
+n_sample_record_count_rows,240
+n_sample_patient_count_rows,240
+n_sample_composition_rows,32
+n_blood_nonblood_record_rows,30
+n_blood_nonblood_patient_rows,30
+n_nonblood_enrichment_rows,195
+n_nonblood_patient_prop_rows,195
+n_nonblood_profile_rows,140
+n_expected_examples_rows,10
+n_cancer_groups,15
+n_sample_types,16
+n_nonblood_sample_types,13

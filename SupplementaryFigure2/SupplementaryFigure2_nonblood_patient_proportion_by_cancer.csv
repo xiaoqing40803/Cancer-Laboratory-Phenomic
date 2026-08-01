@@ -1,0 +1,196 @@
+Cancer_group,Sample_type,n_patients_with_sample,n_total_patients,patient_proportion,label
+Lung,Urine,244,318,76.72955974842768,77
+Lung,Feces,166,318,52.20125786163522,52
+Lung,Sputum,180,318,56.60377358490566,57
+Lung,Throat swab,123,318,38.679245283018865,39
+Lung,Bone marrow,4,318,1.2578616352201257,
+Lung,Pleural effusion,32,318,10.062893081761006,10
+Lung,Lavage fluid,73,318,22.955974842767297,23
+Lung,Puncture fluid,19,318,5.9748427672955975,6
+Lung,Ascites,1,318,0.31446540880503143,
+Lung,Cerebrospinal fluid,2,318,0.6289308176100629,
+Lung,Secretion,4,318,1.2578616352201257,
+Lung,Pericardial effusion,4,318,1.2578616352201257,
+Lung,Tissue,48,318,15.09433962264151,15
+Hepatobiliary,Urine,105,135,77.77777777777777,78
+Hepatobiliary,Feces,79,135,58.51851851851852,59
+Hepatobiliary,Sputum,25,135,18.51851851851852,19
+Hepatobiliary,Throat swab,37,135,27.40740740740741,27
+Hepatobiliary,Bone marrow,1,135,0.7407407407407407,
+Hepatobiliary,Pleural effusion,11,135,8.148148148148149,8
+Hepatobiliary,Lavage fluid,0,135,0,
+Hepatobiliary,Puncture fluid,11,135,8.148148148148149,8
+Hepatobiliary,Ascites,10,135,7.407407407407407,7
+Hepatobiliary,Cerebrospinal fluid,0,135,0,
+Hepatobiliary,Secretion,2,135,1.4814814814814814,
+Hepatobiliary,Pericardial effusion,0,135,0,
+Hepatobiliary,Tissue,0,135,0,
+Colorectal/Intestinal,Urine,95,118,80.50847457627118,81
+Colorectal/Intestinal,Feces,60,118,50.847457627118644,51
+Colorectal/Intestinal,Sputum,22,118,18.64406779661017,19
+Colorectal/Intestinal,Throat swab,42,118,35.59322033898305,36
+Colorectal/Intestinal,Bone marrow,2,118,1.694915254237288,
+Colorectal/Intestinal,Pleural effusion,2,118,1.694915254237288,
+Colorectal/Intestinal,Lavage fluid,0,118,0,
+Colorectal/Intestinal,Puncture fluid,0,118,0,
+Colorectal/Intestinal,Ascites,5,118,4.237288135593221,
+Colorectal/Intestinal,Cerebrospinal fluid,0,118,0,
+Colorectal/Intestinal,Secretion,6,118,5.084745762711864,5
+Colorectal/Intestinal,Pericardial effusion,0,118,0,
+Colorectal/Intestinal,Tissue,0,118,0,
+Esophageal,Urine,77,105,73.33333333333333,73
+Esophageal,Feces,50,105,47.61904761904762,48
+Esophageal,Sputum,55,105,52.38095238095238,52
+Esophageal,Throat swab,49,105,46.666666666666664,47
+Esophageal,Bone marrow,0,105,0,
+Esophageal,Pleural effusion,6,105,5.714285714285714,6
+Esophageal,Lavage fluid,11,105,10.476190476190476,10
+Esophageal,Puncture fluid,3,105,2.857142857142857,
+Esophageal,Ascites,3,105,2.857142857142857,
+Esophageal,Cerebrospinal fluid,0,105,0,
+Esophageal,Secretion,2,105,1.9047619047619047,
+Esophageal,Pericardial effusion,0,105,0,
+Esophageal,Tissue,1,105,0.9523809523809523,
+Gastric/Cardia,Urine,62,82,75.60975609756098,76
+Gastric/Cardia,Feces,55,82,67.07317073170732,67
+Gastric/Cardia,Sputum,13,82,15.853658536585366,16
+Gastric/Cardia,Throat swab,23,82,28.048780487804876,28
+Gastric/Cardia,Bone marrow,1,82,1.2195121951219512,
+Gastric/Cardia,Pleural effusion,1,82,1.2195121951219512,
+Gastric/Cardia,Lavage fluid,0,82,0,
+Gastric/Cardia,Puncture fluid,1,82,1.2195121951219512,
+Gastric/Cardia,Ascites,4,82,4.878048780487805,
+Gastric/Cardia,Cerebrospinal fluid,0,82,0,
+Gastric/Cardia,Secretion,1,82,1.2195121951219512,
+Gastric/Cardia,Pericardial effusion,0,82,0,
+Gastric/Cardia,Tissue,0,82,0,
+Other/Unclassified,Urine,38,65,58.46153846153846,58
+Other/Unclassified,Feces,21,65,32.30769230769231,32
+Other/Unclassified,Sputum,10,65,15.384615384615385,15
+Other/Unclassified,Throat swab,18,65,27.692307692307693,28
+Other/Unclassified,Bone marrow,2,65,3.076923076923077,
+Other/Unclassified,Pleural effusion,1,65,1.5384615384615385,
+Other/Unclassified,Lavage fluid,2,65,3.076923076923077,
+Other/Unclassified,Puncture fluid,2,65,3.076923076923077,
+Other/Unclassified,Ascites,1,65,1.5384615384615385,
+Other/Unclassified,Cerebrospinal fluid,2,65,3.076923076923077,
+Other/Unclassified,Secretion,2,65,3.076923076923077,
+Other/Unclassified,Pericardial effusion,0,65,0,
+Other/Unclassified,Tissue,1,65,1.5384615384615385,
+Head and neck,Urine,56,63,88.88888888888889,89
+Head and neck,Feces,40,63,63.492063492063494,63
+Head and neck,Sputum,27,63,42.857142857142854,43
+Head and neck,Throat swab,27,63,42.857142857142854,43
+Head and neck,Bone marrow,1,63,1.5873015873015872,
+Head and neck,Pleural effusion,5,63,7.936507936507937,8
+Head and neck,Lavage fluid,2,63,3.1746031746031744,
+Head and neck,Puncture fluid,3,63,4.761904761904762,
+Head and neck,Ascites,1,63,1.5873015873015872,
+Head and neck,Cerebrospinal fluid,0,63,0,
+Head and neck,Secretion,7,63,11.11111111111111,11
+Head and neck,Pericardial effusion,0,63,0,
+Head and neck,Tissue,0,63,0,
+Genitourinary,Urine,50,61,81.9672131147541,82
+Genitourinary,Feces,20,61,32.78688524590164,33
+Genitourinary,Sputum,11,61,18.0327868852459,18
+Genitourinary,Throat swab,20,61,32.78688524590164,33
+Genitourinary,Bone marrow,2,61,3.278688524590164,
+Genitourinary,Pleural effusion,2,61,3.278688524590164,
+Genitourinary,Lavage fluid,2,61,3.278688524590164,
+Genitourinary,Puncture fluid,2,61,3.278688524590164,
+Genitourinary,Ascites,2,61,3.278688524590164,
+Genitourinary,Cerebrospinal fluid,0,61,0,
+Genitourinary,Secretion,2,61,3.278688524590164,
+Genitourinary,Pericardial effusion,0,61,0,
+Genitourinary,Tissue,0,61,0,
+Sarcoma/Bone,Urine,33,50,66,66
+Sarcoma/Bone,Feces,14,50,28,28
+Sarcoma/Bone,Sputum,7,50,14,14
+Sarcoma/Bone,Throat swab,11,50,22,22
+Sarcoma/Bone,Bone marrow,2,50,4,
+Sarcoma/Bone,Pleural effusion,2,50,4,
+Sarcoma/Bone,Lavage fluid,1,50,2,
+Sarcoma/Bone,Puncture fluid,2,50,4,
+Sarcoma/Bone,Ascites,1,50,2,
+Sarcoma/Bone,Cerebrospinal fluid,0,50,0,
+Sarcoma/Bone,Secretion,0,50,0,
+Sarcoma/Bone,Pericardial effusion,0,50,0,
+Sarcoma/Bone,Tissue,1,50,2,
+Pancreatic,Urine,30,42,71.42857142857143,71
+Pancreatic,Feces,16,42,38.095238095238095,38
+Pancreatic,Sputum,8,42,19.047619047619047,19
+Pancreatic,Throat swab,7,42,16.666666666666668,17
+Pancreatic,Bone marrow,0,42,0,
+Pancreatic,Pleural effusion,2,42,4.761904761904762,
+Pancreatic,Lavage fluid,1,42,2.380952380952381,
+Pancreatic,Puncture fluid,2,42,4.761904761904762,
+Pancreatic,Ascites,4,42,9.523809523809524,10
+Pancreatic,Cerebrospinal fluid,0,42,0,
+Pancreatic,Secretion,0,42,0,
+Pancreatic,Pericardial effusion,0,42,0,
+Pancreatic,Tissue,0,42,0,
+Gynecologic,Urine,23,36,63.888888888888886,64
+Gynecologic,Feces,11,36,30.555555555555557,31
+Gynecologic,Sputum,2,36,5.555555555555555,6
+Gynecologic,Throat swab,14,36,38.888888888888886,39
+Gynecologic,Bone marrow,0,36,0,
+Gynecologic,Pleural effusion,1,36,2.7777777777777777,
+Gynecologic,Lavage fluid,0,36,0,
+Gynecologic,Puncture fluid,1,36,2.7777777777777777,
+Gynecologic,Ascites,1,36,2.7777777777777777,
+Gynecologic,Cerebrospinal fluid,0,36,0,
+Gynecologic,Secretion,2,36,5.555555555555555,6
+Gynecologic,Pericardial effusion,0,36,0,
+Gynecologic,Tissue,0,36,0,
+CNS,Urine,15,25,60,60
+CNS,Feces,1,25,4,
+CNS,Sputum,9,25,36,36
+CNS,Throat swab,6,25,24,24
+CNS,Bone marrow,0,25,0,
+CNS,Pleural effusion,1,25,4,
+CNS,Lavage fluid,0,25,0,
+CNS,Puncture fluid,1,25,4,
+CNS,Ascites,0,25,0,
+CNS,Cerebrospinal fluid,3,25,12,12
+CNS,Secretion,0,25,0,
+CNS,Pericardial effusion,0,25,0,
+CNS,Tissue,0,25,0,
+Breast,Urine,16,21,76.19047619047619,76
+Breast,Feces,7,21,33.333333333333336,33
+Breast,Sputum,4,21,19.047619047619047,19
+Breast,Throat swab,8,21,38.095238095238095,38
+Breast,Bone marrow,1,21,4.761904761904762,
+Breast,Pleural effusion,6,21,28.571428571428573,29
+Breast,Lavage fluid,0,21,0,
+Breast,Puncture fluid,3,21,14.285714285714286,14
+Breast,Ascites,1,21,4.761904761904762,
+Breast,Cerebrospinal fluid,0,21,0,
+Breast,Secretion,0,21,0,
+Breast,Pericardial effusion,0,21,0,
+Breast,Tissue,1,21,4.761904761904762,
+Thoracic non-lung,Urine,13,17,76.47058823529412,76
+Thoracic non-lung,Feces,8,17,47.05882352941177,47
+Thoracic non-lung,Sputum,14,17,82.3529411764706,82
+Thoracic non-lung,Throat swab,10,17,58.8235294117647,59
+Thoracic non-lung,Bone marrow,0,17,0,
+Thoracic non-lung,Pleural effusion,2,17,11.764705882352942,12
+Thoracic non-lung,Lavage fluid,1,17,5.882352941176471,6
+Thoracic non-lung,Puncture fluid,1,17,5.882352941176471,6
+Thoracic non-lung,Ascites,0,17,0,
+Thoracic non-lung,Cerebrospinal fluid,0,17,0,
+Thoracic non-lung,Secretion,0,17,0,
+Thoracic non-lung,Pericardial effusion,0,17,0,
+Thoracic non-lung,Tissue,1,17,5.882352941176471,6
+Hematologic,Urine,8,11,72.72727272727273,73
+Hematologic,Feces,1,11,9.090909090909092,9
+Hematologic,Sputum,5,11,45.45454545454545,45
+Hematologic,Throat swab,3,11,27.272727272727273,27
+Hematologic,Bone marrow,6,11,54.54545454545455,55
+Hematologic,Pleural effusion,2,11,18.181818181818183,18
+Hematologic,Lavage fluid,0,11,0,
+Hematologic,Puncture fluid,2,11,18.181818181818183,18
+Hematologic,Ascites,1,11,9.090909090909092,9
+Hematologic,Cerebrospinal fluid,3,11,27.272727272727273,27
+Hematologic,Secretion,0,11,0,
+Hematologic,Pericardial effusion,0,11,0,
+Hematologic,Tissue,0,11,0,

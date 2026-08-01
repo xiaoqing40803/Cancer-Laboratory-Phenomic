@@ -1,0 +1,241 @@
+Cancer_group,Sample_type,n_patients,Biospecimen_layer
+Lung,Whole blood,317,Blood-derived
+Lung,Plasma,316,Blood-derived
+Lung,Serum,293,Blood-derived
+Lung,Urine,244,Non-blood compartmental
+Lung,Feces,166,Non-blood compartmental
+Lung,Sputum,180,Non-blood compartmental
+Lung,Throat swab,123,Non-blood compartmental
+Lung,Bone marrow,4,Non-blood compartmental
+Lung,Pleural effusion,32,Non-blood compartmental
+Lung,Lavage fluid,73,Non-blood compartmental
+Lung,Puncture fluid,19,Non-blood compartmental
+Lung,Ascites,1,Non-blood compartmental
+Lung,Cerebrospinal fluid,2,Non-blood compartmental
+Lung,Secretion,4,Non-blood compartmental
+Lung,Pericardial effusion,4,Non-blood compartmental
+Lung,Tissue,48,Non-blood compartmental
+Hepatobiliary,Whole blood,131,Blood-derived
+Hepatobiliary,Plasma,135,Blood-derived
+Hepatobiliary,Serum,124,Blood-derived
+Hepatobiliary,Urine,105,Non-blood compartmental
+Hepatobiliary,Feces,79,Non-blood compartmental
+Hepatobiliary,Sputum,25,Non-blood compartmental
+Hepatobiliary,Throat swab,37,Non-blood compartmental
+Hepatobiliary,Bone marrow,1,Non-blood compartmental
+Hepatobiliary,Pleural effusion,11,Non-blood compartmental
+Hepatobiliary,Lavage fluid,0,Non-blood compartmental
+Hepatobiliary,Puncture fluid,11,Non-blood compartmental
+Hepatobiliary,Ascites,10,Non-blood compartmental
+Hepatobiliary,Cerebrospinal fluid,0,Non-blood compartmental
+Hepatobiliary,Secretion,2,Non-blood compartmental
+Hepatobiliary,Pericardial effusion,0,Non-blood compartmental
+Hepatobiliary,Tissue,0,Non-blood compartmental
+Colorectal/Intestinal,Whole blood,117,Blood-derived
+Colorectal/Intestinal,Plasma,118,Blood-derived
+Colorectal/Intestinal,Serum,112,Blood-derived
+Colorectal/Intestinal,Urine,95,Non-blood compartmental
+Colorectal/Intestinal,Feces,60,Non-blood compartmental
+Colorectal/Intestinal,Sputum,22,Non-blood compartmental
+Colorectal/Intestinal,Throat swab,42,Non-blood compartmental
+Colorectal/Intestinal,Bone marrow,2,Non-blood compartmental
+Colorectal/Intestinal,Pleural effusion,2,Non-blood compartmental
+Colorectal/Intestinal,Lavage fluid,0,Non-blood compartmental
+Colorectal/Intestinal,Puncture fluid,0,Non-blood compartmental
+Colorectal/Intestinal,Ascites,5,Non-blood compartmental
+Colorectal/Intestinal,Cerebrospinal fluid,0,Non-blood compartmental
+Colorectal/Intestinal,Secretion,6,Non-blood compartmental
+Colorectal/Intestinal,Pericardial effusion,0,Non-blood compartmental
+Colorectal/Intestinal,Tissue,0,Non-blood compartmental
+Esophageal,Whole blood,104,Blood-derived
+Esophageal,Plasma,105,Blood-derived
+Esophageal,Serum,90,Blood-derived
+Esophageal,Urine,77,Non-blood compartmental
+Esophageal,Feces,50,Non-blood compartmental
+Esophageal,Sputum,55,Non-blood compartmental
+Esophageal,Throat swab,49,Non-blood compartmental
+Esophageal,Bone marrow,0,Non-blood compartmental
+Esophageal,Pleural effusion,6,Non-blood compartmental
+Esophageal,Lavage fluid,11,Non-blood compartmental
+Esophageal,Puncture fluid,3,Non-blood compartmental
+Esophageal,Ascites,3,Non-blood compartmental
+Esophageal,Cerebrospinal fluid,0,Non-blood compartmental
+Esophageal,Secretion,2,Non-blood compartmental
+Esophageal,Pericardial effusion,0,Non-blood compartmental
+Esophageal,Tissue,1,Non-blood compartmental
+Gastric/Cardia,Whole blood,80,Blood-derived
+Gastric/Cardia,Plasma,82,Blood-derived
+Gastric/Cardia,Serum,73,Blood-derived
+Gastric/Cardia,Urine,62,Non-blood compartmental
+Gastric/Cardia,Feces,55,Non-blood compartmental
+Gastric/Cardia,Sputum,13,Non-blood compartmental
+Gastric/Cardia,Throat swab,23,Non-blood compartmental
+Gastric/Cardia,Bone marrow,1,Non-blood compartmental
+Gastric/Cardia,Pleural effusion,1,Non-blood compartmental
+Gastric/Cardia,Lavage fluid,0,Non-blood compartmental
+Gastric/Cardia,Puncture fluid,1,Non-blood compartmental
+Gastric/Cardia,Ascites,4,Non-blood compartmental
+Gastric/Cardia,Cerebrospinal fluid,0,Non-blood compartmental
+Gastric/Cardia,Secretion,1,Non-blood compartmental
+Gastric/Cardia,Pericardial effusion,0,Non-blood compartmental
+Gastric/Cardia,Tissue,0,Non-blood compartmental
+Other/Unclassified,Whole blood,63,Blood-derived
+Other/Unclassified,Plasma,60,Blood-derived
+Other/Unclassified,Serum,50,Blood-derived
+Other/Unclassified,Urine,38,Non-blood compartmental
+Other/Unclassified,Feces,21,Non-blood compartmental
+Other/Unclassified,Sputum,10,Non-blood compartmental
+Other/Unclassified,Throat swab,18,Non-blood compartmental
+Other/Unclassified,Bone marrow,2,Non-blood compartmental
+Other/Unclassified,Pleural effusion,1,Non-blood compartmental
+Other/Unclassified,Lavage fluid,2,Non-blood compartmental
+Other/Unclassified,Puncture fluid,2,Non-blood compartmental
+Other/Unclassified,Ascites,1,Non-blood compartmental
+Other/Unclassified,Cerebrospinal fluid,2,Non-blood compartmental
+Other/Unclassified,Secretion,2,Non-blood compartmental
+Other/Unclassified,Pericardial effusion,0,Non-blood compartmental
+Other/Unclassified,Tissue,1,Non-blood compartmental
+Head and neck,Whole blood,63,Blood-derived
+Head and neck,Plasma,62,Blood-derived
+Head and neck,Serum,50,Blood-derived
+Head and neck,Urine,56,Non-blood compartmental
+Head and neck,Feces,40,Non-blood compartmental
+Head and neck,Sputum,27,Non-blood compartmental
+Head and neck,Throat swab,27,Non-blood compartmental
+Head and neck,Bone marrow,1,Non-blood compartmental
+Head and neck,Pleural effusion,5,Non-blood compartmental
+Head and neck,Lavage fluid,2,Non-blood compartmental
+Head and neck,Puncture fluid,3,Non-blood compartmental
+Head and neck,Ascites,1,Non-blood compartmental
+Head and neck,Cerebrospinal fluid,0,Non-blood compartmental
+Head and neck,Secretion,7,Non-blood compartmental
+Head and neck,Pericardial effusion,0,Non-blood compartmental
+Head and neck,Tissue,0,Non-blood compartmental
+Genitourinary,Whole blood,61,Blood-derived
+Genitourinary,Plasma,61,Blood-derived
+Genitourinary,Serum,52,Blood-derived
+Genitourinary,Urine,50,Non-blood compartmental
+Genitourinary,Feces,20,Non-blood compartmental
+Genitourinary,Sputum,11,Non-blood compartmental
+Genitourinary,Throat swab,20,Non-blood compartmental
+Genitourinary,Bone marrow,2,Non-blood compartmental
+Genitourinary,Pleural effusion,2,Non-blood compartmental
+Genitourinary,Lavage fluid,2,Non-blood compartmental
+Genitourinary,Puncture fluid,2,Non-blood compartmental
+Genitourinary,Ascites,2,Non-blood compartmental
+Genitourinary,Cerebrospinal fluid,0,Non-blood compartmental
+Genitourinary,Secretion,2,Non-blood compartmental
+Genitourinary,Pericardial effusion,0,Non-blood compartmental
+Genitourinary,Tissue,0,Non-blood compartmental
+Sarcoma/Bone,Whole blood,47,Blood-derived
+Sarcoma/Bone,Plasma,50,Blood-derived
+Sarcoma/Bone,Serum,44,Blood-derived
+Sarcoma/Bone,Urine,33,Non-blood compartmental
+Sarcoma/Bone,Feces,14,Non-blood compartmental
+Sarcoma/Bone,Sputum,7,Non-blood compartmental
+Sarcoma/Bone,Throat swab,11,Non-blood compartmental
+Sarcoma/Bone,Bone marrow,2,Non-blood compartmental
+Sarcoma/Bone,Pleural effusion,2,Non-blood compartmental
+Sarcoma/Bone,Lavage fluid,1,Non-blood compartmental
+Sarcoma/Bone,Puncture fluid,2,Non-blood compartmental
+Sarcoma/Bone,Ascites,1,Non-blood compartmental
+Sarcoma/Bone,Cerebrospinal fluid,0,Non-blood compartmental
+Sarcoma/Bone,Secretion,0,Non-blood compartmental
+Sarcoma/Bone,Pericardial effusion,0,Non-blood compartmental
+Sarcoma/Bone,Tissue,1,Non-blood compartmental
+Pancreatic,Whole blood,41,Blood-derived
+Pancreatic,Plasma,42,Blood-derived
+Pancreatic,Serum,36,Blood-derived
+Pancreatic,Urine,30,Non-blood compartmental
+Pancreatic,Feces,16,Non-blood compartmental
+Pancreatic,Sputum,8,Non-blood compartmental
+Pancreatic,Throat swab,7,Non-blood compartmental
+Pancreatic,Bone marrow,0,Non-blood compartmental
+Pancreatic,Pleural effusion,2,Non-blood compartmental
+Pancreatic,Lavage fluid,1,Non-blood compartmental
+Pancreatic,Puncture fluid,2,Non-blood compartmental
+Pancreatic,Ascites,4,Non-blood compartmental
+Pancreatic,Cerebrospinal fluid,0,Non-blood compartmental
+Pancreatic,Secretion,0,Non-blood compartmental
+Pancreatic,Pericardial effusion,0,Non-blood compartmental
+Pancreatic,Tissue,0,Non-blood compartmental
+Gynecologic,Whole blood,35,Blood-derived
+Gynecologic,Plasma,35,Blood-derived
+Gynecologic,Serum,30,Blood-derived
+Gynecologic,Urine,23,Non-blood compartmental
+Gynecologic,Feces,11,Non-blood compartmental
+Gynecologic,Sputum,2,Non-blood compartmental
+Gynecologic,Throat swab,14,Non-blood compartmental
+Gynecologic,Bone marrow,0,Non-blood compartmental
+Gynecologic,Pleural effusion,1,Non-blood compartmental
+Gynecologic,Lavage fluid,0,Non-blood compartmental
+Gynecologic,Puncture fluid,1,Non-blood compartmental
+Gynecologic,Ascites,1,Non-blood compartmental
+Gynecologic,Cerebrospinal fluid,0,Non-blood compartmental
+Gynecologic,Secretion,2,Non-blood compartmental
+Gynecologic,Pericardial effusion,0,Non-blood compartmental
+Gynecologic,Tissue,0,Non-blood compartmental
+CNS,Whole blood,23,Blood-derived
+CNS,Plasma,24,Blood-derived
+CNS,Serum,17,Blood-derived
+CNS,Urine,15,Non-blood compartmental
+CNS,Feces,1,Non-blood compartmental
+CNS,Sputum,9,Non-blood compartmental
+CNS,Throat swab,6,Non-blood compartmental
+CNS,Bone marrow,0,Non-blood compartmental
+CNS,Pleural effusion,1,Non-blood compartmental
+CNS,Lavage fluid,0,Non-blood compartmental
+CNS,Puncture fluid,1,Non-blood compartmental
+CNS,Ascites,0,Non-blood compartmental
+CNS,Cerebrospinal fluid,3,Non-blood compartmental
+CNS,Secretion,0,Non-blood compartmental
+CNS,Pericardial effusion,0,Non-blood compartmental
+CNS,Tissue,0,Non-blood compartmental
+Breast,Whole blood,20,Blood-derived
+Breast,Plasma,20,Blood-derived
+Breast,Serum,17,Blood-derived
+Breast,Urine,16,Non-blood compartmental
+Breast,Feces,7,Non-blood compartmental
+Breast,Sputum,4,Non-blood compartmental
+Breast,Throat swab,8,Non-blood compartmental
+Breast,Bone marrow,1,Non-blood compartmental
+Breast,Pleural effusion,6,Non-blood compartmental
+Breast,Lavage fluid,0,Non-blood compartmental
+Breast,Puncture fluid,3,Non-blood compartmental
+Breast,Ascites,1,Non-blood compartmental
+Breast,Cerebrospinal fluid,0,Non-blood compartmental
+Breast,Secretion,0,Non-blood compartmental
+Breast,Pericardial effusion,0,Non-blood compartmental
+Breast,Tissue,1,Non-blood compartmental
+Thoracic non-lung,Whole blood,17,Blood-derived
+Thoracic non-lung,Plasma,17,Blood-derived
+Thoracic non-lung,Serum,15,Blood-derived
+Thoracic non-lung,Urine,13,Non-blood compartmental
+Thoracic non-lung,Feces,8,Non-blood compartmental
+Thoracic non-lung,Sputum,14,Non-blood compartmental
+Thoracic non-lung,Throat swab,10,Non-blood compartmental
+Thoracic non-lung,Bone marrow,0,Non-blood compartmental
+Thoracic non-lung,Pleural effusion,2,Non-blood compartmental
+Thoracic non-lung,Lavage fluid,1,Non-blood compartmental
+Thoracic non-lung,Puncture fluid,1,Non-blood compartmental
+Thoracic non-lung,Ascites,0,Non-blood compartmental
+Thoracic non-lung,Cerebrospinal fluid,0,Non-blood compartmental
+Thoracic non-lung,Secretion,0,Non-blood compartmental
+Thoracic non-lung,Pericardial effusion,0,Non-blood compartmental
+Thoracic non-lung,Tissue,1,Non-blood compartmental
+Hematologic,Whole blood,11,Blood-derived
+Hematologic,Plasma,11,Blood-derived
+Hematologic,Serum,10,Blood-derived
+Hematologic,Urine,8,Non-blood compartmental
+Hematologic,Feces,1,Non-blood compartmental
+Hematologic,Sputum,5,Non-blood compartmental
+Hematologic,Throat swab,3,Non-blood compartmental
+Hematologic,Bone marrow,6,Non-blood compartmental
+Hematologic,Pleural effusion,2,Non-blood compartmental
+Hematologic,Lavage fluid,0,Non-blood compartmental
+Hematologic,Puncture fluid,2,Non-blood compartmental
+Hematologic,Ascites,1,Non-blood compartmental
+Hematologic,Cerebrospinal fluid,3,Non-blood compartmental
+Hematologic,Secretion,0,Non-blood compartmental
+Hematologic,Pericardial effusion,0,Non-blood compartmental
+Hematologic,Tissue,0,Non-blood compartmental
