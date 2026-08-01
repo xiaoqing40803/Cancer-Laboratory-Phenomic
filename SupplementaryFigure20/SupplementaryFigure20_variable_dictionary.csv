@@ -1,0 +1,45 @@
+dataset,variable,class,type,n_missing,n_unique,description
+sanity_summary,Object,character,character,0,3,Internal object name summarized for sanity checking.
+sanity_summary,N_rows,integer,integer,0,2,Number of rows in internal object.
+sanity_summary,N_unique_ID,integer,integer,0,2,Number of unique patient IDs in internal object.
+sanity_summary,N_duplicated_ID,integer,integer,0,1,Number of duplicated patient IDs in internal object.
+correlation_matrix,Var1,character,character,0,13,First variable in correlation matrix.
+correlation_matrix,Var2,character,character,0,13,Second variable in correlation matrix.
+correlation_matrix,rho,numeric,double,0,79,Spearman correlation coefficient.
+correlation_matrix,Var1_label,character,character,0,13,Display label for first variable.
+correlation_matrix,Var2_label,character,character,0,13,Display label for second variable.
+scatter_rho,Index,character,character,0,4,Conventional laboratory index label.
+scatter_rho,rho,numeric,double,0,4,Spearman correlation coefficient.
+scatter_rho,label,character,character,0,4,Plot annotation label.
+binned_relationships,Index,character,character,0,4,Conventional laboratory index label.
+binned_relationships,x_bin_start,numeric,double,0,69,Lower bound of binned x-axis interval.
+binned_relationships,x_bin_end,numeric,double,0,68,Upper bound of binned x-axis interval.
+binned_relationships,x_mid,numeric,double,0,74,Midpoint of binned x-axis interval.
+binned_relationships,y_mean,numeric,double,0,115,Mean core vulnerability z-score within bin.
+binned_relationships,y_se,numeric,double,15,100,Standard error of core vulnerability z-score within bin.
+binned_relationships,y_median,numeric,double,0,115,Median core vulnerability z-score within bin.
+binned_relationships,n_patients,integer,integer,0,53,Number of patients in bin.
+adjusted_cox,Variable,character,character,0,13,Model predictor variable.
+adjusted_cox,Label,character,character,0,13,Display label.
+adjusted_cox,Group,character,character,0,2,Predictor group.
+adjusted_cox,N,integer,integer,0,10,Number of patients in model.
+adjusted_cox,Events,integer,integer,0,10,Number of events in model.
+adjusted_cox,hazard_ratio,numeric,double,0,13,Hazard ratio per one standard deviation increase.
+adjusted_cox,conf_low,numeric,double,0,13,Lower 95% confidence interval bound.
+adjusted_cox,conf_high,numeric,double,0,13,Upper 95% confidence interval bound.
+adjusted_cox,p_value,numeric,double,0,13,Wald p-value.
+cindex,Model,character,character,0,11,Prediction model label.
+cindex,N,integer,integer,0,10,Number of patients in model.
+cindex,Events,integer,integer,0,10,Number of events in model.
+cindex,C_index,numeric,double,0,11,Apparent concordance index.
+cindex,Is_host,logical,logical,0,2,Whether model includes host-system vulnerability score.
+residual_cox,Variable,character,character,0,2,Model predictor variable.
+residual_cox,Label,character,character,0,2,Display label.
+residual_cox,N,integer,integer,0,1,Number of patients in model.
+residual_cox,Events,integer,integer,0,1,Number of events in model.
+residual_cox,hazard_ratio,numeric,double,0,2,Hazard ratio per one standard deviation increase.
+residual_cox,conf_low,numeric,double,0,2,Lower 95% confidence interval bound.
+residual_cox,conf_high,numeric,double,0,2,Upper 95% confidence interval bound.
+residual_cox,p_value,numeric,double,0,2,Wald p-value.
+verification,item,character,character,0,7,
+verification,verification_value,integer,integer,0,6,Aggregate verification value.
