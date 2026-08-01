@@ -1,0 +1,76 @@
+dataset,variable,class,type,n_missing,n_unique,description
+temporal_split_summary,Temporal_split,character,character,0,2,Temporal development or validation subset.
+temporal_split_summary,N,integer,integer,0,2,Number of patients in aggregate group or model.
+temporal_split_summary,Events,integer,integer,0,2,Number of events in aggregate group or model.
+temporal_split_summary,Median_age,numeric,double,0,2,Median age in aggregate temporal subset.
+temporal_split_summary,Median_followup,numeric,double,0,2,Median follow-up time in aggregate temporal subset.
+temporal_split_summary,Core_available,integer,integer,0,2,Number with core vulnerability score available.
+temporal_split_summary,Extended_available,integer,integer,0,2,Number with extended vulnerability score available.
+calendar_year_event_composition,baseline_year,integer,integer,0,7,Baseline laboratory calendar year.
+calendar_year_event_composition,Temporal_split,character,character,0,2,Temporal development or validation subset.
+calendar_year_event_composition,OS_event,integer,integer,0,2,Aggregate event-status code used for year-level composition.
+calendar_year_event_composition,n,integer,integer,0,14,Aggregate count.
+calendar_year_event_composition,Event_status,character,character,0,2,Event-status label.
+temporal_cox_fully_adjusted,Variable,character,character,0,2,Model predictor variable.
+temporal_cox_fully_adjusted,Score,character,character,0,2,Vulnerability score label.
+temporal_cox_fully_adjusted,Temporal_split,character,character,0,2,Temporal development or validation subset.
+temporal_cox_fully_adjusted,N,integer,integer,0,4,Number of patients in aggregate group or model.
+temporal_cox_fully_adjusted,Events,integer,integer,0,4,Number of events in aggregate group or model.
+temporal_cox_fully_adjusted,hazard_ratio,numeric,double,0,4,Hazard ratio.
+temporal_cox_fully_adjusted,conf_low,numeric,double,0,4,Lower 95% confidence interval bound.
+temporal_cox_fully_adjusted,conf_high,numeric,double,0,4,Upper 95% confidence interval bound.
+temporal_cox_fully_adjusted,p_value,numeric,double,0,4,P-value.
+temporal_cindex_fully_adjusted,Model,character,character,0,3,Prediction model label.
+temporal_cindex_fully_adjusted,Temporal_split,character,character,0,2,Temporal development or validation subset.
+temporal_cindex_fully_adjusted,N,integer,integer,0,6,Number of patients in aggregate group or model.
+temporal_cindex_fully_adjusted,Events,integer,integer,0,6,Number of events in aggregate group or model.
+temporal_cindex_fully_adjusted,C_index,numeric,double,0,6,Apparent C-index.
+sparse_panel_summary,Temporal_split,character,character,0,2,Temporal development or validation subset.
+sparse_panel_summary,N,integer,integer,0,2,Number of patients in aggregate group or model.
+sparse_panel_summary,Spearman_rho,numeric,double,0,2,Spearman correlation between full and sparse burden.
+sparse_panel_summary,Pearson_r,numeric,double,0,2,Pearson correlation between full and sparse burden.
+sparse_panel_binned,Temporal_split,character,character,0,2,Temporal development or validation subset.
+sparse_panel_binned,x_bin_start,numeric,double,0,34,Full burden bin lower bound.
+sparse_panel_binned,x_bin_end,numeric,double,0,34,Full burden bin upper bound.
+sparse_panel_binned,x_mid,numeric,double,0,32,Full burden bin midpoint.
+sparse_panel_binned,y_mean,numeric,double,0,51,Mean sparse burden within full-burden bin.
+sparse_panel_binned,y_se,numeric,double,10,41,Standard error of sparse burden within bin.
+sparse_panel_binned,y_median,numeric,double,0,51,Median sparse burden within bin.
+sparse_panel_binned,n_patients,integer,integer,0,27,Number of patients in aggregate bin.
+repeated_split_hr_results,Split,character,character,0,2,Repeated split-sample subset.
+repeated_split_hr_results,Iteration,integer,integer,0,100,Repeated split iteration index.
+repeated_split_hr_results,Variable,character,character,0,1,Model predictor variable.
+repeated_split_hr_results,N,integer,integer,0,24,Number of patients in aggregate group or model.
+repeated_split_hr_results,Events,integer,integer,0,60,Number of events in aggregate group or model.
+repeated_split_hr_results,hazard_ratio,numeric,double,0,200,Hazard ratio.
+repeated_split_hr_results,conf_low,numeric,double,0,200,Lower 95% confidence interval bound.
+repeated_split_hr_results,conf_high,numeric,double,0,200,Upper 95% confidence interval bound.
+repeated_split_hr_results,p_value,numeric,double,0,200,P-value.
+repeated_split_hr_summary,Split,character,character,0,2,Repeated split-sample subset.
+repeated_split_hr_summary,N_iter,integer,integer,0,1,Number of valid iterations.
+repeated_split_hr_summary,Median_HR,numeric,double,0,2,Median hazard ratio across repeated splits.
+repeated_split_hr_summary,Q1_HR,numeric,double,0,2,First quartile of HR across repeated splits.
+repeated_split_hr_summary,Q3_HR,numeric,double,0,2,Third quartile of HR across repeated splits.
+repeated_split_hr_summary,Prop_HR_gt_1,numeric,double,0,2,Proportion of repeated splits with HR greater than 1.
+temporal_cox_parsimonious,Variable,character,character,0,2,Model predictor variable.
+temporal_cox_parsimonious,Score,character,character,0,2,Vulnerability score label.
+temporal_cox_parsimonious,Temporal_split,character,character,0,2,Temporal development or validation subset.
+temporal_cox_parsimonious,N,integer,integer,0,4,Number of patients in aggregate group or model.
+temporal_cox_parsimonious,Events,integer,integer,0,4,Number of events in aggregate group or model.
+temporal_cox_parsimonious,hazard_ratio,numeric,double,0,4,Hazard ratio.
+temporal_cox_parsimonious,conf_low,numeric,double,0,4,Lower 95% confidence interval bound.
+temporal_cox_parsimonious,conf_high,numeric,double,0,4,Upper 95% confidence interval bound.
+temporal_cox_parsimonious,p_value,numeric,double,0,4,P-value.
+temporal_cindex_parsimonious,Model,character,character,0,3,Prediction model label.
+temporal_cindex_parsimonious,Temporal_split,character,character,0,2,Temporal development or validation subset.
+temporal_cindex_parsimonious,N,integer,integer,0,6,Number of patients in aggregate group or model.
+temporal_cindex_parsimonious,Events,integer,integer,0,6,Number of events in aggregate group or model.
+temporal_cindex_parsimonious,C_index,numeric,double,0,6,Apparent C-index.
+repeated_split_hr_summary_parsimonious,Split,character,character,0,2,Repeated split-sample subset.
+repeated_split_hr_summary_parsimonious,N_iter,integer,integer,0,1,Number of valid iterations.
+repeated_split_hr_summary_parsimonious,Median_HR,numeric,double,0,2,Median hazard ratio across repeated splits.
+repeated_split_hr_summary_parsimonious,Q1_HR,numeric,double,0,2,First quartile of HR across repeated splits.
+repeated_split_hr_summary_parsimonious,Q3_HR,numeric,double,0,2,Third quartile of HR across repeated splits.
+repeated_split_hr_summary_parsimonious,Prop_HR_gt_1,numeric,double,0,2,Proportion of repeated splits with HR greater than 1.
+verification,item,character,character,0,13,
+verification,verification_value,numeric,double,0,8,Aggregate verification value.

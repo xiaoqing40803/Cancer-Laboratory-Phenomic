@@ -1,0 +1,15 @@
+baseline_year,Temporal_split,OS_event,n,Event_status
+2020,Development: 2020-2023,0,19,Censored
+2020,Development: 2020-2023,1,101,Death
+2021,Development: 2020-2023,0,46,Censored
+2021,Development: 2020-2023,1,209,Death
+2022,Development: 2020-2023,0,50,Censored
+2022,Development: 2020-2023,1,118,Death
+2023,Development: 2020-2023,0,73,Censored
+2023,Development: 2020-2023,1,88,Death
+2024,Validation: 2024-2026,0,99,Censored
+2024,Validation: 2024-2026,1,59,Death
+2025,Validation: 2024-2026,0,129,Censored
+2025,Validation: 2024-2026,1,10,Death
+2026,Validation: 2024-2026,0,31,Censored
+2026,Validation: 2024-2026,1,1,Death
