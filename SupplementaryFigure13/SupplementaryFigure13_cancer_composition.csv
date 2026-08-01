@@ -1,0 +1,63 @@
+Archetype,Cancer_group,n,archetype_total,proportion
+A1: Increasing,Breast,2,35,0.05714285714285714
+A1: Increasing,CNS,2,35,0.05714285714285714
+A1: Increasing,Colorectal/Intestinal,3,35,0.08571428571428572
+A1: Increasing,Esophageal,1,35,0.02857142857142857
+A1: Increasing,Gastric/Cardia,2,35,0.05714285714285714
+A1: Increasing,Genitourinary,2,35,0.05714285714285714
+A1: Increasing,Gynecologic,4,35,0.11428571428571428
+A1: Increasing,Head and neck,3,35,0.08571428571428572
+A1: Increasing,Hepatobiliary,4,35,0.11428571428571428
+A1: Increasing,Lung,5,35,0.14285714285714285
+A1: Increasing,Other/Unclassified,2,35,0.05714285714285714
+A1: Increasing,Pancreatic,2,35,0.05714285714285714
+A1: Increasing,Sarcoma/Bone,1,35,0.02857142857142857
+A1: Increasing,Thoracic non-lung,2,35,0.05714285714285714
+A2: Late rising,CNS,1,23,0.043478260869565216
+A2: Late rising,Colorectal/Intestinal,2,23,0.08695652173913043
+A2: Late rising,Esophageal,5,23,0.21739130434782608
+A2: Late rising,Gastric/Cardia,4,23,0.17391304347826086
+A2: Late rising,Genitourinary,1,23,0.043478260869565216
+A2: Late rising,Gynecologic,2,23,0.08695652173913043
+A2: Late rising,Head and neck,3,23,0.13043478260869565
+A2: Late rising,Hepatobiliary,1,23,0.043478260869565216
+A2: Late rising,Lung,1,23,0.043478260869565216
+A2: Late rising,Pancreatic,1,23,0.043478260869565216
+A2: Late rising,Sarcoma/Bone,1,23,0.043478260869565216
+A2: Late rising,Thoracic non-lung,1,23,0.043478260869565216
+A3: Transient peak,Breast,3,27,0.1111111111111111
+A3: Transient peak,CNS,4,27,0.14814814814814814
+A3: Transient peak,Colorectal/Intestinal,4,27,0.14814814814814814
+A3: Transient peak,Esophageal,1,27,0.037037037037037035
+A3: Transient peak,Gynecologic,1,27,0.037037037037037035
+A3: Transient peak,Head and neck,1,27,0.037037037037037035
+A3: Transient peak,Hepatobiliary,2,27,0.07407407407407407
+A3: Transient peak,Lung,2,27,0.07407407407407407
+A3: Transient peak,Pancreatic,2,27,0.07407407407407407
+A3: Transient peak,Sarcoma/Bone,3,27,0.1111111111111111
+A3: Transient peak,Thoracic non-lung,4,27,0.14814814814814814
+A4: Early decrease,Breast,1,29,0.034482758620689655
+A4: Early decrease,Colorectal/Intestinal,2,29,0.06896551724137931
+A4: Early decrease,Esophageal,4,29,0.13793103448275862
+A4: Early decrease,Gastric/Cardia,3,29,0.10344827586206896
+A4: Early decrease,Genitourinary,4,29,0.13793103448275862
+A4: Early decrease,Head and neck,3,29,0.10344827586206896
+A4: Early decrease,Hepatobiliary,3,29,0.10344827586206896
+A4: Early decrease,Lung,3,29,0.10344827586206896
+A4: Early decrease,Pancreatic,2,29,0.06896551724137931
+A4: Early decrease,Sarcoma/Bone,3,29,0.10344827586206896
+A4: Early decrease,Thoracic non-lung,1,29,0.034482758620689655
+A5: Late decrease,Breast,3,28,0.10714285714285714
+A5: Late decrease,CNS,2,28,0.07142857142857142
+A5: Late decrease,Colorectal/Intestinal,1,28,0.03571428571428571
+A5: Late decrease,Esophageal,1,28,0.03571428571428571
+A5: Late decrease,Gastric/Cardia,3,28,0.10714285714285714
+A5: Late decrease,Genitourinary,4,28,0.14285714285714285
+A5: Late decrease,Gynecologic,2,28,0.07142857142857142
+A5: Late decrease,Head and neck,2,28,0.07142857142857142
+A5: Late decrease,Hepatobiliary,2,28,0.07142857142857142
+A5: Late decrease,Lung,1,28,0.03571428571428571
+A5: Late decrease,Other/Unclassified,1,28,0.03571428571428571
+A5: Late decrease,Pancreatic,3,28,0.10714285714285714
+A5: Late decrease,Sarcoma/Bone,2,28,0.07142857142857142
+A5: Late decrease,Thoracic non-lung,1,28,0.03571428571428571

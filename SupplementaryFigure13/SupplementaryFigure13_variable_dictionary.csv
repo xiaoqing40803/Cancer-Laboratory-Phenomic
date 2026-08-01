@@ -1,0 +1,83 @@
+dataset,variable,class,type,n_missing,n_unique,description
+cancer_domain_time,Cancer_group,character,character,0,14,Cancer group label.
+cancer_domain_time,Domain,character,character,0,12,Host-system domain.
+cancer_domain_time,time_window,character,character,0,4,Baseline-aligned follow-up window.
+cancer_domain_time,time_index,integer,integer,0,4,Ordinal index of follow-up window.
+cancer_domain_time,mean_score,numeric,double,0,568,Cancer-domain-window aggregate mean score.
+cancer_domain_time,median_score,numeric,double,0,559,Cancer-domain-window aggregate median score.
+cancer_domain_time,sd_score,numeric,double,6,562,Aggregate standard deviation across patients.
+cancer_domain_time,se_score,numeric,double,6,562,Aggregate standard error across patients.
+cancer_domain_time,n_patients,integer,integer,0,103,Number of patients contributing to aggregate trajectory point.
+cancer_domain_time,n_records,integer,integer,0,374,Number of records contributing to aggregate trajectory point.
+trajectory_meta,trajectory_id,character,character,0,142,Cancer-domain trajectory identifier; not a patient identifier.
+trajectory_meta,Cancer_group,character,character,0,14,Cancer group label.
+trajectory_meta,Domain,character,character,0,12,Host-system domain.
+trajectory_meta,cluster_raw,integer,integer,0,5,Raw k-means cluster index.
+trajectory_meta,Archetype,character,character,0,5,Readable trajectory archetype label.
+trajectory_meta,0-3 m,numeric,double,0,142,
+trajectory_meta,3-6 m,numeric,double,0,142,
+trajectory_meta,6-12 m,numeric,double,0,142,
+trajectory_meta,12-24 m,numeric,double,0,142,
+trajectory_meta,archetype_rank,integer,integer,0,5,Archetype rank after ordering.
+trajectory_long_clustered,trajectory_id,character,character,0,142,Cancer-domain trajectory identifier; not a patient identifier.
+trajectory_long_clustered,time_window,character,character,0,4,Baseline-aligned follow-up window.
+trajectory_long_clustered,time_index,integer,integer,0,4,Ordinal index of follow-up window.
+trajectory_long_clustered,mean_score_interp,numeric,double,0,568,Interpolated aggregate trajectory score.
+trajectory_long_clustered,Cancer_group,character,character,0,14,Cancer group label.
+trajectory_long_clustered,Domain,character,character,0,12,Host-system domain.
+trajectory_long_clustered,cluster_raw,integer,integer,0,5,Raw k-means cluster index.
+trajectory_long_clustered,Archetype,character,character,0,5,Readable trajectory archetype label.
+trajectory_long_scaled,trajectory_id,character,character,0,142,Cancer-domain trajectory identifier; not a patient identifier.
+trajectory_long_scaled,time_window,character,character,0,4,Baseline-aligned follow-up window.
+trajectory_long_scaled,time_index,integer,integer,0,4,Ordinal index of follow-up window.
+trajectory_long_scaled,scaled_score,numeric,double,0,568,Shape-normalized aggregate trajectory score.
+trajectory_long_scaled,Cancer_group,character,character,0,14,Cancer group label.
+trajectory_long_scaled,Domain,character,character,0,12,Host-system domain.
+trajectory_long_scaled,cluster_raw,integer,integer,0,5,Raw k-means cluster index.
+trajectory_long_scaled,Archetype,character,character,0,5,Readable trajectory archetype label.
+archetype_summary,Archetype,character,character,0,5,Readable trajectory archetype label.
+archetype_summary,time_window,character,character,0,4,Baseline-aligned follow-up window.
+archetype_summary,time_index,integer,integer,0,4,Ordinal index of follow-up window.
+archetype_summary,mean_score,numeric,double,0,20,Cancer-domain-window aggregate mean score.
+archetype_summary,se_score,numeric,double,0,20,Aggregate standard error across patients.
+archetype_summary,n_trajectories,integer,integer,0,5,Number of cancer-domain trajectories.
+archetype_summary_scaled,Archetype,character,character,0,5,Readable trajectory archetype label.
+archetype_summary_scaled,time_window,character,character,0,4,Baseline-aligned follow-up window.
+archetype_summary_scaled,time_index,integer,integer,0,4,Ordinal index of follow-up window.
+archetype_summary_scaled,mean_scaled_score,numeric,double,0,20,Mean shape-normalized archetype trajectory score.
+archetype_summary_scaled,se_scaled_score,numeric,double,0,20,Standard error of shape-normalized archetype score.
+archetype_summary_scaled,n_trajectories,integer,integer,0,5,Number of cancer-domain trajectories.
+domain_composition,Archetype,character,character,0,5,Readable trajectory archetype label.
+domain_composition,Domain,character,character,0,12,Host-system domain.
+domain_composition,n,integer,integer,0,9,Count of trajectories in composition table.
+domain_composition,archetype_total,integer,integer,0,5,Total number of trajectories in archetype.
+domain_composition,proportion,numeric,double,0,24,Proportion of trajectories in composition table.
+domain_preference,Archetype,character,character,0,5,Readable trajectory archetype label.
+domain_preference,Domain,character,character,0,12,Host-system domain.
+domain_preference,observed,integer,integer,0,10,Observed count for archetype-domain combination.
+domain_preference,domain_total,integer,integer,0,5,Total number of trajectories in domain.
+domain_preference,archetype_total,integer,integer,0,5,Total number of trajectories in archetype.
+domain_preference,expected,numeric,double,0,25,Expected count under independence.
+domain_preference,log2_oe,numeric,double,0,48,Log2 observed-to-expected enrichment.
+domain_preference,standardized_residual,numeric,double,0,48,Standardized residual from expected count.
+cancer_composition,Archetype,character,character,0,5,Readable trajectory archetype label.
+cancer_composition,Cancer_group,character,character,0,14,Cancer group label.
+cancer_composition,n,integer,integer,0,5,Count of trajectories in composition table.
+cancer_composition,archetype_total,integer,integer,0,5,Total number of trajectories in archetype.
+cancer_composition,proportion,numeric,double,0,21,Proportion of trajectories in composition table.
+cluster_sensitivity,k,integer,integer,0,7,Number of trajectory archetypes used in clustering sensitivity.
+cluster_sensitivity,total_withinss,numeric,double,0,7,Total within-cluster sum of squares.
+cluster_sensitivity,between_ratio,numeric,double,0,7,Between-cluster variance ratio.
+cluster_sensitivity,mean_centroid_correlation,numeric,double,0,7,Mean trajectory-to-centroid correlation.
+cluster_sensitivity,median_centroid_correlation,numeric,double,0,7,Median trajectory-to-centroid correlation.
+trajectory_heatmap,trajectory_id,character,character,0,142,Cancer-domain trajectory identifier; not a patient identifier.
+trajectory_heatmap,time_window,character,character,0,4,Baseline-aligned follow-up window.
+trajectory_heatmap,time_index,integer,integer,0,4,Ordinal index of follow-up window.
+trajectory_heatmap,scaled_score,numeric,double,0,568,Shape-normalized aggregate trajectory score.
+trajectory_heatmap,Cancer_group,character,character,0,14,Cancer group label.
+trajectory_heatmap,Domain,character,character,0,12,Host-system domain.
+trajectory_heatmap,cluster_raw,integer,integer,0,5,Raw k-means cluster index.
+trajectory_heatmap,Archetype,character,character,0,5,Readable trajectory archetype label.
+trajectory_heatmap,trajectory_order,integer,integer,0,142,Plotting order of trajectory heatmap rows.
+trajectory_heatmap,trajectory_label,character,character,0,142,Cancer-domain trajectory display label.
+trajectory_heatmap,trajectory_label_short,character,character,0,1,Shortened trajectory display label.

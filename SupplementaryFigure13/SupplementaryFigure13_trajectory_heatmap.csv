@@ -1,0 +1,569 @@
+trajectory_id,time_window,time_index,scaled_score,Cancer_group,Domain,cluster_raw,Archetype,trajectory_order,trajectory_label,trajectory_label_short
+Breast | Bilirubin,0-3 m,1,0.9679311380558879,Breast,Bilirubin,4,A4: Early decrease,86,Breast | Bilirubin,1. Colorectal/Intestinal
+Breast | Bilirubin,3-6 m,2,-1.3803750259831156,Breast,Bilirubin,4,A4: Early decrease,86,Breast | Bilirubin,1. Colorectal/Intestinal
+Breast | Bilirubin,6-12 m,3,0.0156712692341831,Breast,Bilirubin,4,A4: Early decrease,86,Breast | Bilirubin,1. Colorectal/Intestinal
+Breast | Bilirubin,12-24 m,4,0.39677261869304453,Breast,Bilirubin,4,A4: Early decrease,86,Breast | Bilirubin,1. Colorectal/Intestinal
+Breast | CBC / immune,0-3 m,1,0.3798597837836852,Breast,CBC / immune,3,A1: Increasing,27,Breast | CBC / immune,1. Colorectal/Intestinal
+Breast | CBC / immune,3-6 m,2,-1.3099054170496867,Breast,CBC / immune,3,A1: Increasing,27,Breast | CBC / immune,1. Colorectal/Intestinal
+Breast | CBC / immune,6-12 m,3,-0.12968799673309248,Breast,CBC / immune,3,A1: Increasing,27,Breast | CBC / immune,1. Colorectal/Intestinal
+Breast | CBC / immune,12-24 m,4,1.0597336299990938,Breast,CBC / immune,3,A1: Increasing,27,Breast | CBC / immune,1. Colorectal/Intestinal
+Breast | Cholestatic / biliary,0-3 m,1,0.7416523372233788,Breast,Cholestatic / biliary,1,A3: Transient peak,84,Breast | Cholestatic / biliary,1. Colorectal/Intestinal
+Breast | Cholestatic / biliary,3-6 m,2,0.9746328199497823,Breast,Cholestatic / biliary,1,A3: Transient peak,84,Breast | Cholestatic / biliary,1. Colorectal/Intestinal
+Breast | Cholestatic / biliary,6-12 m,3,-0.9748158544499589,Breast,Cholestatic / biliary,1,A3: Transient peak,84,Breast | Cholestatic / biliary,1. Colorectal/Intestinal
+Breast | Cholestatic / biliary,12-24 m,4,-0.741469302723202,Breast,Cholestatic / biliary,1,A3: Transient peak,84,Breast | Cholestatic / biliary,1. Colorectal/Intestinal
+Breast | Electrolyte,0-3 m,1,0.2908039877448332,Breast,Electrolyte,2,A5: Late decrease,122,Breast | Electrolyte,1. Colorectal/Intestinal
+Breast | Electrolyte,3-6 m,2,-0.18468388705464378,Breast,Electrolyte,2,A5: Late decrease,122,Breast | Electrolyte,1. Colorectal/Intestinal
+Breast | Electrolyte,6-12 m,3,1.1460425650904742,Breast,Electrolyte,2,A5: Late decrease,122,Breast | Electrolyte,1. Colorectal/Intestinal
+Breast | Electrolyte,12-24 m,4,-1.252162665780663,Breast,Electrolyte,2,A5: Late decrease,122,Breast | Electrolyte,1. Colorectal/Intestinal
+Breast | Hematopoietic,0-3 m,1,1.1126133492109989,Breast,Hematopoietic,2,A5: Late decrease,138,Breast | Hematopoietic,1. Colorectal/Intestinal
+Breast | Hematopoietic,3-6 m,2,-0.4311129765366835,Breast,Hematopoietic,2,A5: Late decrease,138,Breast | Hematopoietic,1. Colorectal/Intestinal
+Breast | Hematopoietic,6-12 m,3,0.4790094606452826,Breast,Hematopoietic,2,A5: Late decrease,138,Breast | Hematopoietic,1. Colorectal/Intestinal
+Breast | Hematopoietic,12-24 m,4,-1.1605098333195978,Breast,Hematopoietic,2,A5: Late decrease,138,Breast | Hematopoietic,1. Colorectal/Intestinal
+Breast | Liver injury,0-3 m,1,0.3311888880997183,Breast,Liver injury,1,A3: Transient peak,80,Breast | Liver injury,1. Colorectal/Intestinal
+Breast | Liver injury,3-6 m,2,1.2307961854942333,Breast,Liver injury,1,A3: Transient peak,80,Breast | Liver injury,1. Colorectal/Intestinal
+Breast | Liver injury,6-12 m,3,-1.0598795973671702,Breast,Liver injury,1,A3: Transient peak,80,Breast | Liver injury,1. Colorectal/Intestinal
+Breast | Liver injury,12-24 m,4,-0.5021054762267811,Breast,Liver injury,1,A3: Transient peak,80,Breast | Liver injury,1. Colorectal/Intestinal
+Breast | Nutrition / protein,0-3 m,1,0.23967289825200538,Breast,Nutrition / protein,1,A3: Transient peak,71,Breast | Nutrition / protein,1. Colorectal/Intestinal
+Breast | Nutrition / protein,3-6 m,2,0.48250512378136445,Breast,Nutrition / protein,1,A3: Transient peak,71,Breast | Nutrition / protein,1. Colorectal/Intestinal
+Breast | Nutrition / protein,6-12 m,3,-1.4676546800156383,Breast,Nutrition / protein,1,A3: Transient peak,71,Breast | Nutrition / protein,1. Colorectal/Intestinal
+Breast | Nutrition / protein,12-24 m,4,0.7454766579822664,Breast,Nutrition / protein,1,A3: Transient peak,71,Breast | Nutrition / protein,1. Colorectal/Intestinal
+Breast | Platelet,0-3 m,1,1.0884608693326885,Breast,Platelet,2,A5: Late decrease,141,Breast | Platelet,1. Colorectal/Intestinal
+Breast | Platelet,3-6 m,2,0.2868428400341248,Breast,Platelet,2,A5: Late decrease,141,Breast | Platelet,1. Colorectal/Intestinal
+Breast | Platelet,6-12 m,3,-0.06025884605419573,Breast,Platelet,2,A5: Late decrease,141,Breast | Platelet,1. Colorectal/Intestinal
+Breast | Platelet,12-24 m,4,-1.3150448633126177,Breast,Platelet,2,A5: Late decrease,141,Breast | Platelet,1. Colorectal/Intestinal
+Breast | Renal / metabolic,0-3 m,1,0.8061523293008265,Breast,Renal / metabolic,3,A1: Increasing,33,Breast | Renal / metabolic,1. Colorectal/Intestinal
+Breast | Renal / metabolic,3-6 m,2,-0.664836989454598,Breast,Renal / metabolic,3,A1: Increasing,33,Breast | Renal / metabolic,1. Colorectal/Intestinal
+Breast | Renal / metabolic,6-12 m,3,-1.0448561062742179,Breast,Renal / metabolic,3,A1: Increasing,33,Breast | Renal / metabolic,1. Colorectal/Intestinal
+Breast | Renal / metabolic,12-24 m,4,0.9035407664279894,Breast,Renal / metabolic,3,A1: Increasing,33,Breast | Renal / metabolic,1. Colorectal/Intestinal
+CNS | Bilirubin,0-3 m,1,-0.2534334984934278,CNS,Bilirubin,1,A3: Transient peak,64,CNS | Bilirubin,1. Colorectal/Intestinal
+CNS | Bilirubin,3-6 m,2,0.5027703005894956,CNS,Bilirubin,1,A3: Transient peak,64,CNS | Bilirubin,1. Colorectal/Intestinal
+CNS | Bilirubin,6-12 m,3,-1.276169392416861,CNS,Bilirubin,1,A3: Transient peak,64,CNS | Bilirubin,1. Colorectal/Intestinal
+CNS | Bilirubin,12-24 m,4,1.0268325903207933,CNS,Bilirubin,1,A3: Transient peak,64,CNS | Bilirubin,1. Colorectal/Intestinal
+CNS | CBC / immune,0-3 m,1,1.1497555442082603,CNS,CBC / immune,2,A5: Late decrease,139,CNS | CBC / immune,1. Colorectal/Intestinal
+CNS | CBC / immune,3-6 m,2,-0.4358344915113084,CNS,CBC / immune,2,A5: Late decrease,139,CNS | CBC / immune,1. Colorectal/Intestinal
+CNS | CBC / immune,6-12 m,3,0.4283002105502576,CNS,CBC / immune,2,A5: Late decrease,139,CNS | CBC / immune,1. Colorectal/Intestinal
+CNS | CBC / immune,12-24 m,4,-1.1422212632472097,CNS,CBC / immune,2,A5: Late decrease,139,CNS | CBC / immune,1. Colorectal/Intestinal
+CNS | Cholestatic / biliary,0-3 m,1,-0.3520060960888052,CNS,Cholestatic / biliary,1,A3: Transient peak,68,CNS | Cholestatic / biliary,1. Colorectal/Intestinal
+CNS | Cholestatic / biliary,3-6 m,2,0.9052485228808412,CNS,Cholestatic / biliary,1,A3: Transient peak,68,CNS | Cholestatic / biliary,1. Colorectal/Intestinal
+CNS | Cholestatic / biliary,6-12 m,3,-1.252218012472615,CNS,Cholestatic / biliary,1,A3: Transient peak,68,CNS | Cholestatic / biliary,1. Colorectal/Intestinal
+CNS | Cholestatic / biliary,12-24 m,4,0.6989755856805789,CNS,Cholestatic / biliary,1,A3: Transient peak,68,CNS | Cholestatic / biliary,1. Colorectal/Intestinal
+CNS | Electrolyte,0-3 m,1,-0.9150318115962102,CNS,Electrolyte,2,A5: Late decrease,115,CNS | Electrolyte,1. Colorectal/Intestinal
+CNS | Electrolyte,3-6 m,2,0.9640319185024249,CNS,Electrolyte,2,A5: Late decrease,115,CNS | Electrolyte,1. Colorectal/Intestinal
+CNS | Electrolyte,6-12 m,3,0.7604071826700799,CNS,Electrolyte,2,A5: Late decrease,115,CNS | Electrolyte,1. Colorectal/Intestinal
+CNS | Electrolyte,12-24 m,4,-0.8094072895762946,CNS,Electrolyte,2,A5: Late decrease,115,CNS | Electrolyte,1. Colorectal/Intestinal
+CNS | Hematopoietic,0-3 m,1,-0.87836454780244555,CNS,Hematopoietic,3,A1: Increasing,3,CNS | Hematopoietic,1. Colorectal/Intestinal
+CNS | Hematopoietic,3-6 m,2,0.1347876597738345,CNS,Hematopoietic,3,A1: Increasing,3,CNS | Hematopoietic,1. Colorectal/Intestinal
+CNS | Hematopoietic,6-12 m,3,-0.6115362006812654,CNS,Hematopoietic,3,A1: Increasing,3,CNS | Hematopoietic,1. Colorectal/Intestinal
+CNS | Hematopoietic,12-24 m,4,1.3551130887098766,CNS,Hematopoietic,3,A1: Increasing,3,CNS | Hematopoietic,1. Colorectal/Intestinal
+CNS | Liver injury,0-3 m,1,-1.117202128764346,CNS,Liver injury,1,A3: Transient peak,60,CNS | Liver injury,1. Colorectal/Intestinal
+CNS | Liver injury,3-6 m,2,0.8049167778327697,CNS,Liver injury,1,A3: Transient peak,60,CNS | Liver injury,1. Colorectal/Intestinal
+CNS | Liver injury,6-12 m,3,-0.5702206337825849,CNS,Liver injury,1,A3: Transient peak,60,CNS | Liver injury,1. Colorectal/Intestinal
+CNS | Liver injury,12-24 m,4,0.8825059847141612,CNS,Liver injury,1,A3: Transient peak,60,CNS | Liver injury,1. Colorectal/Intestinal
+CNS | Nutrition / protein,0-3 m,1,-1.4390244146175242,CNS,Nutrition / protein,5,A2: Late rising,36,CNS | Nutrition / protein,1. Colorectal/Intestinal
+CNS | Nutrition / protein,3-6 m,2,0.10121234024334189,CNS,Nutrition / protein,5,A2: Late rising,36,CNS | Nutrition / protein,1. Colorectal/Intestinal
+CNS | Nutrition / protein,6-12 m,3,0.5591467023984706,CNS,Nutrition / protein,5,A2: Late rising,36,CNS | Nutrition / protein,1. Colorectal/Intestinal
+CNS | Nutrition / protein,12-24 m,4,0.7786653719757117,CNS,Nutrition / protein,5,A2: Late rising,36,CNS | Nutrition / protein,1. Colorectal/Intestinal
+CNS | Platelet,0-3 m,1,-0.7249694731765082,CNS,Platelet,3,A1: Increasing,4,CNS | Platelet,1. Colorectal/Intestinal
+CNS | Platelet,3-6 m,2,-0.33709338244989145,CNS,Platelet,3,A1: Increasing,4,CNS | Platelet,1. Colorectal/Intestinal
+CNS | Platelet,6-12 m,3,-0.41680784121399567,CNS,Platelet,3,A1: Increasing,4,CNS | Platelet,1. Colorectal/Intestinal
+CNS | Platelet,12-24 m,4,1.478870696840395,CNS,Platelet,3,A1: Increasing,4,CNS | Platelet,1. Colorectal/Intestinal
+CNS | Renal / metabolic,0-3 m,1,-1.1106501776091164,CNS,Renal / metabolic,1,A3: Transient peak,61,CNS | Renal / metabolic,1. Colorectal/Intestinal
+CNS | Renal / metabolic,3-6 m,2,0.9080565945504673,CNS,Renal / metabolic,1,A3: Transient peak,61,CNS | Renal / metabolic,1. Colorectal/Intestinal
+CNS | Renal / metabolic,6-12 m,3,-0.5774400220155042,CNS,Renal / metabolic,1,A3: Transient peak,61,CNS | Renal / metabolic,1. Colorectal/Intestinal
+CNS | Renal / metabolic,12-24 m,4,0.7800336050741533,CNS,Renal / metabolic,1,A3: Transient peak,61,CNS | Renal / metabolic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Bilirubin,0-3 m,1,0.13342890432217036,Colorectal/Intestinal,Bilirubin,3,A1: Increasing,20,Colorectal/Intestinal | Bilirubin,1. Colorectal/Intestinal
+Colorectal/Intestinal | Bilirubin,3-6 m,2,-0.27544775209623445,Colorectal/Intestinal,Bilirubin,3,A1: Increasing,20,Colorectal/Intestinal | Bilirubin,1. Colorectal/Intestinal
+Colorectal/Intestinal | Bilirubin,6-12 m,3,-1.132369275192144,Colorectal/Intestinal,Bilirubin,3,A1: Increasing,20,Colorectal/Intestinal | Bilirubin,1. Colorectal/Intestinal
+Colorectal/Intestinal | Bilirubin,12-24 m,4,1.2743881229662082,Colorectal/Intestinal,Bilirubin,3,A1: Increasing,20,Colorectal/Intestinal | Bilirubin,1. Colorectal/Intestinal
+Colorectal/Intestinal | CBC / immune,0-3 m,1,0.537115911687103,Colorectal/Intestinal,CBC / immune,5,A2: Late rising,58,Colorectal/Intestinal | CBC / immune,1. Colorectal/Intestinal
+Colorectal/Intestinal | CBC / immune,3-6 m,2,-0.9844826392964978,Colorectal/Intestinal,CBC / immune,5,A2: Late rising,58,Colorectal/Intestinal | CBC / immune,1. Colorectal/Intestinal
+Colorectal/Intestinal | CBC / immune,6-12 m,3,1.129837858317185,Colorectal/Intestinal,CBC / immune,5,A2: Late rising,58,Colorectal/Intestinal | CBC / immune,1. Colorectal/Intestinal
+Colorectal/Intestinal | CBC / immune,12-24 m,4,-0.6824711307077906,Colorectal/Intestinal,CBC / immune,5,A2: Late rising,58,Colorectal/Intestinal | CBC / immune,1. Colorectal/Intestinal
+Colorectal/Intestinal | Cholestatic / biliary,0-3 m,1,-1.1361659067251688,Colorectal/Intestinal,Cholestatic / biliary,1,A3: Transient peak,59,Colorectal/Intestinal | Cholestatic / biliary,1. Colorectal/Intestinal
+Colorectal/Intestinal | Cholestatic / biliary,3-6 m,2,0.681889964964371,Colorectal/Intestinal,Cholestatic / biliary,1,A3: Transient peak,59,Colorectal/Intestinal | Cholestatic / biliary,1. Colorectal/Intestinal
+Colorectal/Intestinal | Cholestatic / biliary,6-12 m,3,-0.5281665347479384,Colorectal/Intestinal,Cholestatic / biliary,1,A3: Transient peak,59,Colorectal/Intestinal | Cholestatic / biliary,1. Colorectal/Intestinal
+Colorectal/Intestinal | Cholestatic / biliary,12-24 m,4,0.9824424765087361,Colorectal/Intestinal,Cholestatic / biliary,1,A3: Transient peak,59,Colorectal/Intestinal | Cholestatic / biliary,1. Colorectal/Intestinal
+Colorectal/Intestinal | Coagulation,0-3 m,1,-1.25704542844015,Colorectal/Intestinal,Coagulation,3,A1: Increasing,1,Colorectal/Intestinal | Coagulation,1. Colorectal/Intestinal
+Colorectal/Intestinal | Coagulation,3-6 m,2,0.1450128758926783,Colorectal/Intestinal,Coagulation,3,A1: Increasing,1,Colorectal/Intestinal | Coagulation,1. Colorectal/Intestinal
+Colorectal/Intestinal | Coagulation,6-12 m,3,-0.06868359474451179,Colorectal/Intestinal,Coagulation,3,A1: Increasing,1,Colorectal/Intestinal | Coagulation,1. Colorectal/Intestinal
+Colorectal/Intestinal | Coagulation,12-24 m,4,1.1807161472919838,Colorectal/Intestinal,Coagulation,3,A1: Increasing,1,Colorectal/Intestinal | Coagulation,1. Colorectal/Intestinal
+Colorectal/Intestinal | Electrolyte,0-3 m,1,0.476775554803441,Colorectal/Intestinal,Electrolyte,2,A5: Late decrease,129,Colorectal/Intestinal | Electrolyte,1. Colorectal/Intestinal
+Colorectal/Intestinal | Electrolyte,3-6 m,2,0.07555439014417412,Colorectal/Intestinal,Electrolyte,2,A5: Late decrease,129,Colorectal/Intestinal | Electrolyte,1. Colorectal/Intestinal
+Colorectal/Intestinal | Electrolyte,6-12 m,3,0.8671727773684899,Colorectal/Intestinal,Electrolyte,2,A5: Late decrease,129,Colorectal/Intestinal | Electrolyte,1. Colorectal/Intestinal
+Colorectal/Intestinal | Electrolyte,12-24 m,4,-1.4195027223161045,Colorectal/Intestinal,Electrolyte,2,A5: Late decrease,129,Colorectal/Intestinal | Electrolyte,1. Colorectal/Intestinal
+Colorectal/Intestinal | Hematopoietic,0-3 m,1,1.1715653895383007,Colorectal/Intestinal,Hematopoietic,4,A4: Early decrease,88,Colorectal/Intestinal | Hematopoietic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Hematopoietic,3-6 m,2,-0.7854307758237778,Colorectal/Intestinal,Hematopoietic,4,A4: Early decrease,88,Colorectal/Intestinal | Hematopoietic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Hematopoietic,6-12 m,3,-0.8771663729546351,Colorectal/Intestinal,Hematopoietic,4,A4: Early decrease,88,Colorectal/Intestinal | Hematopoietic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Hematopoietic,12-24 m,4,0.49103175924011083,Colorectal/Intestinal,Hematopoietic,4,A4: Early decrease,88,Colorectal/Intestinal | Hematopoietic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Inflammation,0-3 m,1,-0.33179556028991497,Colorectal/Intestinal,Inflammation,3,A1: Increasing,11,Colorectal/Intestinal | Inflammation,1. Colorectal/Intestinal
+Colorectal/Intestinal | Inflammation,3-6 m,2,-0.21562729255074894,Colorectal/Intestinal,Inflammation,3,A1: Increasing,11,Colorectal/Intestinal | Inflammation,1. Colorectal/Intestinal
+Colorectal/Intestinal | Inflammation,6-12 m,3,-0.8868015392489511,Colorectal/Intestinal,Inflammation,3,A1: Increasing,11,Colorectal/Intestinal | Inflammation,1. Colorectal/Intestinal
+Colorectal/Intestinal | Inflammation,12-24 m,4,1.4342243920896152,Colorectal/Intestinal,Inflammation,3,A1: Increasing,11,Colorectal/Intestinal | Inflammation,1. Colorectal/Intestinal
+Colorectal/Intestinal | Liver injury,0-3 m,1,-0.46835931761125216,Colorectal/Intestinal,Liver injury,1,A3: Transient peak,72,Colorectal/Intestinal | Liver injury,1. Colorectal/Intestinal
+Colorectal/Intestinal | Liver injury,3-6 m,2,1.4398922428781247,Colorectal/Intestinal,Liver injury,1,A3: Transient peak,72,Colorectal/Intestinal | Liver injury,1. Colorectal/Intestinal
+Colorectal/Intestinal | Liver injury,6-12 m,3,-0.8288493724871061,Colorectal/Intestinal,Liver injury,1,A3: Transient peak,72,Colorectal/Intestinal | Liver injury,1. Colorectal/Intestinal
+Colorectal/Intestinal | Liver injury,12-24 m,4,-0.14268355277976652,Colorectal/Intestinal,Liver injury,1,A3: Transient peak,72,Colorectal/Intestinal | Liver injury,1. Colorectal/Intestinal
+Colorectal/Intestinal | Nutrition / protein,0-3 m,1,0.7246961022797764,Colorectal/Intestinal,Nutrition / protein,1,A3: Transient peak,82,Colorectal/Intestinal | Nutrition / protein,1. Colorectal/Intestinal
+Colorectal/Intestinal | Nutrition / protein,3-6 m,2,0.9629133720677336,Colorectal/Intestinal,Nutrition / protein,1,A3: Transient peak,82,Colorectal/Intestinal | Nutrition / protein,1. Colorectal/Intestinal
+Colorectal/Intestinal | Nutrition / protein,6-12 m,3,-1.0924013263296668,Colorectal/Intestinal,Nutrition / protein,1,A3: Transient peak,82,Colorectal/Intestinal | Nutrition / protein,1. Colorectal/Intestinal
+Colorectal/Intestinal | Nutrition / protein,12-24 m,4,-0.5952081480178432,Colorectal/Intestinal,Nutrition / protein,1,A3: Transient peak,82,Colorectal/Intestinal | Nutrition / protein,1. Colorectal/Intestinal
+Colorectal/Intestinal | Platelet,0-3 m,1,1.4350186494060058,Colorectal/Intestinal,Platelet,4,A4: Early decrease,103,Colorectal/Intestinal | Platelet,1. Colorectal/Intestinal
+Colorectal/Intestinal | Platelet,3-6 m,2,-0.8691579563856405,Colorectal/Intestinal,Platelet,4,A4: Early decrease,103,Colorectal/Intestinal | Platelet,1. Colorectal/Intestinal
+Colorectal/Intestinal | Platelet,6-12 m,3,-0.39515057809913595,Colorectal/Intestinal,Platelet,4,A4: Early decrease,103,Colorectal/Intestinal | Platelet,1. Colorectal/Intestinal
+Colorectal/Intestinal | Platelet,12-24 m,4,-0.17071011492122937,Colorectal/Intestinal,Platelet,4,A4: Early decrease,103,Colorectal/Intestinal | Platelet,1. Colorectal/Intestinal
+Colorectal/Intestinal | Renal / metabolic,0-3 m,1,-1.3761407626301023,Colorectal/Intestinal,Renal / metabolic,5,A2: Late rising,37,Colorectal/Intestinal | Renal / metabolic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Renal / metabolic,3-6 m,2,-0.024087035379246113,Colorectal/Intestinal,Renal / metabolic,5,A2: Late rising,37,Colorectal/Intestinal | Renal / metabolic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Renal / metabolic,6-12 m,3,0.9504511445310087,Colorectal/Intestinal,Renal / metabolic,5,A2: Late rising,37,Colorectal/Intestinal | Renal / metabolic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Renal / metabolic,12-24 m,4,0.44977665347834006,Colorectal/Intestinal,Renal / metabolic,5,A2: Late rising,37,Colorectal/Intestinal | Renal / metabolic,1. Colorectal/Intestinal
+Colorectal/Intestinal | Tissue injury / LDH,0-3 m,1,-0.6741832259066566,Colorectal/Intestinal,Tissue injury / LDH,1,A3: Transient peak,63,Colorectal/Intestinal | Tissue injury / LDH,1. Colorectal/Intestinal
+Colorectal/Intestinal | Tissue injury / LDH,3-6 m,2,1.0267229199998027,Colorectal/Intestinal,Tissue injury / LDH,1,A3: Transient peak,63,Colorectal/Intestinal | Tissue injury / LDH,1. Colorectal/Intestinal
+Colorectal/Intestinal | Tissue injury / LDH,6-12 m,3,-1.021602593808914,Colorectal/Intestinal,Tissue injury / LDH,1,A3: Transient peak,63,Colorectal/Intestinal | Tissue injury / LDH,1. Colorectal/Intestinal
+Colorectal/Intestinal | Tissue injury / LDH,12-24 m,4,0.6690628997157679,Colorectal/Intestinal,Tissue injury / LDH,1,A3: Transient peak,63,Colorectal/Intestinal | Tissue injury / LDH,1. Colorectal/Intestinal
+Esophageal | Bilirubin,0-3 m,1,-0.9869409308109356,Esophageal,Bilirubin,3,A1: Increasing,2,Esophageal | Bilirubin,1. Colorectal/Intestinal
+Esophageal | Bilirubin,3-6 m,2,-0.4127553705005702,Esophageal,Bilirubin,3,A1: Increasing,2,Esophageal | Bilirubin,1. Colorectal/Intestinal
+Esophageal | Bilirubin,6-12 m,3,0.03803029986128145,Esophageal,Bilirubin,3,A1: Increasing,2,Esophageal | Bilirubin,1. Colorectal/Intestinal
+Esophageal | Bilirubin,12-24 m,4,1.3616660014502242,Esophageal,Bilirubin,3,A1: Increasing,2,Esophageal | Bilirubin,1. Colorectal/Intestinal
+Esophageal | CBC / immune,0-3 m,1,0.730308822412423,Esophageal,CBC / immune,4,A4: Early decrease,90,Esophageal | CBC / immune,1. Colorectal/Intestinal
+Esophageal | CBC / immune,3-6 m,2,-1.375256674869964,Esophageal,CBC / immune,4,A4: Early decrease,90,Esophageal | CBC / immune,1. Colorectal/Intestinal
+Esophageal | CBC / immune,6-12 m,3,0.7510408614544092,Esophageal,CBC / immune,4,A4: Early decrease,90,Esophageal | CBC / immune,1. Colorectal/Intestinal
+Esophageal | CBC / immune,12-24 m,4,-0.1060930089968674,Esophageal,CBC / immune,4,A4: Early decrease,90,Esophageal | CBC / immune,1. Colorectal/Intestinal
+Esophageal | Cholestatic / biliary,0-3 m,1,-0.9568030726137493,Esophageal,Cholestatic / biliary,5,A2: Late rising,39,Esophageal | Cholestatic / biliary,1. Colorectal/Intestinal
+Esophageal | Cholestatic / biliary,3-6 m,2,-0.7588405921188489,Esophageal,Cholestatic / biliary,5,A2: Late rising,39,Esophageal | Cholestatic / biliary,1. Colorectal/Intestinal
+Esophageal | Cholestatic / biliary,6-12 m,3,0.9937855110107333,Esophageal,Cholestatic / biliary,5,A2: Late rising,39,Esophageal | Cholestatic / biliary,1. Colorectal/Intestinal
+Esophageal | Cholestatic / biliary,12-24 m,4,0.7218581537218642,Esophageal,Cholestatic / biliary,5,A2: Late rising,39,Esophageal | Cholestatic / biliary,1. Colorectal/Intestinal
+Esophageal | Coagulation,0-3 m,1,-1.239884330966734,Esophageal,Coagulation,5,A2: Late rising,45,Esophageal | Coagulation,1. Colorectal/Intestinal
+Esophageal | Coagulation,3-6 m,2,-0.08160823270681279,Esophageal,Coagulation,5,A2: Late rising,45,Esophageal | Coagulation,1. Colorectal/Intestinal
+Esophageal | Coagulation,6-12 m,3,1.2005868343406603,Esophageal,Coagulation,5,A2: Late rising,45,Esophageal | Coagulation,1. Colorectal/Intestinal
+Esophageal | Coagulation,12-24 m,4,0.12090572933288675,Esophageal,Coagulation,5,A2: Late rising,45,Esophageal | Coagulation,1. Colorectal/Intestinal
+Esophageal | Electrolyte,0-3 m,1,1.3066730931649575,Esophageal,Electrolyte,4,A4: Early decrease,106,Esophageal | Electrolyte,1. Colorectal/Intestinal
+Esophageal | Electrolyte,3-6 m,2,0.212309732908461,Esophageal,Electrolyte,4,A4: Early decrease,106,Esophageal | Electrolyte,1. Colorectal/Intestinal
+Esophageal | Electrolyte,6-12 m,3,-0.9761427365476282,Esophageal,Electrolyte,4,A4: Early decrease,106,Esophageal | Electrolyte,1. Colorectal/Intestinal
+Esophageal | Electrolyte,12-24 m,4,-0.5428400895257904,Esophageal,Electrolyte,4,A4: Early decrease,106,Esophageal | Electrolyte,1. Colorectal/Intestinal
+Esophageal | Hematopoietic,0-3 m,1,1.388230977946097,Esophageal,Hematopoietic,4,A4: Early decrease,100,Esophageal | Hematopoietic,1. Colorectal/Intestinal
+Esophageal | Hematopoietic,3-6 m,2,-0.8868384448680446,Esophageal,Hematopoietic,4,A4: Early decrease,100,Esophageal | Hematopoietic,1. Colorectal/Intestinal
+Esophageal | Hematopoietic,6-12 m,3,-0.5340997672774949,Esophageal,Hematopoietic,4,A4: Early decrease,100,Esophageal | Hematopoietic,1. Colorectal/Intestinal
+Esophageal | Hematopoietic,12-24 m,4,0.03270723419944226,Esophageal,Hematopoietic,4,A4: Early decrease,100,Esophageal | Hematopoietic,1. Colorectal/Intestinal
+Esophageal | Inflammation,0-3 m,1,-1.2694428639577242,Esophageal,Inflammation,5,A2: Late rising,41,Esophageal | Inflammation,1. Colorectal/Intestinal
+Esophageal | Inflammation,3-6 m,2,-0.19120013386449183,Esophageal,Inflammation,5,A2: Late rising,41,Esophageal | Inflammation,1. Colorectal/Intestinal
+Esophageal | Inflammation,6-12 m,3,1.1079577924618442,Esophageal,Inflammation,5,A2: Late rising,41,Esophageal | Inflammation,1. Colorectal/Intestinal
+Esophageal | Inflammation,12-24 m,4,0.352685205360372,Esophageal,Inflammation,5,A2: Late rising,41,Esophageal | Inflammation,1. Colorectal/Intestinal
+Esophageal | Liver injury,0-3 m,1,-1.1528326238233941,Esophageal,Liver injury,5,A2: Late rising,38,Esophageal | Liver injury,1. Colorectal/Intestinal
+Esophageal | Liver injury,3-6 m,2,-0.4928814815131231,Esophageal,Liver injury,5,A2: Late rising,38,Esophageal | Liver injury,1. Colorectal/Intestinal
+Esophageal | Liver injury,6-12 m,3,1.0150253752114227,Esophageal,Liver injury,5,A2: Late rising,38,Esophageal | Liver injury,1. Colorectal/Intestinal
+Esophageal | Liver injury,12-24 m,4,0.6306887301250973,Esophageal,Liver injury,5,A2: Late rising,38,Esophageal | Liver injury,1. Colorectal/Intestinal
+Esophageal | Nutrition / protein,0-3 m,1,0.8915744944302102,Esophageal,Nutrition / protein,1,A3: Transient peak,78,Esophageal | Nutrition / protein,1. Colorectal/Intestinal
+Esophageal | Nutrition / protein,3-6 m,2,0.27405071026247846,Esophageal,Nutrition / protein,1,A3: Transient peak,78,Esophageal | Nutrition / protein,1. Colorectal/Intestinal
+Esophageal | Nutrition / protein,6-12 m,3,-1.434472766431383,Esophageal,Nutrition / protein,1,A3: Transient peak,78,Esophageal | Nutrition / protein,1. Colorectal/Intestinal
+Esophageal | Nutrition / protein,12-24 m,4,0.2688475617386945,Esophageal,Nutrition / protein,1,A3: Transient peak,78,Esophageal | Nutrition / protein,1. Colorectal/Intestinal
+Esophageal | Platelet,0-3 m,1,1.2000229288086637,Esophageal,Platelet,4,A4: Early decrease,91,Esophageal | Platelet,1. Colorectal/Intestinal
+Esophageal | Platelet,3-6 m,2,-1.1056152795071401,Esophageal,Platelet,4,A4: Early decrease,91,Esophageal | Platelet,1. Colorectal/Intestinal
+Esophageal | Platelet,6-12 m,3,-0.4553112994233427,Esophageal,Platelet,4,A4: Early decrease,91,Esophageal | Platelet,1. Colorectal/Intestinal
+Esophageal | Platelet,12-24 m,4,0.360903650121819,Esophageal,Platelet,4,A4: Early decrease,91,Esophageal | Platelet,1. Colorectal/Intestinal
+Esophageal | Renal / metabolic,0-3 m,1,1.029259875375297,Esophageal,Renal / metabolic,2,A5: Late decrease,140,Esophageal | Renal / metabolic,1. Colorectal/Intestinal
+Esophageal | Renal / metabolic,3-6 m,2,0.07615435372971613,Esophageal,Renal / metabolic,2,A5: Late decrease,140,Esophageal | Renal / metabolic,1. Colorectal/Intestinal
+Esophageal | Renal / metabolic,6-12 m,3,0.2608819446157325,Esophageal,Renal / metabolic,2,A5: Late decrease,140,Esophageal | Renal / metabolic,1. Colorectal/Intestinal
+Esophageal | Renal / metabolic,12-24 m,4,-1.3662961737207457,Esophageal,Renal / metabolic,2,A5: Late decrease,140,Esophageal | Renal / metabolic,1. Colorectal/Intestinal
+Esophageal | Tissue injury / LDH,0-3 m,1,-1.025481943456806,Esophageal,Tissue injury / LDH,5,A2: Late rising,42,Esophageal | Tissue injury / LDH,1. Colorectal/Intestinal
+Esophageal | Tissue injury / LDH,3-6 m,2,-0.6460061078627584,Esophageal,Tissue injury / LDH,5,A2: Late rising,42,Esophageal | Tissue injury / LDH,1. Colorectal/Intestinal
+Esophageal | Tissue injury / LDH,6-12 m,3,1.094709988091164,Esophageal,Tissue injury / LDH,5,A2: Late rising,42,Esophageal | Tissue injury / LDH,1. Colorectal/Intestinal
+Esophageal | Tissue injury / LDH,12-24 m,4,0.5767780632284015,Esophageal,Tissue injury / LDH,5,A2: Late rising,42,Esophageal | Tissue injury / LDH,1. Colorectal/Intestinal
+Gastric/Cardia | Bilirubin,0-3 m,1,-0.430509831736632,Gastric/Cardia,Bilirubin,5,A2: Late rising,54,Gastric/Cardia | Bilirubin,1. Colorectal/Intestinal
+Gastric/Cardia | Bilirubin,3-6 m,2,-0.3358044221006678,Gastric/Cardia,Bilirubin,5,A2: Late rising,54,Gastric/Cardia | Bilirubin,1. Colorectal/Intestinal
+Gastric/Cardia | Bilirubin,6-12 m,3,1.4804897809162025,Gastric/Cardia,Bilirubin,5,A2: Late rising,54,Gastric/Cardia | Bilirubin,1. Colorectal/Intestinal
+Gastric/Cardia | Bilirubin,12-24 m,4,-0.7141755270789026,Gastric/Cardia,Bilirubin,5,A2: Late rising,54,Gastric/Cardia | Bilirubin,1. Colorectal/Intestinal
+Gastric/Cardia | CBC / immune,0-3 m,1,1.3501637235124404,Gastric/Cardia,CBC / immune,4,A4: Early decrease,102,Gastric/Cardia | CBC / immune,1. Colorectal/Intestinal
+Gastric/Cardia | CBC / immune,3-6 m,2,-1.0590734048088257,Gastric/Cardia,CBC / immune,4,A4: Early decrease,102,Gastric/Cardia | CBC / immune,1. Colorectal/Intestinal
+Gastric/Cardia | CBC / immune,6-12 m,3,-0.0647532782121251,Gastric/Cardia,CBC / immune,4,A4: Early decrease,102,Gastric/Cardia | CBC / immune,1. Colorectal/Intestinal
+Gastric/Cardia | CBC / immune,12-24 m,4,-0.22633704049149037,Gastric/Cardia,CBC / immune,4,A4: Early decrease,102,Gastric/Cardia | CBC / immune,1. Colorectal/Intestinal
+Gastric/Cardia | Cholestatic / biliary,0-3 m,1,-0.09796631960270885,Gastric/Cardia,Cholestatic / biliary,5,A2: Late rising,55,Gastric/Cardia | Cholestatic / biliary,1. Colorectal/Intestinal
+Gastric/Cardia | Cholestatic / biliary,3-6 m,2,-0.6676372791142251,Gastric/Cardia,Cholestatic / biliary,5,A2: Late rising,55,Gastric/Cardia | Cholestatic / biliary,1. Colorectal/Intestinal
+Gastric/Cardia | Cholestatic / biliary,6-12 m,3,1.443836348413373,Gastric/Cardia,Cholestatic / biliary,5,A2: Late rising,55,Gastric/Cardia | Cholestatic / biliary,1. Colorectal/Intestinal
+Gastric/Cardia | Cholestatic / biliary,12-24 m,4,-0.6782327496964388,Gastric/Cardia,Cholestatic / biliary,5,A2: Late rising,55,Gastric/Cardia | Cholestatic / biliary,1. Colorectal/Intestinal
+Gastric/Cardia | Coagulation,0-3 m,1,-0.049416678225605803,Gastric/Cardia,Coagulation,3,A1: Increasing,17,Gastric/Cardia | Coagulation,1. Colorectal/Intestinal
+Gastric/Cardia | Coagulation,3-6 m,2,-1.2141956512681171,Gastric/Cardia,Coagulation,3,A1: Increasing,17,Gastric/Cardia | Coagulation,1. Colorectal/Intestinal
+Gastric/Cardia | Coagulation,6-12 m,3,0.029755978827754125,Gastric/Cardia,Coagulation,3,A1: Increasing,17,Gastric/Cardia | Coagulation,1. Colorectal/Intestinal
+Gastric/Cardia | Coagulation,12-24 m,4,1.2338563506659688,Gastric/Cardia,Coagulation,3,A1: Increasing,17,Gastric/Cardia | Coagulation,1. Colorectal/Intestinal
+Gastric/Cardia | Electrolyte,0-3 m,1,0.6885946181163828,Gastric/Cardia,Electrolyte,2,A5: Late decrease,130,Gastric/Cardia | Electrolyte,1. Colorectal/Intestinal
+Gastric/Cardia | Electrolyte,3-6 m,2,0.9111465365702697,Gastric/Cardia,Electrolyte,2,A5: Late decrease,130,Gastric/Cardia | Electrolyte,1. Colorectal/Intestinal
+Gastric/Cardia | Electrolyte,6-12 m,3,-0.3437655676152684,Gastric/Cardia,Electrolyte,2,A5: Late decrease,130,Gastric/Cardia | Electrolyte,1. Colorectal/Intestinal
+Gastric/Cardia | Electrolyte,12-24 m,4,-1.2559755870713838,Gastric/Cardia,Electrolyte,2,A5: Late decrease,130,Gastric/Cardia | Electrolyte,1. Colorectal/Intestinal
+Gastric/Cardia | Hematopoietic,0-3 m,1,0.8748113129509901,Gastric/Cardia,Hematopoietic,4,A4: Early decrease,95,Gastric/Cardia | Hematopoietic,1. Colorectal/Intestinal
+Gastric/Cardia | Hematopoietic,3-6 m,2,-1.3301899135112725,Gastric/Cardia,Hematopoietic,4,A4: Early decrease,95,Gastric/Cardia | Hematopoietic,1. Colorectal/Intestinal
+Gastric/Cardia | Hematopoietic,6-12 m,3,0.6529040259198571,Gastric/Cardia,Hematopoietic,4,A4: Early decrease,95,Gastric/Cardia | Hematopoietic,1. Colorectal/Intestinal
+Gastric/Cardia | Hematopoietic,12-24 m,4,-0.19752542535957485,Gastric/Cardia,Hematopoietic,4,A4: Early decrease,95,Gastric/Cardia | Hematopoietic,1. Colorectal/Intestinal
+Gastric/Cardia | Inflammation,0-3 m,1,-0.5544576610847524,Gastric/Cardia,Inflammation,5,A2: Late rising,51,Gastric/Cardia | Inflammation,1. Colorectal/Intestinal
+Gastric/Cardia | Inflammation,3-6 m,2,-0.297704126819388,Gastric/Cardia,Inflammation,5,A2: Late rising,51,Gastric/Cardia | Inflammation,1. Colorectal/Intestinal
+Gastric/Cardia | Inflammation,6-12 m,3,1.4845843418815377,Gastric/Cardia,Inflammation,5,A2: Late rising,51,Gastric/Cardia | Inflammation,1. Colorectal/Intestinal
+Gastric/Cardia | Inflammation,12-24 m,4,-0.6324225539773972,Gastric/Cardia,Inflammation,5,A2: Late rising,51,Gastric/Cardia | Inflammation,1. Colorectal/Intestinal
+Gastric/Cardia | Liver injury,0-3 m,1,0.25703369872464016,Gastric/Cardia,Liver injury,5,A2: Late rising,57,Gastric/Cardia | Liver injury,1. Colorectal/Intestinal
+Gastric/Cardia | Liver injury,3-6 m,2,-0.7399098380241264,Gastric/Cardia,Liver injury,5,A2: Late rising,57,Gastric/Cardia | Liver injury,1. Colorectal/Intestinal
+Gastric/Cardia | Liver injury,6-12 m,3,1.306774266904547,Gastric/Cardia,Liver injury,5,A2: Late rising,57,Gastric/Cardia | Liver injury,1. Colorectal/Intestinal
+Gastric/Cardia | Liver injury,12-24 m,4,-0.8238981276050611,Gastric/Cardia,Liver injury,5,A2: Late rising,57,Gastric/Cardia | Liver injury,1. Colorectal/Intestinal
+Gastric/Cardia | Nutrition / protein,0-3 m,1,0.3964534066141686,Gastric/Cardia,Nutrition / protein,2,A5: Late decrease,126,Gastric/Cardia | Nutrition / protein,1. Colorectal/Intestinal
+Gastric/Cardia | Nutrition / protein,3-6 m,2,0.42070840674396226,Gastric/Cardia,Nutrition / protein,2,A5: Late decrease,126,Gastric/Cardia | Nutrition / protein,1. Colorectal/Intestinal
+Gastric/Cardia | Nutrition / protein,6-12 m,3,0.6712228760225887,Gastric/Cardia,Nutrition / protein,2,A5: Late decrease,126,Gastric/Cardia | Nutrition / protein,1. Colorectal/Intestinal
+Gastric/Cardia | Nutrition / protein,12-24 m,4,-1.48838468938072,Gastric/Cardia,Nutrition / protein,2,A5: Late decrease,126,Gastric/Cardia | Nutrition / protein,1. Colorectal/Intestinal
+Gastric/Cardia | Platelet,0-3 m,1,1.1801912569536386,Gastric/Cardia,Platelet,4,A4: Early decrease,89,Gastric/Cardia | Platelet,1. Colorectal/Intestinal
+Gastric/Cardia | Platelet,3-6 m,2,-1.163792887141519,Gastric/Cardia,Platelet,4,A4: Early decrease,89,Gastric/Cardia | Platelet,1. Colorectal/Intestinal
+Gastric/Cardia | Platelet,6-12 m,3,-0.36358648038998004,Gastric/Cardia,Platelet,4,A4: Early decrease,89,Gastric/Cardia | Platelet,1. Colorectal/Intestinal
+Gastric/Cardia | Platelet,12-24 m,4,0.34718811057786064,Gastric/Cardia,Platelet,4,A4: Early decrease,89,Gastric/Cardia | Platelet,1. Colorectal/Intestinal
+Gastric/Cardia | Renal / metabolic,0-3 m,1,0.6626321656544245,Gastric/Cardia,Renal / metabolic,2,A5: Late decrease,134,Gastric/Cardia | Renal / metabolic,1. Colorectal/Intestinal
+Gastric/Cardia | Renal / metabolic,3-6 m,2,0.1404825130028364,Gastric/Cardia,Renal / metabolic,2,A5: Late decrease,134,Gastric/Cardia | Renal / metabolic,1. Colorectal/Intestinal
+Gastric/Cardia | Renal / metabolic,6-12 m,3,0.6516963535305873,Gastric/Cardia,Renal / metabolic,2,A5: Late decrease,134,Gastric/Cardia | Renal / metabolic,1. Colorectal/Intestinal
+Gastric/Cardia | Renal / metabolic,12-24 m,4,-1.4548110321878478,Gastric/Cardia,Renal / metabolic,2,A5: Late decrease,134,Gastric/Cardia | Renal / metabolic,1. Colorectal/Intestinal
+Gastric/Cardia | Tissue injury / LDH,0-3 m,1,0.5224815349097509,Gastric/Cardia,Tissue injury / LDH,3,A1: Increasing,32,Gastric/Cardia | Tissue injury / LDH,1. Colorectal/Intestinal
+Gastric/Cardia | Tissue injury / LDH,3-6 m,2,-1.4731557580377226,Gastric/Cardia,Tissue injury / LDH,3,A1: Increasing,32,Gastric/Cardia | Tissue injury / LDH,1. Colorectal/Intestinal
+Gastric/Cardia | Tissue injury / LDH,6-12 m,3,0.24627989275319762,Gastric/Cardia,Tissue injury / LDH,3,A1: Increasing,32,Gastric/Cardia | Tissue injury / LDH,1. Colorectal/Intestinal
+Gastric/Cardia | Tissue injury / LDH,12-24 m,4,0.704394330374774,Gastric/Cardia,Tissue injury / LDH,3,A1: Increasing,32,Gastric/Cardia | Tissue injury / LDH,1. Colorectal/Intestinal
+Genitourinary | Bilirubin,0-3 m,1,-0.3368233585261074,Genitourinary,Bilirubin,3,A1: Increasing,14,Genitourinary | Bilirubin,1. Colorectal/Intestinal
+Genitourinary | Bilirubin,3-6 m,2,-1.192778064242385,Genitourinary,Bilirubin,3,A1: Increasing,14,Genitourinary | Bilirubin,1. Colorectal/Intestinal
+Genitourinary | Bilirubin,6-12 m,3,0.38140127323541123,Genitourinary,Bilirubin,3,A1: Increasing,14,Genitourinary | Bilirubin,1. Colorectal/Intestinal
+Genitourinary | Bilirubin,12-24 m,4,1.148200149533081,Genitourinary,Bilirubin,3,A1: Increasing,14,Genitourinary | Bilirubin,1. Colorectal/Intestinal
+Genitourinary | CBC / immune,0-3 m,1,0.9026517583150298,Genitourinary,CBC / immune,4,A4: Early decrease,98,Genitourinary | CBC / immune,1. Colorectal/Intestinal
+Genitourinary | CBC / immune,3-6 m,2,-1.2469775195966546,Genitourinary,CBC / immune,4,A4: Early decrease,98,Genitourinary | CBC / immune,1. Colorectal/Intestinal
+Genitourinary | CBC / immune,6-12 m,3,0.7064786832754876,Genitourinary,CBC / immune,4,A4: Early decrease,98,Genitourinary | CBC / immune,1. Colorectal/Intestinal
+Genitourinary | CBC / immune,12-24 m,4,-0.362152921993863,Genitourinary,CBC / immune,4,A4: Early decrease,98,Genitourinary | CBC / immune,1. Colorectal/Intestinal
+Genitourinary | Cholestatic / biliary,0-3 m,1,-0.28423042025210826,Genitourinary,Cholestatic / biliary,2,A5: Late decrease,120,Genitourinary | Cholestatic / biliary,1. Colorectal/Intestinal
+Genitourinary | Cholestatic / biliary,3-6 m,2,0.7835306349164262,Genitourinary,Cholestatic / biliary,2,A5: Late decrease,120,Genitourinary | Cholestatic / biliary,1. Colorectal/Intestinal
+Genitourinary | Cholestatic / biliary,6-12 m,3,0.7945343735352915,Genitourinary,Cholestatic / biliary,2,A5: Late decrease,120,Genitourinary | Cholestatic / biliary,1. Colorectal/Intestinal
+Genitourinary | Cholestatic / biliary,12-24 m,4,-1.2938345881996096,Genitourinary,Cholestatic / biliary,2,A5: Late decrease,120,Genitourinary | Cholestatic / biliary,1. Colorectal/Intestinal
+Genitourinary | Coagulation,0-3 m,1,-0.3970276996371653,Genitourinary,Coagulation,5,A2: Late rising,53,Genitourinary | Coagulation,1. Colorectal/Intestinal
+Genitourinary | Coagulation,3-6 m,2,-0.4225893346057276,Genitourinary,Coagulation,5,A2: Late rising,53,Genitourinary | Coagulation,1. Colorectal/Intestinal
+Genitourinary | Coagulation,6-12 m,3,1.488673943990746,Genitourinary,Coagulation,5,A2: Late rising,53,Genitourinary | Coagulation,1. Colorectal/Intestinal
+Genitourinary | Coagulation,12-24 m,4,-0.6690569097478531,Genitourinary,Coagulation,5,A2: Late rising,53,Genitourinary | Coagulation,1. Colorectal/Intestinal
+Genitourinary | Electrolyte,0-3 m,1,1.4100590949908645,Genitourinary,Electrolyte,4,A4: Early decrease,104,Genitourinary | Electrolyte,1. Colorectal/Intestinal
+Genitourinary | Electrolyte,3-6 m,2,-0.13385623025972687,Genitourinary,Electrolyte,4,A4: Early decrease,104,Genitourinary | Electrolyte,1. Colorectal/Intestinal
+Genitourinary | Electrolyte,6-12 m,3,-0.9376585907512582,Genitourinary,Electrolyte,4,A4: Early decrease,104,Genitourinary | Electrolyte,1. Colorectal/Intestinal
+Genitourinary | Electrolyte,12-24 m,4,-0.3385442739798795,Genitourinary,Electrolyte,4,A4: Early decrease,104,Genitourinary | Electrolyte,1. Colorectal/Intestinal
+Genitourinary | Hematopoietic,0-3 m,1,0.9774339742791455,Genitourinary,Hematopoietic,2,A5: Late decrease,135,Genitourinary | Hematopoietic,1. Colorectal/Intestinal
+Genitourinary | Hematopoietic,3-6 m,2,0.6240422346410458,Genitourinary,Hematopoietic,2,A5: Late decrease,135,Genitourinary | Hematopoietic,1. Colorectal/Intestinal
+Genitourinary | Hematopoietic,6-12 m,3,-0.36897943839744973,Genitourinary,Hematopoietic,2,A5: Late decrease,135,Genitourinary | Hematopoietic,1. Colorectal/Intestinal
+Genitourinary | Hematopoietic,12-24 m,4,-1.2324967705227414,Genitourinary,Hematopoietic,2,A5: Late decrease,135,Genitourinary | Hematopoietic,1. Colorectal/Intestinal
+Genitourinary | Liver injury,0-3 m,1,0.5383235109425822,Genitourinary,Liver injury,2,A5: Late decrease,131,Genitourinary | Liver injury,1. Colorectal/Intestinal
+Genitourinary | Liver injury,3-6 m,2,0.3315796524716183,Genitourinary,Liver injury,2,A5: Late decrease,131,Genitourinary | Liver injury,1. Colorectal/Intestinal
+Genitourinary | Liver injury,6-12 m,3,0.6190638296541926,Genitourinary,Liver injury,2,A5: Late decrease,131,Genitourinary | Liver injury,1. Colorectal/Intestinal
+Genitourinary | Liver injury,12-24 m,4,-1.4889669930683949,Genitourinary,Liver injury,2,A5: Late decrease,131,Genitourinary | Liver injury,1. Colorectal/Intestinal
+Genitourinary | Nutrition / protein,0-3 m,1,1.3045542568256354,Genitourinary,Nutrition / protein,4,A4: Early decrease,111,Genitourinary | Nutrition / protein,1. Colorectal/Intestinal
+Genitourinary | Nutrition / protein,3-6 m,2,0.26042853054330706,Genitourinary,Nutrition / protein,4,A4: Early decrease,111,Genitourinary | Nutrition / protein,1. Colorectal/Intestinal
+Genitourinary | Nutrition / protein,6-12 m,3,-0.728967524725679,Genitourinary,Nutrition / protein,4,A4: Early decrease,111,Genitourinary | Nutrition / protein,1. Colorectal/Intestinal
+Genitourinary | Nutrition / protein,12-24 m,4,-0.8360152626432632,Genitourinary,Nutrition / protein,4,A4: Early decrease,111,Genitourinary | Nutrition / protein,1. Colorectal/Intestinal
+Genitourinary | Platelet,0-3 m,1,1.107687812700623,Genitourinary,Platelet,4,A4: Early decrease,87,Genitourinary | Platelet,1. Colorectal/Intestinal
+Genitourinary | Platelet,3-6 m,2,-1.18812049399179,Genitourinary,Platelet,4,A4: Early decrease,87,Genitourinary | Platelet,1. Colorectal/Intestinal
+Genitourinary | Platelet,6-12 m,3,-0.38296369978719225,Genitourinary,Platelet,4,A4: Early decrease,87,Genitourinary | Platelet,1. Colorectal/Intestinal
+Genitourinary | Platelet,12-24 m,4,0.4633963810783594,Genitourinary,Platelet,4,A4: Early decrease,87,Genitourinary | Platelet,1. Colorectal/Intestinal
+Genitourinary | Renal / metabolic,0-3 m,1,-0.03608920922584729,Genitourinary,Renal / metabolic,3,A1: Increasing,15,Genitourinary | Renal / metabolic,1. Colorectal/Intestinal
+Genitourinary | Renal / metabolic,3-6 m,2,-1.0264388514464422,Genitourinary,Renal / metabolic,3,A1: Increasing,15,Genitourinary | Renal / metabolic,1. Colorectal/Intestinal
+Genitourinary | Renal / metabolic,6-12 m,3,-0.2995903231340508,Genitourinary,Renal / metabolic,3,A1: Increasing,15,Genitourinary | Renal / metabolic,1. Colorectal/Intestinal
+Genitourinary | Renal / metabolic,12-24 m,4,1.3621183838063402,Genitourinary,Renal / metabolic,3,A1: Increasing,15,Genitourinary | Renal / metabolic,1. Colorectal/Intestinal
+Genitourinary | Tissue injury / LDH,0-3 m,1,-0.3303726942995976,Genitourinary,Tissue injury / LDH,2,A5: Late decrease,118,Genitourinary | Tissue injury / LDH,1. Colorectal/Intestinal
+Genitourinary | Tissue injury / LDH,3-6 m,2,0.800225618563644,Genitourinary,Tissue injury / LDH,2,A5: Late decrease,118,Genitourinary | Tissue injury / LDH,1. Colorectal/Intestinal
+Genitourinary | Tissue injury / LDH,6-12 m,3,0.7995086390309061,Genitourinary,Tissue injury / LDH,2,A5: Late decrease,118,Genitourinary | Tissue injury / LDH,1. Colorectal/Intestinal
+Genitourinary | Tissue injury / LDH,12-24 m,4,-1.2693615632949526,Genitourinary,Tissue injury / LDH,2,A5: Late decrease,118,Genitourinary | Tissue injury / LDH,1. Colorectal/Intestinal
+Gynecologic | Bilirubin,0-3 m,1,0.07916214388437169,Gynecologic,Bilirubin,3,A1: Increasing,21,Gynecologic | Bilirubin,1. Colorectal/Intestinal
+Gynecologic | Bilirubin,3-6 m,2,-1.3065118831252938,Gynecologic,Bilirubin,3,A1: Increasing,21,Gynecologic | Bilirubin,1. Colorectal/Intestinal
+Gynecologic | Bilirubin,6-12 m,3,0.09716428743426304,Gynecologic,Bilirubin,3,A1: Increasing,21,Gynecologic | Bilirubin,1. Colorectal/Intestinal
+Gynecologic | Bilirubin,12-24 m,4,1.1301854518066585,Gynecologic,Bilirubin,3,A1: Increasing,21,Gynecologic | Bilirubin,1. Colorectal/Intestinal
+Gynecologic | CBC / immune,0-3 m,1,0.4595453141222364,Gynecologic,CBC / immune,3,A1: Increasing,26,Gynecologic | CBC / immune,1. Colorectal/Intestinal
+Gynecologic | CBC / immune,3-6 m,2,-0.6537371264683016,Gynecologic,CBC / immune,3,A1: Increasing,26,Gynecologic | CBC / immune,1. Colorectal/Intestinal
+Gynecologic | CBC / immune,6-12 m,3,-0.9851680735828626,Gynecologic,CBC / immune,3,A1: Increasing,26,Gynecologic | CBC / immune,1. Colorectal/Intestinal
+Gynecologic | CBC / immune,12-24 m,4,1.179359885928928,Gynecologic,CBC / immune,3,A1: Increasing,26,Gynecologic | CBC / immune,1. Colorectal/Intestinal
+Gynecologic | Cholestatic / biliary,0-3 m,1,0.11935479926327532,Gynecologic,Cholestatic / biliary,5,A2: Late rising,49,Gynecologic | Cholestatic / biliary,1. Colorectal/Intestinal
+Gynecologic | Cholestatic / biliary,3-6 m,2,-1.4253271142356856,Gynecologic,Cholestatic / biliary,5,A2: Late rising,49,Gynecologic | Cholestatic / biliary,1. Colorectal/Intestinal
+Gynecologic | Cholestatic / biliary,6-12 m,3,0.87816964442541,Gynecologic,Cholestatic / biliary,5,A2: Late rising,49,Gynecologic | Cholestatic / biliary,1. Colorectal/Intestinal
+Gynecologic | Cholestatic / biliary,12-24 m,4,0.4278026705470002,Gynecologic,Cholestatic / biliary,5,A2: Late rising,49,Gynecologic | Cholestatic / biliary,1. Colorectal/Intestinal
+Gynecologic | Electrolyte,0-3 m,1,0.3022891494885811,Gynecologic,Electrolyte,1,A3: Transient peak,73,Gynecologic | Electrolyte,1. Colorectal/Intestinal
+Gynecologic | Electrolyte,3-6 m,2,0.6422706098224619,Gynecologic,Electrolyte,1,A3: Transient peak,73,Gynecologic | Electrolyte,1. Colorectal/Intestinal
+Gynecologic | Electrolyte,6-12 m,3,-1.4847059669342142,Gynecologic,Electrolyte,1,A3: Transient peak,73,Gynecologic | Electrolyte,1. Colorectal/Intestinal
+Gynecologic | Electrolyte,12-24 m,4,0.5401462076231709,Gynecologic,Electrolyte,1,A3: Transient peak,73,Gynecologic | Electrolyte,1. Colorectal/Intestinal
+Gynecologic | Hematopoietic,0-3 m,1,0.8433154233870948,Gynecologic,Hematopoietic,3,A1: Increasing,35,Gynecologic | Hematopoietic,1. Colorectal/Intestinal
+Gynecologic | Hematopoietic,3-6 m,2,-0.5409308337773326,Gynecologic,Hematopoietic,3,A1: Increasing,35,Gynecologic | Hematopoietic,1. Colorectal/Intestinal
+Gynecologic | Hematopoietic,6-12 m,3,-1.1387384227730062,Gynecologic,Hematopoietic,3,A1: Increasing,35,Gynecologic | Hematopoietic,1. Colorectal/Intestinal
+Gynecologic | Hematopoietic,12-24 m,4,0.8363538331632441,Gynecologic,Hematopoietic,3,A1: Increasing,35,Gynecologic | Hematopoietic,1. Colorectal/Intestinal
+Gynecologic | Liver injury,0-3 m,1,0.5947707789043697,Gynecologic,Liver injury,2,A5: Late decrease,127,Gynecologic | Liver injury,1. Colorectal/Intestinal
+Gynecologic | Liver injury,3-6 m,2,-0.24319750700721882,Gynecologic,Liver injury,2,A5: Late decrease,127,Gynecologic | Liver injury,1. Colorectal/Intestinal
+Gynecologic | Liver injury,6-12 m,3,0.9478905442038763,Gynecologic,Liver injury,2,A5: Late decrease,127,Gynecologic | Liver injury,1. Colorectal/Intestinal
+Gynecologic | Liver injury,12-24 m,4,-1.2994638161010266,Gynecologic,Liver injury,2,A5: Late decrease,127,Gynecologic | Liver injury,1. Colorectal/Intestinal
+Gynecologic | Nutrition / protein,0-3 m,1,0.21370764005722234,Gynecologic,Nutrition / protein,2,A5: Late decrease,123,Gynecologic | Nutrition / protein,1. Colorectal/Intestinal
+Gynecologic | Nutrition / protein,3-6 m,2,1.0873136185745969,Gynecologic,Nutrition / protein,2,A5: Late decrease,123,Gynecologic | Nutrition / protein,1. Colorectal/Intestinal
+Gynecologic | Nutrition / protein,6-12 m,3,0.029838539029811297,Gynecologic,Nutrition / protein,2,A5: Late decrease,123,Gynecologic | Nutrition / protein,1. Colorectal/Intestinal
+Gynecologic | Nutrition / protein,12-24 m,4,-1.3308597976616305,Gynecologic,Nutrition / protein,2,A5: Late decrease,123,Gynecologic | Nutrition / protein,1. Colorectal/Intestinal
+Gynecologic | Platelet,0-3 m,1,0.2557878913438151,Gynecologic,Platelet,3,A1: Increasing,22,Gynecologic | Platelet,1. Colorectal/Intestinal
+Gynecologic | Platelet,3-6 m,2,-1.0965777776334145,Gynecologic,Platelet,3,A1: Increasing,22,Gynecologic | Platelet,1. Colorectal/Intestinal
+Gynecologic | Platelet,6-12 m,3,-0.40985378940437067,Gynecologic,Platelet,3,A1: Increasing,22,Gynecologic | Platelet,1. Colorectal/Intestinal
+Gynecologic | Platelet,12-24 m,4,1.25064367569397,Gynecologic,Platelet,3,A1: Increasing,22,Gynecologic | Platelet,1. Colorectal/Intestinal
+Gynecologic | Renal / metabolic,0-3 m,1,-1.435603785494804,Gynecologic,Renal / metabolic,5,A2: Late rising,43,Gynecologic | Renal / metabolic,1. Colorectal/Intestinal
+Gynecologic | Renal / metabolic,3-6 m,2,0.6454832355600577,Gynecologic,Renal / metabolic,5,A2: Late rising,43,Gynecologic | Renal / metabolic,1. Colorectal/Intestinal
+Gynecologic | Renal / metabolic,6-12 m,3,0.7192885294188583,Gynecologic,Renal / metabolic,5,A2: Late rising,43,Gynecologic | Renal / metabolic,1. Colorectal/Intestinal
+Gynecologic | Renal / metabolic,12-24 m,4,0.0708320205158879,Gynecologic,Renal / metabolic,5,A2: Late rising,43,Gynecologic | Renal / metabolic,1. Colorectal/Intestinal
+Head and neck | Bilirubin,0-3 m,1,0.1361991026145323,Head and neck,Bilirubin,3,A1: Increasing,18,Head and neck | Bilirubin,1. Colorectal/Intestinal
+Head and neck | Bilirubin,3-6 m,2,-0.984859330863806,Head and neck,Bilirubin,3,A1: Increasing,18,Head and neck | Bilirubin,1. Colorectal/Intestinal
+Head and neck | Bilirubin,6-12 m,3,-0.4843474445702609,Head and neck,Bilirubin,3,A1: Increasing,18,Head and neck | Bilirubin,1. Colorectal/Intestinal
+Head and neck | Bilirubin,12-24 m,4,1.3330076728195344,Head and neck,Bilirubin,3,A1: Increasing,18,Head and neck | Bilirubin,1. Colorectal/Intestinal
+Head and neck | CBC / immune,0-3 m,1,1.4336344727112247,Head and neck,CBC / immune,4,A4: Early decrease,105,Head and neck | CBC / immune,1. Colorectal/Intestinal
+Head and neck | CBC / immune,3-6 m,2,-0.8693300675893346,Head and neck,CBC / immune,4,A4: Early decrease,105,Head and neck | CBC / immune,1. Colorectal/Intestinal
+Head and neck | CBC / immune,6-12 m,3,-0.16021430562330968,Head and neck,CBC / immune,4,A4: Early decrease,105,Head and neck | CBC / immune,1. Colorectal/Intestinal
+Head and neck | CBC / immune,12-24 m,4,-0.4040900994985799,Head and neck,CBC / immune,4,A4: Early decrease,105,Head and neck | CBC / immune,1. Colorectal/Intestinal
+Head and neck | Cholestatic / biliary,0-3 m,1,-0.5619609202766622,Head and neck,Cholestatic / biliary,3,A1: Increasing,7,Head and neck | Cholestatic / biliary,1. Colorectal/Intestinal
+Head and neck | Cholestatic / biliary,3-6 m,2,-0.8000192939008525,Head and neck,Cholestatic / biliary,3,A1: Increasing,7,Head and neck | Cholestatic / biliary,1. Colorectal/Intestinal
+Head and neck | Cholestatic / biliary,6-12 m,3,-0.06622940602725949,Head and neck,Cholestatic / biliary,3,A1: Increasing,7,Head and neck | Cholestatic / biliary,1. Colorectal/Intestinal
+Head and neck | Cholestatic / biliary,12-24 m,4,1.4282096202047738,Head and neck,Cholestatic / biliary,3,A1: Increasing,7,Head and neck | Cholestatic / biliary,1. Colorectal/Intestinal
+Head and neck | Coagulation,0-3 m,1,-1.4053467774010153,Head and neck,Coagulation,5,A2: Late rising,40,Head and neck | Coagulation,1. Colorectal/Intestinal
+Head and neck | Coagulation,3-6 m,2,0.1852587073125106,Head and neck,Coagulation,5,A2: Late rising,40,Head and neck | Coagulation,1. Colorectal/Intestinal
+Head and neck | Coagulation,6-12 m,3,0.9610228073562916,Head and neck,Coagulation,5,A2: Late rising,40,Head and neck | Coagulation,1. Colorectal/Intestinal
+Head and neck | Coagulation,12-24 m,4,0.2590652627322127,Head and neck,Coagulation,5,A2: Late rising,40,Head and neck | Coagulation,1. Colorectal/Intestinal
+Head and neck | Electrolyte,0-3 m,1,1.2022959828307447,Head and neck,Electrolyte,2,A5: Late decrease,142,Head and neck | Electrolyte,1. Colorectal/Intestinal
+Head and neck | Electrolyte,3-6 m,2,0.21979441792841625,Head and neck,Electrolyte,2,A5: Late decrease,142,Head and neck | Electrolyte,1. Colorectal/Intestinal
+Head and neck | Electrolyte,6-12 m,3,-0.21354935640151906,Head and neck,Electrolyte,2,A5: Late decrease,142,Head and neck | Electrolyte,1. Colorectal/Intestinal
+Head and neck | Electrolyte,12-24 m,4,-1.2085410443576419,Head and neck,Electrolyte,2,A5: Late decrease,142,Head and neck | Electrolyte,1. Colorectal/Intestinal
+Head and neck | Hematopoietic,0-3 m,1,1.482557570203684,Head and neck,Hematopoietic,4,A4: Early decrease,107,Head and neck | Hematopoietic,1. Colorectal/Intestinal
+Head and neck | Hematopoietic,3-6 m,2,-0.38061180791049776,Head and neck,Hematopoietic,4,A4: Early decrease,107,Head and neck | Hematopoietic,1. Colorectal/Intestinal
+Head and neck | Hematopoietic,6-12 m,3,-0.7091112243668514,Head and neck,Hematopoietic,4,A4: Early decrease,107,Head and neck | Hematopoietic,1. Colorectal/Intestinal
+Head and neck | Hematopoietic,12-24 m,4,-0.3928345379263347,Head and neck,Hematopoietic,4,A4: Early decrease,107,Head and neck | Hematopoietic,1. Colorectal/Intestinal
+Head and neck | Inflammation,0-3 m,1,-0.4701103128218382,Head and neck,Inflammation,5,A2: Late rising,48,Head and neck | Inflammation,1. Colorectal/Intestinal
+Head and neck | Inflammation,3-6 m,2,-1.1125611018606103,Head and neck,Inflammation,5,A2: Late rising,48,Head and neck | Inflammation,1. Colorectal/Intestinal
+Head and neck | Inflammation,6-12 m,3,1.1713223419606456,Head and neck,Inflammation,5,A2: Late rising,48,Head and neck | Inflammation,1. Colorectal/Intestinal
+Head and neck | Inflammation,12-24 m,4,0.41134907272180277,Head and neck,Inflammation,5,A2: Late rising,48,Head and neck | Inflammation,1. Colorectal/Intestinal
+Head and neck | Liver injury,0-3 m,1,0.34445381493996535,Head and neck,Liver injury,3,A1: Increasing,24,Head and neck | Liver injury,1. Colorectal/Intestinal
+Head and neck | Liver injury,3-6 m,2,-0.5287801378526139,Head and neck,Liver injury,3,A1: Increasing,24,Head and neck | Liver injury,1. Colorectal/Intestinal
+Head and neck | Liver injury,6-12 m,3,-1.0446646703912748,Head and neck,Liver injury,3,A1: Increasing,24,Head and neck | Liver injury,1. Colorectal/Intestinal
+Head and neck | Liver injury,12-24 m,4,1.2289909933039234,Head and neck,Liver injury,3,A1: Increasing,24,Head and neck | Liver injury,1. Colorectal/Intestinal
+Head and neck | Nutrition / protein,0-3 m,1,1.1569103276148118,Head and neck,Nutrition / protein,4,A4: Early decrease,92,Head and neck | Nutrition / protein,1. Colorectal/Intestinal
+Head and neck | Nutrition / protein,3-6 m,2,-0.11056584269661301,Head and neck,Nutrition / protein,4,A4: Early decrease,92,Head and neck | Nutrition / protein,1. Colorectal/Intestinal
+Head and neck | Nutrition / protein,6-12 m,3,-1.2654374570985876,Head and neck,Nutrition / protein,4,A4: Early decrease,92,Head and neck | Nutrition / protein,1. Colorectal/Intestinal
+Head and neck | Nutrition / protein,12-24 m,4,0.21909297218038878,Head and neck,Nutrition / protein,4,A4: Early decrease,92,Head and neck | Nutrition / protein,1. Colorectal/Intestinal
+Head and neck | Platelet,0-3 m,1,-0.0946592164503968,Head and neck,Platelet,5,A2: Late rising,52,Head and neck | Platelet,1. Colorectal/Intestinal
+Head and neck | Platelet,3-6 m,2,-0.9576087410691453,Head and neck,Platelet,5,A2: Late rising,52,Head and neck | Platelet,1. Colorectal/Intestinal
+Head and neck | Platelet,6-12 m,3,1.3980259458513908,Head and neck,Platelet,5,A2: Late rising,52,Head and neck | Platelet,1. Colorectal/Intestinal
+Head and neck | Platelet,12-24 m,4,-0.3457579883318489,Head and neck,Platelet,5,A2: Late rising,52,Head and neck | Platelet,1. Colorectal/Intestinal
+Head and neck | Renal / metabolic,0-3 m,1,0.39214957902247777,Head and neck,Renal / metabolic,2,A5: Late decrease,125,Head and neck | Renal / metabolic,1. Colorectal/Intestinal
+Head and neck | Renal / metabolic,3-6 m,2,0.45611251160090854,Head and neck,Renal / metabolic,2,A5: Late decrease,125,Head and neck | Renal / metabolic,1. Colorectal/Intestinal
+Head and neck | Renal / metabolic,6-12 m,3,0.6432034376970835,Head and neck,Renal / metabolic,2,A5: Late decrease,125,Head and neck | Renal / metabolic,1. Colorectal/Intestinal
+Head and neck | Renal / metabolic,12-24 m,4,-1.4914655283204699,Head and neck,Renal / metabolic,2,A5: Late decrease,125,Head and neck | Renal / metabolic,1. Colorectal/Intestinal
+Head and neck | Tissue injury / LDH,0-3 m,1,-0.9380619635743866,Head and neck,Tissue injury / LDH,1,A3: Transient peak,67,Head and neck | Tissue injury / LDH,1. Colorectal/Intestinal
+Head and neck | Tissue injury / LDH,3-6 m,2,1.3506680050680329,Head and neck,Tissue injury / LDH,1,A3: Transient peak,67,Head and neck | Tissue injury / LDH,1. Colorectal/Intestinal
+Head and neck | Tissue injury / LDH,6-12 m,3,-0.5308132824042766,Head and neck,Tissue injury / LDH,1,A3: Transient peak,67,Head and neck | Tissue injury / LDH,1. Colorectal/Intestinal
+Head and neck | Tissue injury / LDH,12-24 m,4,0.11820724091062992,Head and neck,Tissue injury / LDH,1,A3: Transient peak,67,Head and neck | Tissue injury / LDH,1. Colorectal/Intestinal
+Hepatobiliary | Bilirubin,0-3 m,1,-0.2154822955990588,Hepatobiliary,Bilirubin,3,A1: Increasing,12,Hepatobiliary | Bilirubin,1. Colorectal/Intestinal
+Hepatobiliary | Bilirubin,3-6 m,2,-1.0846763098309042,Hepatobiliary,Bilirubin,3,A1: Increasing,12,Hepatobiliary | Bilirubin,1. Colorectal/Intestinal
+Hepatobiliary | Bilirubin,6-12 m,3,-0.03250347011853207,Hepatobiliary,Bilirubin,3,A1: Increasing,12,Hepatobiliary | Bilirubin,1. Colorectal/Intestinal
+Hepatobiliary | Bilirubin,12-24 m,4,1.3326620755484961,Hepatobiliary,Bilirubin,3,A1: Increasing,12,Hepatobiliary | Bilirubin,1. Colorectal/Intestinal
+Hepatobiliary | CBC / immune,0-3 m,1,1.4800977347952506,Hepatobiliary,CBC / immune,4,A4: Early decrease,112,Hepatobiliary | CBC / immune,1. Colorectal/Intestinal
+Hepatobiliary | CBC / immune,3-6 m,2,-0.5132270495992192,Hepatobiliary,CBC / immune,4,A4: Early decrease,112,Hepatobiliary | CBC / immune,1. Colorectal/Intestinal
+Hepatobiliary | CBC / immune,6-12 m,3,-0.2853328059308571,Hepatobiliary,CBC / immune,4,A4: Early decrease,112,Hepatobiliary | CBC / immune,1. Colorectal/Intestinal
+Hepatobiliary | CBC / immune,12-24 m,4,-0.6815378792651748,Hepatobiliary,CBC / immune,4,A4: Early decrease,112,Hepatobiliary | CBC / immune,1. Colorectal/Intestinal
+Hepatobiliary | Cholestatic / biliary,0-3 m,1,1.4188743296261324,Hepatobiliary,Cholestatic / biliary,4,A4: Early decrease,113,Hepatobiliary | Cholestatic / biliary,1. Colorectal/Intestinal
+Hepatobiliary | Cholestatic / biliary,3-6 m,2,-0.3160663502037774,Hepatobiliary,Cholestatic / biliary,4,A4: Early decrease,113,Hepatobiliary | Cholestatic / biliary,1. Colorectal/Intestinal
+Hepatobiliary | Cholestatic / biliary,6-12 m,3,-0.17803756161536882,Hepatobiliary,Cholestatic / biliary,4,A4: Early decrease,113,Hepatobiliary | Cholestatic / biliary,1. Colorectal/Intestinal
+Hepatobiliary | Cholestatic / biliary,12-24 m,4,-0.9247704178069875,Hepatobiliary,Cholestatic / biliary,4,A4: Early decrease,113,Hepatobiliary | Cholestatic / biliary,1. Colorectal/Intestinal
+Hepatobiliary | Coagulation,0-3 m,1,-0.7040080121039943,Hepatobiliary,Coagulation,2,A5: Late decrease,116,Hepatobiliary | Coagulation,1. Colorectal/Intestinal
+Hepatobiliary | Coagulation,3-6 m,2,0.9888523511738494,Hepatobiliary,Coagulation,2,A5: Late decrease,116,Hepatobiliary | Coagulation,1. Colorectal/Intestinal
+Hepatobiliary | Coagulation,6-12 m,3,0.7195452305798506,Hepatobiliary,Coagulation,2,A5: Late decrease,116,Hepatobiliary | Coagulation,1. Colorectal/Intestinal
+Hepatobiliary | Coagulation,12-24 m,4,-1.0043895696497058,Hepatobiliary,Coagulation,2,A5: Late decrease,116,Hepatobiliary | Coagulation,1. Colorectal/Intestinal
+Hepatobiliary | Electrolyte,0-3 m,1,-0.4608573738724754,Hepatobiliary,Electrolyte,1,A3: Transient peak,65,Hepatobiliary | Electrolyte,1. Colorectal/Intestinal
+Hepatobiliary | Electrolyte,3-6 m,2,0.8988213025160011,Hepatobiliary,Electrolyte,1,A3: Transient peak,65,Hepatobiliary | Electrolyte,1. Colorectal/Intestinal
+Hepatobiliary | Electrolyte,6-12 m,3,-1.18950361418187,Hepatobiliary,Electrolyte,1,A3: Transient peak,65,Hepatobiliary | Electrolyte,1. Colorectal/Intestinal
+Hepatobiliary | Electrolyte,12-24 m,4,0.7515396855383442,Hepatobiliary,Electrolyte,1,A3: Transient peak,65,Hepatobiliary | Electrolyte,1. Colorectal/Intestinal
+Hepatobiliary | Hematopoietic,0-3 m,1,0.12418892234881262,Hepatobiliary,Hematopoietic,3,A1: Increasing,19,Hepatobiliary | Hematopoietic,1. Colorectal/Intestinal
+Hepatobiliary | Hematopoietic,3-6 m,2,-0.29119967551882003,Hepatobiliary,Hematopoietic,3,A1: Increasing,19,Hepatobiliary | Hematopoietic,1. Colorectal/Intestinal
+Hepatobiliary | Hematopoietic,6-12 m,3,-1.1177093345941367,Hepatobiliary,Hematopoietic,3,A1: Increasing,19,Hepatobiliary | Hematopoietic,1. Colorectal/Intestinal
+Hepatobiliary | Hematopoietic,12-24 m,4,1.2847200877641427,Hepatobiliary,Hematopoietic,3,A1: Increasing,19,Hepatobiliary | Hematopoietic,1. Colorectal/Intestinal
+Hepatobiliary | Inflammation,0-3 m,1,-0.36361997985825595,Hepatobiliary,Inflammation,1,A3: Transient peak,76,Hepatobiliary | Inflammation,1. Colorectal/Intestinal
+Hepatobiliary | Inflammation,3-6 m,2,1.4930306734482663,Hepatobiliary,Inflammation,1,A3: Transient peak,76,Hepatobiliary | Inflammation,1. Colorectal/Intestinal
+Hepatobiliary | Inflammation,6-12 m,3,-0.5440212829684277,Hepatobiliary,Inflammation,1,A3: Transient peak,76,Hepatobiliary | Inflammation,1. Colorectal/Intestinal
+Hepatobiliary | Inflammation,12-24 m,4,-0.5853894106215828,Hepatobiliary,Inflammation,1,A3: Transient peak,76,Hepatobiliary | Inflammation,1. Colorectal/Intestinal
+Hepatobiliary | Liver injury,0-3 m,1,0.5129307878138685,Hepatobiliary,Liver injury,3,A1: Increasing,28,Hepatobiliary | Liver injury,1. Colorectal/Intestinal
+Hepatobiliary | Liver injury,3-6 m,2,-0.9838634446618961,Hepatobiliary,Liver injury,3,A1: Increasing,28,Hepatobiliary | Liver injury,1. Colorectal/Intestinal
+Hepatobiliary | Liver injury,6-12 m,3,-0.6750351667773117,Hepatobiliary,Liver injury,3,A1: Increasing,28,Hepatobiliary | Liver injury,1. Colorectal/Intestinal
+Hepatobiliary | Liver injury,12-24 m,4,1.14596782362534,Hepatobiliary,Liver injury,3,A1: Increasing,28,Hepatobiliary | Liver injury,1. Colorectal/Intestinal
+Hepatobiliary | Nutrition / protein,0-3 m,1,0.1834507583249976,Hepatobiliary,Nutrition / protein,3,A1: Increasing,23,Hepatobiliary | Nutrition / protein,1. Colorectal/Intestinal
+Hepatobiliary | Nutrition / protein,3-6 m,2,0.05943761722796877,Hepatobiliary,Nutrition / protein,3,A1: Increasing,23,Hepatobiliary | Nutrition / protein,1. Colorectal/Intestinal
+Hepatobiliary | Nutrition / protein,6-12 m,3,-1.332500670241043,Hepatobiliary,Nutrition / protein,3,A1: Increasing,23,Hepatobiliary | Nutrition / protein,1. Colorectal/Intestinal
+Hepatobiliary | Nutrition / protein,12-24 m,4,1.0896122946880766,Hepatobiliary,Nutrition / protein,3,A1: Increasing,23,Hepatobiliary | Nutrition / protein,1. Colorectal/Intestinal
+Hepatobiliary | Platelet,0-3 m,1,1.437114192980745,Hepatobiliary,Platelet,4,A4: Early decrease,110,Hepatobiliary | Platelet,1. Colorectal/Intestinal
+Hepatobiliary | Platelet,3-6 m,2,-0.10090983048051787,Hepatobiliary,Platelet,4,A4: Early decrease,110,Hepatobiliary | Platelet,1. Colorectal/Intestinal
+Hepatobiliary | Platelet,6-12 m,3,-0.7941953080718716,Hepatobiliary,Platelet,4,A4: Early decrease,110,Hepatobiliary | Platelet,1. Colorectal/Intestinal
+Hepatobiliary | Platelet,12-24 m,4,-0.5420090544283561,Hepatobiliary,Platelet,4,A4: Early decrease,110,Hepatobiliary | Platelet,1. Colorectal/Intestinal
+Hepatobiliary | Renal / metabolic,0-3 m,1,-1.2910376041868368,Hepatobiliary,Renal / metabolic,5,A2: Late rising,47,Hepatobiliary | Renal / metabolic,1. Colorectal/Intestinal
+Hepatobiliary | Renal / metabolic,3-6 m,2,0.569867202987546,Hepatobiliary,Renal / metabolic,5,A2: Late rising,47,Hepatobiliary | Renal / metabolic,1. Colorectal/Intestinal
+Hepatobiliary | Renal / metabolic,6-12 m,3,0.9723163105457111,Hepatobiliary,Renal / metabolic,5,A2: Late rising,47,Hepatobiliary | Renal / metabolic,1. Colorectal/Intestinal
+Hepatobiliary | Renal / metabolic,12-24 m,4,-0.25114590934641995,Hepatobiliary,Renal / metabolic,5,A2: Late rising,47,Hepatobiliary | Renal / metabolic,1. Colorectal/Intestinal
+Hepatobiliary | Tissue injury / LDH,0-3 m,1,0.7818301165662609,Hepatobiliary,Tissue injury / LDH,2,A5: Late decrease,136,Hepatobiliary | Tissue injury / LDH,1. Colorectal/Intestinal
+Hepatobiliary | Tissue injury / LDH,3-6 m,2,0.5173099428500039,Hepatobiliary,Tissue injury / LDH,2,A5: Late decrease,136,Hepatobiliary | Tissue injury / LDH,1. Colorectal/Intestinal
+Hepatobiliary | Tissue injury / LDH,6-12 m,3,0.1495700221189749,Hepatobiliary,Tissue injury / LDH,2,A5: Late decrease,136,Hepatobiliary | Tissue injury / LDH,1. Colorectal/Intestinal
+Hepatobiliary | Tissue injury / LDH,12-24 m,4,-1.44871008153524,Hepatobiliary,Tissue injury / LDH,2,A5: Late decrease,136,Hepatobiliary | Tissue injury / LDH,1. Colorectal/Intestinal
+Lung | Bilirubin,0-3 m,1,0.025542330372617623,Lung,Bilirubin,3,A1: Increasing,16,Lung | Bilirubin,1. Colorectal/Intestinal
+Lung | Bilirubin,3-6 m,2,-1.0351018283101148,Lung,Bilirubin,3,A1: Increasing,16,Lung | Bilirubin,1. Colorectal/Intestinal
+Lung | Bilirubin,6-12 m,3,-0.337332655776096,Lung,Bilirubin,3,A1: Increasing,16,Lung | Bilirubin,1. Colorectal/Intestinal
+Lung | Bilirubin,12-24 m,4,1.3468921537135923,Lung,Bilirubin,3,A1: Increasing,16,Lung | Bilirubin,1. Colorectal/Intestinal
+Lung | CBC / immune,0-3 m,1,1.3534531420548266,Lung,CBC / immune,4,A4: Early decrease,99,Lung | CBC / immune,1. Colorectal/Intestinal
+Lung | CBC / immune,3-6 m,2,-1.0326859005809659,Lung,CBC / immune,4,A4: Early decrease,99,Lung | CBC / immune,1. Colorectal/Intestinal
+Lung | CBC / immune,6-12 m,3,-0.31893741508102924,Lung,CBC / immune,4,A4: Early decrease,99,Lung | CBC / immune,1. Colorectal/Intestinal
+Lung | CBC / immune,12-24 m,4,-0.0018298263928315324,Lung,CBC / immune,4,A4: Early decrease,99,Lung | CBC / immune,1. Colorectal/Intestinal
+Lung | Cholestatic / biliary,0-3 m,1,-0.42465513353589873,Lung,Cholestatic / biliary,3,A1: Increasing,8,Lung | Cholestatic / biliary,1. Colorectal/Intestinal
+Lung | Cholestatic / biliary,3-6 m,2,-0.7159597051998751,Lung,Cholestatic / biliary,3,A1: Increasing,8,Lung | Cholestatic / biliary,1. Colorectal/Intestinal
+Lung | Cholestatic / biliary,6-12 m,3,-0.3397938422836942,Lung,Cholestatic / biliary,3,A1: Increasing,8,Lung | Cholestatic / biliary,1. Colorectal/Intestinal
+Lung | Cholestatic / biliary,12-24 m,4,1.4804086810194679,Lung,Cholestatic / biliary,3,A1: Increasing,8,Lung | Cholestatic / biliary,1. Colorectal/Intestinal
+Lung | Coagulation,0-3 m,1,-0.4228677553498678,Lung,Coagulation,5,A2: Late rising,46,Lung | Coagulation,1. Colorectal/Intestinal
+Lung | Coagulation,3-6 m,2,-1.214603296990414,Lung,Coagulation,5,A2: Late rising,46,Lung | Coagulation,1. Colorectal/Intestinal
+Lung | Coagulation,6-12 m,3,0.7674229117406189,Lung,Coagulation,5,A2: Late rising,46,Lung | Coagulation,1. Colorectal/Intestinal
+Lung | Coagulation,12-24 m,4,0.8700481405996628,Lung,Coagulation,5,A2: Late rising,46,Lung | Coagulation,1. Colorectal/Intestinal
+Lung | Electrolyte,0-3 m,1,0.7070725012992307,Lung,Electrolyte,1,A3: Transient peak,85,Lung | Electrolyte,1. Colorectal/Intestinal
+Lung | Electrolyte,3-6 m,2,1.011545529343767,Lung,Electrolyte,1,A3: Transient peak,85,Lung | Electrolyte,1. Colorectal/Intestinal
+Lung | Electrolyte,6-12 m,3,-0.8590330212275277,Lung,Electrolyte,1,A3: Transient peak,85,Lung | Electrolyte,1. Colorectal/Intestinal
+Lung | Electrolyte,12-24 m,4,-0.8595850094154698,Lung,Electrolyte,1,A3: Transient peak,85,Lung | Electrolyte,1. Colorectal/Intestinal
+Lung | Hematopoietic,0-3 m,1,1.3252115880941704,Lung,Hematopoietic,4,A4: Early decrease,96,Lung | Hematopoietic,1. Colorectal/Intestinal
+Lung | Hematopoietic,3-6 m,2,-0.8845887217135007,Lung,Hematopoietic,4,A4: Early decrease,96,Lung | Hematopoietic,1. Colorectal/Intestinal
+Lung | Hematopoietic,6-12 m,3,-0.6470682638383302,Lung,Hematopoietic,4,A4: Early decrease,96,Lung | Hematopoietic,1. Colorectal/Intestinal
+Lung | Hematopoietic,12-24 m,4,0.20644539745766038,Lung,Hematopoietic,4,A4: Early decrease,96,Lung | Hematopoietic,1. Colorectal/Intestinal
+Lung | Inflammation,0-3 m,1,-0.21569861274244453,Lung,Inflammation,3,A1: Increasing,13,Lung | Inflammation,1. Colorectal/Intestinal
+Lung | Inflammation,3-6 m,2,-1.1175651066175905,Lung,Inflammation,3,A1: Increasing,13,Lung | Inflammation,1. Colorectal/Intestinal
+Lung | Inflammation,6-12 m,3,0.02799022767857873,Lung,Inflammation,3,A1: Increasing,13,Lung | Inflammation,1. Colorectal/Intestinal
+Lung | Inflammation,12-24 m,4,1.3052734916814563,Lung,Inflammation,3,A1: Increasing,13,Lung | Inflammation,1. Colorectal/Intestinal
+Lung | Liver injury,0-3 m,1,-0.30750650521704165,Lung,Liver injury,3,A1: Increasing,9,Lung | Liver injury,1. Colorectal/Intestinal
+Lung | Liver injury,3-6 m,2,-0.7423987686490128,Lung,Liver injury,3,A1: Increasing,9,Lung | Liver injury,1. Colorectal/Intestinal
+Lung | Liver injury,6-12 m,3,-0.4245559927043637,Lung,Liver injury,3,A1: Increasing,9,Lung | Liver injury,1. Colorectal/Intestinal
+Lung | Liver injury,12-24 m,4,1.4744612665704186,Lung,Liver injury,3,A1: Increasing,9,Lung | Liver injury,1. Colorectal/Intestinal
+Lung | Nutrition / protein,0-3 m,1,-0.24456787098135474,Lung,Nutrition / protein,1,A3: Transient peak,75,Lung | Nutrition / protein,1. Colorectal/Intestinal
+Lung | Nutrition / protein,3-6 m,2,1.4367006491689243,Lung,Nutrition / protein,1,A3: Transient peak,75,Lung | Nutrition / protein,1. Colorectal/Intestinal
+Lung | Nutrition / protein,6-12 m,3,-0.8837185407862692,Lung,Nutrition / protein,1,A3: Transient peak,75,Lung | Nutrition / protein,1. Colorectal/Intestinal
+Lung | Nutrition / protein,12-24 m,4,-0.3084142374013008,Lung,Nutrition / protein,1,A3: Transient peak,75,Lung | Nutrition / protein,1. Colorectal/Intestinal
+Lung | Platelet,0-3 m,1,1.49739913048979,Lung,Platelet,4,A4: Early decrease,108,Lung | Platelet,1. Colorectal/Intestinal
+Lung | Platelet,3-6 m,2,-0.5119334302868551,Lung,Platelet,4,A4: Early decrease,108,Lung | Platelet,1. Colorectal/Intestinal
+Lung | Platelet,6-12 m,3,-0.5639672653265669,Lung,Platelet,4,A4: Early decrease,108,Lung | Platelet,1. Colorectal/Intestinal
+Lung | Platelet,12-24 m,4,-0.42149843487636807,Lung,Platelet,4,A4: Early decrease,108,Lung | Platelet,1. Colorectal/Intestinal
+Lung | Renal / metabolic,0-3 m,1,0.16950969116586231,Lung,Renal / metabolic,2,A5: Late decrease,121,Lung | Renal / metabolic,1. Colorectal/Intestinal
+Lung | Renal / metabolic,3-6 m,2,1.262581348767958,Lung,Renal / metabolic,2,A5: Late decrease,121,Lung | Renal / metabolic,1. Colorectal/Intestinal
+Lung | Renal / metabolic,6-12 m,3,-0.29669338332350753,Lung,Renal / metabolic,2,A5: Late decrease,121,Lung | Renal / metabolic,1. Colorectal/Intestinal
+Lung | Renal / metabolic,12-24 m,4,-1.1353976566103126,Lung,Renal / metabolic,2,A5: Late decrease,121,Lung | Renal / metabolic,1. Colorectal/Intestinal
+Lung | Tissue injury / LDH,0-3 m,1,-0.345432805432143,Lung,Tissue injury / LDH,3,A1: Increasing,10,Lung | Tissue injury / LDH,1. Colorectal/Intestinal
+Lung | Tissue injury / LDH,3-6 m,2,-0.18490246033198046,Lung,Tissue injury / LDH,3,A1: Increasing,10,Lung | Tissue injury / LDH,1. Colorectal/Intestinal
+Lung | Tissue injury / LDH,6-12 m,3,-0.897987453518266,Lung,Tissue injury / LDH,3,A1: Increasing,10,Lung | Tissue injury / LDH,1. Colorectal/Intestinal
+Lung | Tissue injury / LDH,12-24 m,4,1.4283227192823895,Lung,Tissue injury / LDH,3,A1: Increasing,10,Lung | Tissue injury / LDH,1. Colorectal/Intestinal
+Other/Unclassified | CBC / immune,0-3 m,1,0.7228188034682114,Other/Unclassified,CBC / immune,2,A5: Late decrease,133,Other/Unclassified | CBC / immune,1. Colorectal/Intestinal
+Other/Unclassified | CBC / immune,3-6 m,2,-0.14053524451848423,Other/Unclassified,CBC / immune,2,A5: Late decrease,133,Other/Unclassified | CBC / immune,1. Colorectal/Intestinal
+Other/Unclassified | CBC / immune,6-12 m,3,0.7784973538054528,Other/Unclassified,CBC / immune,2,A5: Late decrease,133,Other/Unclassified | CBC / immune,1. Colorectal/Intestinal
+Other/Unclassified | CBC / immune,12-24 m,4,-1.36078091275518,Other/Unclassified,CBC / immune,2,A5: Late decrease,133,Other/Unclassified | CBC / immune,1. Colorectal/Intestinal
+Other/Unclassified | Hematopoietic,0-3 m,1,-0.711881417976284,Other/Unclassified,Hematopoietic,3,A1: Increasing,5,Other/Unclassified | Hematopoietic,1. Colorectal/Intestinal
+Other/Unclassified | Hematopoietic,3-6 m,2,-0.5561552501467351,Other/Unclassified,Hematopoietic,3,A1: Increasing,5,Other/Unclassified | Hematopoietic,1. Colorectal/Intestinal
+Other/Unclassified | Hematopoietic,6-12 m,3,-0.19663131790435787,Other/Unclassified,Hematopoietic,3,A1: Increasing,5,Other/Unclassified | Hematopoietic,1. Colorectal/Intestinal
+Other/Unclassified | Hematopoietic,12-24 m,4,1.464667986027377,Other/Unclassified,Hematopoietic,3,A1: Increasing,5,Other/Unclassified | Hematopoietic,1. Colorectal/Intestinal
+Other/Unclassified | Platelet,0-3 m,1,0.35110289370722286,Other/Unclassified,Platelet,3,A1: Increasing,25,Other/Unclassified | Platelet,1. Colorectal/Intestinal
+Other/Unclassified | Platelet,3-6 m,2,-1.0464849656810298,Other/Unclassified,Platelet,3,A1: Increasing,25,Other/Unclassified | Platelet,1. Colorectal/Intestinal
+Other/Unclassified | Platelet,6-12 m,3,-0.5297535097317121,Other/Unclassified,Platelet,3,A1: Increasing,25,Other/Unclassified | Platelet,1. Colorectal/Intestinal
+Other/Unclassified | Platelet,12-24 m,4,1.2251355817055192,Other/Unclassified,Platelet,3,A1: Increasing,25,Other/Unclassified | Platelet,1. Colorectal/Intestinal
+Pancreatic | Bilirubin,0-3 m,1,0.5268480358712847,Pancreatic,Bilirubin,3,A1: Increasing,30,Pancreatic | Bilirubin,1. Colorectal/Intestinal
+Pancreatic | Bilirubin,3-6 m,2,-0.39310307227858127,Pancreatic,Bilirubin,3,A1: Increasing,30,Pancreatic | Bilirubin,1. Colorectal/Intestinal
+Pancreatic | Bilirubin,6-12 m,3,-1.1980128939513817,Pancreatic,Bilirubin,3,A1: Increasing,30,Pancreatic | Bilirubin,1. Colorectal/Intestinal
+Pancreatic | Bilirubin,12-24 m,4,1.0642679303586784,Pancreatic,Bilirubin,3,A1: Increasing,30,Pancreatic | Bilirubin,1. Colorectal/Intestinal
+Pancreatic | CBC / immune,0-3 m,1,1.2557482292482984,Pancreatic,CBC / immune,4,A4: Early decrease,109,Pancreatic | CBC / immune,1. Colorectal/Intestinal
+Pancreatic | CBC / immune,3-6 m,2,0.3454988158005373,Pancreatic,CBC / immune,4,A4: Early decrease,109,Pancreatic | CBC / immune,1. Colorectal/Intestinal
+Pancreatic | CBC / immune,6-12 m,3,-0.9048609999050957,Pancreatic,CBC / immune,4,A4: Early decrease,109,Pancreatic | CBC / immune,1. Colorectal/Intestinal
+Pancreatic | CBC / immune,12-24 m,4,-0.6963860451437401,Pancreatic,CBC / immune,4,A4: Early decrease,109,Pancreatic | CBC / immune,1. Colorectal/Intestinal
+Pancreatic | Cholestatic / biliary,0-3 m,1,0.5336093766520253,Pancreatic,Cholestatic / biliary,3,A1: Increasing,31,Pancreatic | Cholestatic / biliary,1. Colorectal/Intestinal
+Pancreatic | Cholestatic / biliary,3-6 m,2,-0.09249080356357885,Pancreatic,Cholestatic / biliary,3,A1: Increasing,31,Pancreatic | Cholestatic / biliary,1. Colorectal/Intestinal
+Pancreatic | Cholestatic / biliary,6-12 m,3,-1.3627969340246866,Pancreatic,Cholestatic / biliary,3,A1: Increasing,31,Pancreatic | Cholestatic / biliary,1. Colorectal/Intestinal
+Pancreatic | Cholestatic / biliary,12-24 m,4,0.9216783609362403,Pancreatic,Cholestatic / biliary,3,A1: Increasing,31,Pancreatic | Cholestatic / biliary,1. Colorectal/Intestinal
+Pancreatic | Coagulation,0-3 m,1,-0.10467268837827,Pancreatic,Coagulation,2,A5: Late decrease,119,Pancreatic | Coagulation,1. Colorectal/Intestinal
+Pancreatic | Coagulation,3-6 m,2,1.326335038007307,Pancreatic,Coagulation,2,A5: Late decrease,119,Pancreatic | Coagulation,1. Colorectal/Intestinal
+Pancreatic | Coagulation,6-12 m,3,-0.11907435126691769,Pancreatic,Coagulation,2,A5: Late decrease,119,Pancreatic | Coagulation,1. Colorectal/Intestinal
+Pancreatic | Coagulation,12-24 m,4,-1.102587998362119,Pancreatic,Coagulation,2,A5: Late decrease,119,Pancreatic | Coagulation,1. Colorectal/Intestinal
+Pancreatic | Electrolyte,0-3 m,1,-0.4818556358805473,Pancreatic,Electrolyte,1,A3: Transient peak,69,Pancreatic | Electrolyte,1. Colorectal/Intestinal
+Pancreatic | Electrolyte,3-6 m,2,1.1065929566582189,Pancreatic,Electrolyte,1,A3: Transient peak,69,Pancreatic | Electrolyte,1. Colorectal/Intestinal
+Pancreatic | Electrolyte,6-12 m,3,-1.1333798705614935,Pancreatic,Electrolyte,1,A3: Transient peak,69,Pancreatic | Electrolyte,1. Colorectal/Intestinal
+Pancreatic | Electrolyte,12-24 m,4,0.5086425497838215,Pancreatic,Electrolyte,1,A3: Transient peak,69,Pancreatic | Electrolyte,1. Colorectal/Intestinal
+Pancreatic | Hematopoietic,0-3 m,1,1.1132722722199295,Pancreatic,Hematopoietic,2,A5: Late decrease,137,Pancreatic | Hematopoietic,1. Colorectal/Intestinal
+Pancreatic | Hematopoietic,3-6 m,2,-0.49298799707847296,Pancreatic,Hematopoietic,2,A5: Late decrease,137,Pancreatic | Hematopoietic,1. Colorectal/Intestinal
+Pancreatic | Hematopoietic,6-12 m,3,0.5038638180736238,Pancreatic,Hematopoietic,2,A5: Late decrease,137,Pancreatic | Hematopoietic,1. Colorectal/Intestinal
+Pancreatic | Hematopoietic,12-24 m,4,-1.1241480932150802,Pancreatic,Hematopoietic,2,A5: Late decrease,137,Pancreatic | Hematopoietic,1. Colorectal/Intestinal
+Pancreatic | Liver injury,0-3 m,1,1.3020114974780943,Pancreatic,Liver injury,4,A4: Early decrease,94,Pancreatic | Liver injury,1. Colorectal/Intestinal
+Pancreatic | Liver injury,3-6 m,2,-0.631407944657219,Pancreatic,Liver injury,4,A4: Early decrease,94,Pancreatic | Liver injury,1. Colorectal/Intestinal
+Pancreatic | Liver injury,6-12 m,3,-0.9189264440396453,Pancreatic,Liver injury,4,A4: Early decrease,94,Pancreatic | Liver injury,1. Colorectal/Intestinal
+Pancreatic | Liver injury,12-24 m,4,0.24832289121877002,Pancreatic,Liver injury,4,A4: Early decrease,94,Pancreatic | Liver injury,1. Colorectal/Intestinal
+Pancreatic | Nutrition / protein,0-3 m,1,0.40733665945024317,Pancreatic,Nutrition / protein,2,A5: Late decrease,128,Pancreatic | Nutrition / protein,1. Colorectal/Intestinal
+Pancreatic | Nutrition / protein,3-6 m,2,0.6700033005827235,Pancreatic,Nutrition / protein,2,A5: Late decrease,128,Pancreatic | Nutrition / protein,1. Colorectal/Intestinal
+Pancreatic | Nutrition / protein,6-12 m,3,0.41128836863209167,Pancreatic,Nutrition / protein,2,A5: Late decrease,128,Pancreatic | Nutrition / protein,1. Colorectal/Intestinal
+Pancreatic | Nutrition / protein,12-24 m,4,-1.4886283286650586,Pancreatic,Nutrition / protein,2,A5: Late decrease,128,Pancreatic | Nutrition / protein,1. Colorectal/Intestinal
+Pancreatic | Platelet,0-3 m,1,0.43293617471562224,Pancreatic,Platelet,5,A2: Late rising,56,Pancreatic | Platelet,1. Colorectal/Intestinal
+Pancreatic | Platelet,3-6 m,2,-1.0988388324760903,Pancreatic,Platelet,5,A2: Late rising,56,Pancreatic | Platelet,1. Colorectal/Intestinal
+Pancreatic | Platelet,6-12 m,3,1.1646382633871313,Pancreatic,Platelet,5,A2: Late rising,56,Pancreatic | Platelet,1. Colorectal/Intestinal
+Pancreatic | Platelet,12-24 m,4,-0.498735605626663,Pancreatic,Platelet,5,A2: Late rising,56,Pancreatic | Platelet,1. Colorectal/Intestinal
+Pancreatic | Renal / metabolic,0-3 m,1,-0.31413536852818164,Pancreatic,Renal / metabolic,1,A3: Transient peak,62,Pancreatic | Renal / metabolic,1. Colorectal/Intestinal
+Pancreatic | Renal / metabolic,3-6 m,2,0.4196050551554739,Pancreatic,Renal / metabolic,1,A3: Transient peak,62,Pancreatic | Renal / metabolic,1. Colorectal/Intestinal
+Pancreatic | Renal / metabolic,6-12 m,3,-1.2188584732365213,Pancreatic,Renal / metabolic,1,A3: Transient peak,62,Pancreatic | Renal / metabolic,1. Colorectal/Intestinal
+Pancreatic | Renal / metabolic,12-24 m,4,1.1133887866092291,Pancreatic,Renal / metabolic,1,A3: Transient peak,62,Pancreatic | Renal / metabolic,1. Colorectal/Intestinal
+Sarcoma/Bone | Bilirubin,0-3 m,1,0.14548236116091762,Sarcoma/Bone,Bilirubin,1,A3: Transient peak,74,Sarcoma/Bone | Bilirubin,1. Colorectal/Intestinal
+Sarcoma/Bone | Bilirubin,3-6 m,2,0.9737017039380031,Sarcoma/Bone,Bilirubin,1,A3: Transient peak,74,Sarcoma/Bone | Bilirubin,1. Colorectal/Intestinal
+Sarcoma/Bone | Bilirubin,6-12 m,3,-1.397581706875344,Sarcoma/Bone,Bilirubin,1,A3: Transient peak,74,Sarcoma/Bone | Bilirubin,1. Colorectal/Intestinal
+Sarcoma/Bone | Bilirubin,12-24 m,4,0.27839764177642345,Sarcoma/Bone,Bilirubin,1,A3: Transient peak,74,Sarcoma/Bone | Bilirubin,1. Colorectal/Intestinal
+Sarcoma/Bone | CBC / immune,0-3 m,1,1.4446030298298294,Sarcoma/Bone,CBC / immune,4,A4: Early decrease,101,Sarcoma/Bone | CBC / immune,1. Colorectal/Intestinal
+Sarcoma/Bone | CBC / immune,3-6 m,2,-0.7216562064607838,Sarcoma/Bone,CBC / immune,4,A4: Early decrease,101,Sarcoma/Bone | CBC / immune,1. Colorectal/Intestinal
+Sarcoma/Bone | CBC / immune,6-12 m,3,-0.6174112470795757,Sarcoma/Bone,CBC / immune,4,A4: Early decrease,101,Sarcoma/Bone | CBC / immune,1. Colorectal/Intestinal
+Sarcoma/Bone | CBC / immune,12-24 m,4,-0.10553557628946969,Sarcoma/Bone,CBC / immune,4,A4: Early decrease,101,Sarcoma/Bone | CBC / immune,1. Colorectal/Intestinal
+Sarcoma/Bone | Cholestatic / biliary,0-3 m,1,-0.5298399322144506,Sarcoma/Bone,Cholestatic / biliary,2,A5: Late decrease,117,Sarcoma/Bone | Cholestatic / biliary,1. Colorectal/Intestinal
+Sarcoma/Bone | Cholestatic / biliary,3-6 m,2,0.7387551990057242,Sarcoma/Bone,Cholestatic / biliary,2,A5: Late decrease,117,Sarcoma/Bone | Cholestatic / biliary,1. Colorectal/Intestinal
+Sarcoma/Bone | Cholestatic / biliary,6-12 m,3,0.932771272830893,Sarcoma/Bone,Cholestatic / biliary,2,A5: Late decrease,117,Sarcoma/Bone | Cholestatic / biliary,1. Colorectal/Intestinal
+Sarcoma/Bone | Cholestatic / biliary,12-24 m,4,-1.1416865396221656,Sarcoma/Bone,Cholestatic / biliary,2,A5: Late decrease,117,Sarcoma/Bone | Cholestatic / biliary,1. Colorectal/Intestinal
+Sarcoma/Bone | Coagulation,0-3 m,1,-1.0248151378701953,Sarcoma/Bone,Coagulation,5,A2: Late rising,44,Sarcoma/Bone | Coagulation,1. Colorectal/Intestinal
+Sarcoma/Bone | Coagulation,3-6 m,2,-0.5982924270306772,Sarcoma/Bone,Coagulation,5,A2: Late rising,44,Sarcoma/Bone | Coagulation,1. Colorectal/Intestinal
+Sarcoma/Bone | Coagulation,6-12 m,3,1.1820676292433832,Sarcoma/Bone,Coagulation,5,A2: Late rising,44,Sarcoma/Bone | Coagulation,1. Colorectal/Intestinal
+Sarcoma/Bone | Coagulation,12-24 m,4,0.44103993565748917,Sarcoma/Bone,Coagulation,5,A2: Late rising,44,Sarcoma/Bone | Coagulation,1. Colorectal/Intestinal
+Sarcoma/Bone | Electrolyte,0-3 m,1,0.28970513876962783,Sarcoma/Bone,Electrolyte,1,A3: Transient peak,70,Sarcoma/Bone | Electrolyte,1. Colorectal/Intestinal
+Sarcoma/Bone | Electrolyte,3-6 m,2,0.3072662218268343,Sarcoma/Bone,Electrolyte,1,A3: Transient peak,70,Sarcoma/Bone | Electrolyte,1. Colorectal/Intestinal
+Sarcoma/Bone | Electrolyte,6-12 m,3,-1.4481532406843929,Sarcoma/Bone,Electrolyte,1,A3: Transient peak,70,Sarcoma/Bone | Electrolyte,1. Colorectal/Intestinal
+Sarcoma/Bone | Electrolyte,12-24 m,4,0.8511818800879306,Sarcoma/Bone,Electrolyte,1,A3: Transient peak,70,Sarcoma/Bone | Electrolyte,1. Colorectal/Intestinal
+Sarcoma/Bone | Hematopoietic,0-3 m,1,0.43502960967255916,Sarcoma/Bone,Hematopoietic,3,A1: Increasing,29,Sarcoma/Bone | Hematopoietic,1. Colorectal/Intestinal
+Sarcoma/Bone | Hematopoietic,3-6 m,2,-0.10722145117025382,Sarcoma/Bone,Hematopoietic,3,A1: Increasing,29,Sarcoma/Bone | Hematopoietic,1. Colorectal/Intestinal
+Sarcoma/Bone | Hematopoietic,6-12 m,3,-1.3355532811726898,Sarcoma/Bone,Hematopoietic,3,A1: Increasing,29,Sarcoma/Bone | Hematopoietic,1. Colorectal/Intestinal
+Sarcoma/Bone | Hematopoietic,12-24 m,4,1.0077451226703844,Sarcoma/Bone,Hematopoietic,3,A1: Increasing,29,Sarcoma/Bone | Hematopoietic,1. Colorectal/Intestinal
+Sarcoma/Bone | Liver injury,0-3 m,1,0.7894110648292145,Sarcoma/Bone,Liver injury,2,A5: Late decrease,132,Sarcoma/Bone | Liver injury,1. Colorectal/Intestinal
+Sarcoma/Bone | Liver injury,3-6 m,2,-0.28403044980601366,Sarcoma/Bone,Liver injury,2,A5: Late decrease,132,Sarcoma/Bone | Liver injury,1. Colorectal/Intestinal
+Sarcoma/Bone | Liver injury,6-12 m,3,0.7885714490336938,Sarcoma/Bone,Liver injury,2,A5: Late decrease,132,Sarcoma/Bone | Liver injury,1. Colorectal/Intestinal
+Sarcoma/Bone | Liver injury,12-24 m,4,-1.2939520640568956,Sarcoma/Bone,Liver injury,2,A5: Late decrease,132,Sarcoma/Bone | Liver injury,1. Colorectal/Intestinal
+Sarcoma/Bone | Nutrition / protein,0-3 m,1,-0.3224311881630748,Sarcoma/Bone,Nutrition / protein,1,A3: Transient peak,66,Sarcoma/Bone | Nutrition / protein,1. Colorectal/Intestinal
+Sarcoma/Bone | Nutrition / protein,3-6 m,2,0.7512220379957796,Sarcoma/Bone,Nutrition / protein,1,A3: Transient peak,66,Sarcoma/Bone | Nutrition / protein,1. Colorectal/Intestinal
+Sarcoma/Bone | Nutrition / protein,6-12 m,3,-1.2726422727923783,Sarcoma/Bone,Nutrition / protein,1,A3: Transient peak,66,Sarcoma/Bone | Nutrition / protein,1. Colorectal/Intestinal
+Sarcoma/Bone | Nutrition / protein,12-24 m,4,0.8438514229596733,Sarcoma/Bone,Nutrition / protein,1,A3: Transient peak,66,Sarcoma/Bone | Nutrition / protein,1. Colorectal/Intestinal
+Sarcoma/Bone | Platelet,0-3 m,1,1.4165093569972627,Sarcoma/Bone,Platelet,4,A4: Early decrease,114,Sarcoma/Bone | Platelet,1. Colorectal/Intestinal
+Sarcoma/Bone | Platelet,3-6 m,2,-0.18287237771492107,Sarcoma/Bone,Platelet,4,A4: Early decrease,114,Sarcoma/Bone | Platelet,1. Colorectal/Intestinal
+Sarcoma/Bone | Platelet,6-12 m,3,-0.3012801903163008,Sarcoma/Bone,Platelet,4,A4: Early decrease,114,Sarcoma/Bone | Platelet,1. Colorectal/Intestinal
+Sarcoma/Bone | Platelet,12-24 m,4,-0.9323567889660408,Sarcoma/Bone,Platelet,4,A4: Early decrease,114,Sarcoma/Bone | Platelet,1. Colorectal/Intestinal
+Sarcoma/Bone | Renal / metabolic,0-3 m,1,0.8865832157115477,Sarcoma/Bone,Renal / metabolic,4,A4: Early decrease,93,Sarcoma/Bone | Renal / metabolic,1. Colorectal/Intestinal
+Sarcoma/Bone | Renal / metabolic,3-6 m,2,-1.344856500522207,Sarcoma/Bone,Renal / metabolic,4,A4: Early decrease,93,Sarcoma/Bone | Renal / metabolic,1. Colorectal/Intestinal
+Sarcoma/Bone | Renal / metabolic,6-12 m,3,0.6166440570673968,Sarcoma/Bone,Renal / metabolic,4,A4: Early decrease,93,Sarcoma/Bone | Renal / metabolic,1. Colorectal/Intestinal
+Sarcoma/Bone | Renal / metabolic,12-24 m,4,-0.15837077225673798,Sarcoma/Bone,Renal / metabolic,4,A4: Early decrease,93,Sarcoma/Bone | Renal / metabolic,1. Colorectal/Intestinal
+Thoracic non-lung | Bilirubin,0-3 m,1,-0.0943360211889551,Thoracic non-lung,Bilirubin,1,A3: Transient peak,79,Thoracic non-lung | Bilirubin,1. Colorectal/Intestinal
+Thoracic non-lung | Bilirubin,3-6 m,2,1.4413327569028016,Thoracic non-lung,Bilirubin,1,A3: Transient peak,79,Thoracic non-lung | Bilirubin,1. Colorectal/Intestinal
+Thoracic non-lung | Bilirubin,6-12 m,3,-0.6166630972350347,Thoracic non-lung,Bilirubin,1,A3: Transient peak,79,Thoracic non-lung | Bilirubin,1. Colorectal/Intestinal
+Thoracic non-lung | Bilirubin,12-24 m,4,-0.7303336384788119,Thoracic non-lung,Bilirubin,1,A3: Transient peak,79,Thoracic non-lung | Bilirubin,1. Colorectal/Intestinal
+Thoracic non-lung | CBC / immune,0-3 m,1,1.1675825521355554,Thoracic non-lung,CBC / immune,4,A4: Early decrease,97,Thoracic non-lung | CBC / immune,1. Colorectal/Intestinal
+Thoracic non-lung | CBC / immune,3-6 m,2,0.15447827476468678,Thoracic non-lung,CBC / immune,4,A4: Early decrease,97,Thoracic non-lung | CBC / immune,1. Colorectal/Intestinal
+Thoracic non-lung | CBC / immune,6-12 m,3,-1.2688811482371547,Thoracic non-lung,CBC / immune,4,A4: Early decrease,97,Thoracic non-lung | CBC / immune,1. Colorectal/Intestinal
+Thoracic non-lung | CBC / immune,12-24 m,4,-0.0531796786630875,Thoracic non-lung,CBC / immune,4,A4: Early decrease,97,Thoracic non-lung | CBC / immune,1. Colorectal/Intestinal
+Thoracic non-lung | Cholestatic / biliary,0-3 m,1,0.7238719178376547,Thoracic non-lung,Cholestatic / biliary,3,A1: Increasing,34,Thoracic non-lung | Cholestatic / biliary,1. Colorectal/Intestinal
+Thoracic non-lung | Cholestatic / biliary,3-6 m,2,-0.16670484061514734,Thoracic non-lung,Cholestatic / biliary,3,A1: Increasing,34,Thoracic non-lung | Cholestatic / biliary,1. Colorectal/Intestinal
+Thoracic non-lung | Cholestatic / biliary,6-12 m,3,-1.3493312602317988,Thoracic non-lung,Cholestatic / biliary,3,A1: Increasing,34,Thoracic non-lung | Cholestatic / biliary,1. Colorectal/Intestinal
+Thoracic non-lung | Cholestatic / biliary,12-24 m,4,0.7921641830092921,Thoracic non-lung,Cholestatic / biliary,3,A1: Increasing,34,Thoracic non-lung | Cholestatic / biliary,1. Colorectal/Intestinal
+Thoracic non-lung | Electrolyte,0-3 m,1,0.9670875649928782,Thoracic non-lung,Electrolyte,1,A3: Transient peak,83,Thoracic non-lung | Electrolyte,1. Colorectal/Intestinal
+Thoracic non-lung | Electrolyte,3-6 m,2,0.6639283492142033,Thoracic non-lung,Electrolyte,1,A3: Transient peak,83,Thoracic non-lung | Electrolyte,1. Colorectal/Intestinal
+Thoracic non-lung | Electrolyte,6-12 m,3,-1.1988057085628125,Thoracic non-lung,Electrolyte,1,A3: Transient peak,83,Thoracic non-lung | Electrolyte,1. Colorectal/Intestinal
+Thoracic non-lung | Electrolyte,12-24 m,4,-0.43221020564426904,Thoracic non-lung,Electrolyte,1,A3: Transient peak,83,Thoracic non-lung | Electrolyte,1. Colorectal/Intestinal
+Thoracic non-lung | Hematopoietic,0-3 m,1,1.0402789810376938,Thoracic non-lung,Hematopoietic,1,A3: Transient peak,81,Thoracic non-lung | Hematopoietic,1. Colorectal/Intestinal
+Thoracic non-lung | Hematopoietic,3-6 m,2,0.28863363946197634,Thoracic non-lung,Hematopoietic,1,A3: Transient peak,81,Thoracic non-lung | Hematopoietic,1. Colorectal/Intestinal
+Thoracic non-lung | Hematopoietic,6-12 m,3,-1.3542047743004852,Thoracic non-lung,Hematopoietic,1,A3: Transient peak,81,Thoracic non-lung | Hematopoietic,1. Colorectal/Intestinal
+Thoracic non-lung | Hematopoietic,12-24 m,4,0.025292153800815134,Thoracic non-lung,Hematopoietic,1,A3: Transient peak,81,Thoracic non-lung | Hematopoietic,1. Colorectal/Intestinal
+Thoracic non-lung | Liver injury,0-3 m,1,-0.690341876414646,Thoracic non-lung,Liver injury,3,A1: Increasing,6,Thoracic non-lung | Liver injury,1. Colorectal/Intestinal
+Thoracic non-lung | Liver injury,3-6 m,2,-0.6950993277454842,Thoracic non-lung,Liver injury,3,A1: Increasing,6,Thoracic non-lung | Liver injury,1. Colorectal/Intestinal
+Thoracic non-lung | Liver injury,6-12 m,3,-0.04231046976103268,Thoracic non-lung,Liver injury,3,A1: Increasing,6,Thoracic non-lung | Liver injury,1. Colorectal/Intestinal
+Thoracic non-lung | Liver injury,12-24 m,4,1.4277516739211629,Thoracic non-lung,Liver injury,3,A1: Increasing,6,Thoracic non-lung | Liver injury,1. Colorectal/Intestinal
+Thoracic non-lung | Nutrition / protein,0-3 m,1,-0.8257282892179311,Thoracic non-lung,Nutrition / protein,5,A2: Late rising,50,Thoracic non-lung | Nutrition / protein,1. Colorectal/Intestinal
+Thoracic non-lung | Nutrition / protein,3-6 m,2,-0.009756799342205396,Thoracic non-lung,Nutrition / protein,5,A2: Late rising,50,Thoracic non-lung | Nutrition / protein,1. Colorectal/Intestinal
+Thoracic non-lung | Nutrition / protein,6-12 m,3,1.4099773780388551,Thoracic non-lung,Nutrition / protein,5,A2: Late rising,50,Thoracic non-lung | Nutrition / protein,1. Colorectal/Intestinal
+Thoracic non-lung | Nutrition / protein,12-24 m,4,-0.5744922894787191,Thoracic non-lung,Nutrition / protein,5,A2: Late rising,50,Thoracic non-lung | Nutrition / protein,1. Colorectal/Intestinal
+Thoracic non-lung | Platelet,0-3 m,1,0.6827624649528431,Thoracic non-lung,Platelet,1,A3: Transient peak,77,Thoracic non-lung | Platelet,1. Colorectal/Intestinal
+Thoracic non-lung | Platelet,3-6 m,2,0.41863669094828027,Thoracic non-lung,Platelet,1,A3: Transient peak,77,Thoracic non-lung | Platelet,1. Colorectal/Intestinal
+Thoracic non-lung | Platelet,6-12 m,3,-1.486658628105412,Thoracic non-lung,Platelet,1,A3: Transient peak,77,Thoracic non-lung | Platelet,1. Colorectal/Intestinal
+Thoracic non-lung | Platelet,12-24 m,4,0.3852594722042881,Thoracic non-lung,Platelet,1,A3: Transient peak,77,Thoracic non-lung | Platelet,1. Colorectal/Intestinal
+Thoracic non-lung | Renal / metabolic,0-3 m,1,0.18624472860626196,Thoracic non-lung,Renal / metabolic,2,A5: Late decrease,124,Thoracic non-lung | Renal / metabolic,1. Colorectal/Intestinal
+Thoracic non-lung | Renal / metabolic,3-6 m,2,0.7377263077917857,Thoracic non-lung,Renal / metabolic,2,A5: Late decrease,124,Thoracic non-lung | Renal / metabolic,1. Colorectal/Intestinal
+Thoracic non-lung | Renal / metabolic,6-12 m,3,0.5365663226703018,Thoracic non-lung,Renal / metabolic,2,A5: Late decrease,124,Thoracic non-lung | Renal / metabolic,1. Colorectal/Intestinal
+Thoracic non-lung | Renal / metabolic,12-24 m,4,-1.4605373590683497,Thoracic non-lung,Renal / metabolic,2,A5: Late decrease,124,Thoracic non-lung | Renal / metabolic,1. Colorectal/Intestinal
