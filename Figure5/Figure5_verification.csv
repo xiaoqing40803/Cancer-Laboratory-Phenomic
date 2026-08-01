@@ -1,0 +1,12 @@
+item,value
+n_timeline_rows,4
+n_pan_domain_trajectory_rows,48
+n_domain_delta_rows,119
+n_burden_trajectory_rows,29
+n_marker_trajectory_rows,95
+n_archetype_center_rows,20
+n_archetype_assignment_rows,139
+n_archetype_summary_rows,5
+n_cancer_groups_in_delta,11
+n_domains_in_delta,12
+n_archetypes,5

@@ -1,0 +1,9 @@
+dataset,n_rows,n_cols,flagged_columns,privacy_audit_pass
+timeline,4,6,,TRUE
+pan_domain_trajectory,48,13,,TRUE
+domain_delta,119,8,,TRUE
+burden_trajectory,29,12,,TRUE
+marker_trajectory,95,12,,TRUE
+archetype_centers,20,11,,TRUE
+archetype_assignment_matrix,139,6,,TRUE
+archetype_summary,5,3,,TRUE

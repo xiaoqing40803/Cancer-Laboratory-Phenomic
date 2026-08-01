@@ -1,0 +1,140 @@
+Trajectory_ID,Primary_cancer_group,Domain,cluster_id,Archetype_raw,Archetype_clean
+Breast | Hematopoietic,Breast,Hematopoietic,1,Cluster 1,Early resolving
+Breast | CBC / immune,Breast,CBC / immune,1,Cluster 1,Early resolving
+Breast | Platelet,Breast,Platelet,2,Cluster 2,Late decline
+Breast | Nutrition / protein,Breast,Nutrition / protein,3,Cluster 3,Intermediate peak
+Breast | Liver injury,Breast,Liver injury,3,Cluster 3,Intermediate peak
+Breast | Cholestatic / biliary,Breast,Cholestatic / biliary,3,Cluster 3,Intermediate peak
+Breast | Bilirubin,Breast,Bilirubin,1,Cluster 1,Early resolving
+Breast | Renal / metabolic,Breast,Renal / metabolic,1,Cluster 1,Early resolving
+Breast | Electrolyte,Breast,Electrolyte,2,Cluster 2,Late decline
+CNS | Hematopoietic,CNS,Hematopoietic,4,Cluster 4,Mid-phase peak
+CNS | CBC / immune,CNS,CBC / immune,1,Cluster 1,Early resolving
+CNS | Platelet,CNS,Platelet,4,Cluster 4,Mid-phase peak
+CNS | Nutrition / protein,CNS,Nutrition / protein,4,Cluster 4,Mid-phase peak
+CNS | Liver injury,CNS,Liver injury,4,Cluster 4,Mid-phase peak
+CNS | Cholestatic / biliary,CNS,Cholestatic / biliary,3,Cluster 3,Intermediate peak
+CNS | Bilirubin,CNS,Bilirubin,3,Cluster 3,Intermediate peak
+CNS | Renal / metabolic,CNS,Renal / metabolic,4,Cluster 4,Mid-phase peak
+CNS | Electrolyte,CNS,Electrolyte,4,Cluster 4,Mid-phase peak
+Colorectal/Intestinal | Hematopoietic,Colorectal/Intestinal,Hematopoietic,1,Cluster 1,Early resolving
+Colorectal/Intestinal | CBC / immune,Colorectal/Intestinal,CBC / immune,2,Cluster 2,Late decline
+Colorectal/Intestinal | Platelet,Colorectal/Intestinal,Platelet,1,Cluster 1,Early resolving
+Colorectal/Intestinal | Nutrition / protein,Colorectal/Intestinal,Nutrition / protein,3,Cluster 3,Intermediate peak
+Colorectal/Intestinal | Inflammation,Colorectal/Intestinal,Inflammation,5,Cluster 5,Late rising
+Colorectal/Intestinal | Coagulation,Colorectal/Intestinal,Coagulation,5,Cluster 5,Late rising
+Colorectal/Intestinal | Tissue injury / LDH,Colorectal/Intestinal,Tissue injury / LDH,3,Cluster 3,Intermediate peak
+Colorectal/Intestinal | Liver injury,Colorectal/Intestinal,Liver injury,3,Cluster 3,Intermediate peak
+Colorectal/Intestinal | Cholestatic / biliary,Colorectal/Intestinal,Cholestatic / biliary,4,Cluster 4,Mid-phase peak
+Colorectal/Intestinal | Bilirubin,Colorectal/Intestinal,Bilirubin,5,Cluster 5,Late rising
+Colorectal/Intestinal | Renal / metabolic,Colorectal/Intestinal,Renal / metabolic,4,Cluster 4,Mid-phase peak
+Colorectal/Intestinal | Electrolyte,Colorectal/Intestinal,Electrolyte,2,Cluster 2,Late decline
+Esophageal | Hematopoietic,Esophageal,Hematopoietic,1,Cluster 1,Early resolving
+Esophageal | CBC / immune,Esophageal,CBC / immune,1,Cluster 1,Early resolving
+Esophageal | Platelet,Esophageal,Platelet,1,Cluster 1,Early resolving
+Esophageal | Nutrition / protein,Esophageal,Nutrition / protein,3,Cluster 3,Intermediate peak
+Esophageal | Inflammation,Esophageal,Inflammation,4,Cluster 4,Mid-phase peak
+Esophageal | Coagulation,Esophageal,Coagulation,4,Cluster 4,Mid-phase peak
+Esophageal | Tissue injury / LDH,Esophageal,Tissue injury / LDH,4,Cluster 4,Mid-phase peak
+Esophageal | Liver injury,Esophageal,Liver injury,4,Cluster 4,Mid-phase peak
+Esophageal | Cholestatic / biliary,Esophageal,Cholestatic / biliary,4,Cluster 4,Mid-phase peak
+Esophageal | Bilirubin,Esophageal,Bilirubin,5,Cluster 5,Late rising
+Esophageal | Renal / metabolic,Esophageal,Renal / metabolic,2,Cluster 2,Late decline
+Esophageal | Electrolyte,Esophageal,Electrolyte,3,Cluster 3,Intermediate peak
+Gastric/Cardia | Hematopoietic,Gastric/Cardia,Hematopoietic,1,Cluster 1,Early resolving
+Gastric/Cardia | CBC / immune,Gastric/Cardia,CBC / immune,1,Cluster 1,Early resolving
+Gastric/Cardia | Platelet,Gastric/Cardia,Platelet,1,Cluster 1,Early resolving
+Gastric/Cardia | Nutrition / protein,Gastric/Cardia,Nutrition / protein,2,Cluster 2,Late decline
+Gastric/Cardia | Inflammation,Gastric/Cardia,Inflammation,5,Cluster 5,Late rising
+Gastric/Cardia | Coagulation,Gastric/Cardia,Coagulation,5,Cluster 5,Late rising
+Gastric/Cardia | Tissue injury / LDH,Gastric/Cardia,Tissue injury / LDH,1,Cluster 1,Early resolving
+Gastric/Cardia | Liver injury,Gastric/Cardia,Liver injury,2,Cluster 2,Late decline
+Gastric/Cardia | Cholestatic / biliary,Gastric/Cardia,Cholestatic / biliary,2,Cluster 2,Late decline
+Gastric/Cardia | Bilirubin,Gastric/Cardia,Bilirubin,2,Cluster 2,Late decline
+Gastric/Cardia | Renal / metabolic,Gastric/Cardia,Renal / metabolic,2,Cluster 2,Late decline
+Gastric/Cardia | Electrolyte,Gastric/Cardia,Electrolyte,2,Cluster 2,Late decline
+Genitourinary | Hematopoietic,Genitourinary,Hematopoietic,2,Cluster 2,Late decline
+Genitourinary | CBC / immune,Genitourinary,CBC / immune,1,Cluster 1,Early resolving
+Genitourinary | Platelet,Genitourinary,Platelet,1,Cluster 1,Early resolving
+Genitourinary | Nutrition / protein,Genitourinary,Nutrition / protein,3,Cluster 3,Intermediate peak
+Genitourinary | Coagulation,Genitourinary,Coagulation,2,Cluster 2,Late decline
+Genitourinary | Tissue injury / LDH,Genitourinary,Tissue injury / LDH,2,Cluster 2,Late decline
+Genitourinary | Liver injury,Genitourinary,Liver injury,2,Cluster 2,Late decline
+Genitourinary | Cholestatic / biliary,Genitourinary,Cholestatic / biliary,2,Cluster 2,Late decline
+Genitourinary | Bilirubin,Genitourinary,Bilirubin,5,Cluster 5,Late rising
+Genitourinary | Renal / metabolic,Genitourinary,Renal / metabolic,5,Cluster 5,Late rising
+Genitourinary | Electrolyte,Genitourinary,Electrolyte,3,Cluster 3,Intermediate peak
+Gynecologic | Hematopoietic,Gynecologic,Hematopoietic,1,Cluster 1,Early resolving
+Gynecologic | CBC / immune,Gynecologic,CBC / immune,1,Cluster 1,Early resolving
+Gynecologic | Platelet,Gynecologic,Platelet,1,Cluster 1,Early resolving
+Gynecologic | Nutrition / protein,Gynecologic,Nutrition / protein,3,Cluster 3,Intermediate peak
+Gynecologic | Liver injury,Gynecologic,Liver injury,1,Cluster 1,Early resolving
+Gynecologic | Cholestatic / biliary,Gynecologic,Cholestatic / biliary,1,Cluster 1,Early resolving
+Gynecologic | Bilirubin,Gynecologic,Bilirubin,1,Cluster 1,Early resolving
+Gynecologic | Renal / metabolic,Gynecologic,Renal / metabolic,4,Cluster 4,Mid-phase peak
+Gynecologic | Electrolyte,Gynecologic,Electrolyte,3,Cluster 3,Intermediate peak
+Head and neck | Hematopoietic,Head and neck,Hematopoietic,1,Cluster 1,Early resolving
+Head and neck | CBC / immune,Head and neck,CBC / immune,1,Cluster 1,Early resolving
+Head and neck | Platelet,Head and neck,Platelet,1,Cluster 1,Early resolving
+Head and neck | Nutrition / protein,Head and neck,Nutrition / protein,3,Cluster 3,Intermediate peak
+Head and neck | Inflammation,Head and neck,Inflammation,4,Cluster 4,Mid-phase peak
+Head and neck | Coagulation,Head and neck,Coagulation,4,Cluster 4,Mid-phase peak
+Head and neck | Tissue injury / LDH,Head and neck,Tissue injury / LDH,4,Cluster 4,Mid-phase peak
+Head and neck | Liver injury,Head and neck,Liver injury,5,Cluster 5,Late rising
+Head and neck | Cholestatic / biliary,Head and neck,Cholestatic / biliary,5,Cluster 5,Late rising
+Head and neck | Bilirubin,Head and neck,Bilirubin,5,Cluster 5,Late rising
+Head and neck | Renal / metabolic,Head and neck,Renal / metabolic,2,Cluster 2,Late decline
+Head and neck | Electrolyte,Head and neck,Electrolyte,2,Cluster 2,Late decline
+Hepatobiliary | Hematopoietic,Hepatobiliary,Hematopoietic,3,Cluster 3,Intermediate peak
+Hepatobiliary | CBC / immune,Hepatobiliary,CBC / immune,1,Cluster 1,Early resolving
+Hepatobiliary | Platelet,Hepatobiliary,Platelet,1,Cluster 1,Early resolving
+Hepatobiliary | Nutrition / protein,Hepatobiliary,Nutrition / protein,5,Cluster 5,Late rising
+Hepatobiliary | Inflammation,Hepatobiliary,Inflammation,3,Cluster 3,Intermediate peak
+Hepatobiliary | Coagulation,Hepatobiliary,Coagulation,2,Cluster 2,Late decline
+Hepatobiliary | Tissue injury / LDH,Hepatobiliary,Tissue injury / LDH,2,Cluster 2,Late decline
+Hepatobiliary | Liver injury,Hepatobiliary,Liver injury,5,Cluster 5,Late rising
+Hepatobiliary | Cholestatic / biliary,Hepatobiliary,Cholestatic / biliary,1,Cluster 1,Early resolving
+Hepatobiliary | Bilirubin,Hepatobiliary,Bilirubin,5,Cluster 5,Late rising
+Hepatobiliary | Renal / metabolic,Hepatobiliary,Renal / metabolic,2,Cluster 2,Late decline
+Hepatobiliary | Electrolyte,Hepatobiliary,Electrolyte,3,Cluster 3,Intermediate peak
+Lung | Hematopoietic,Lung,Hematopoietic,1,Cluster 1,Early resolving
+Lung | CBC / immune,Lung,CBC / immune,1,Cluster 1,Early resolving
+Lung | Platelet,Lung,Platelet,1,Cluster 1,Early resolving
+Lung | Nutrition / protein,Lung,Nutrition / protein,3,Cluster 3,Intermediate peak
+Lung | Inflammation,Lung,Inflammation,5,Cluster 5,Late rising
+Lung | Coagulation,Lung,Coagulation,5,Cluster 5,Late rising
+Lung | Tissue injury / LDH,Lung,Tissue injury / LDH,5,Cluster 5,Late rising
+Lung | Liver injury,Lung,Liver injury,5,Cluster 5,Late rising
+Lung | Cholestatic / biliary,Lung,Cholestatic / biliary,5,Cluster 5,Late rising
+Lung | Bilirubin,Lung,Bilirubin,5,Cluster 5,Late rising
+Lung | Renal / metabolic,Lung,Renal / metabolic,2,Cluster 2,Late decline
+Lung | Electrolyte,Lung,Electrolyte,3,Cluster 3,Intermediate peak
+Pancreatic | Hematopoietic,Pancreatic,Hematopoietic,2,Cluster 2,Late decline
+Pancreatic | CBC / immune,Pancreatic,CBC / immune,2,Cluster 2,Late decline
+Pancreatic | Platelet,Pancreatic,Platelet,2,Cluster 2,Late decline
+Pancreatic | Nutrition / protein,Pancreatic,Nutrition / protein,2,Cluster 2,Late decline
+Pancreatic | Coagulation,Pancreatic,Coagulation,3,Cluster 3,Intermediate peak
+Pancreatic | Liver injury,Pancreatic,Liver injury,5,Cluster 5,Late rising
+Pancreatic | Cholestatic / biliary,Pancreatic,Cholestatic / biliary,5,Cluster 5,Late rising
+Pancreatic | Bilirubin,Pancreatic,Bilirubin,5,Cluster 5,Late rising
+Pancreatic | Renal / metabolic,Pancreatic,Renal / metabolic,3,Cluster 3,Intermediate peak
+Pancreatic | Electrolyte,Pancreatic,Electrolyte,3,Cluster 3,Intermediate peak
+Sarcoma/Bone | Hematopoietic,Sarcoma/Bone,Hematopoietic,5,Cluster 5,Late rising
+Sarcoma/Bone | CBC / immune,Sarcoma/Bone,CBC / immune,5,Cluster 5,Late rising
+Sarcoma/Bone | Platelet,Sarcoma/Bone,Platelet,1,Cluster 1,Early resolving
+Sarcoma/Bone | Nutrition / protein,Sarcoma/Bone,Nutrition / protein,3,Cluster 3,Intermediate peak
+Sarcoma/Bone | Coagulation,Sarcoma/Bone,Coagulation,4,Cluster 4,Mid-phase peak
+Sarcoma/Bone | Liver injury,Sarcoma/Bone,Liver injury,2,Cluster 2,Late decline
+Sarcoma/Bone | Cholestatic / biliary,Sarcoma/Bone,Cholestatic / biliary,2,Cluster 2,Late decline
+Sarcoma/Bone | Bilirubin,Sarcoma/Bone,Bilirubin,3,Cluster 3,Intermediate peak
+Sarcoma/Bone | Renal / metabolic,Sarcoma/Bone,Renal / metabolic,1,Cluster 1,Early resolving
+Sarcoma/Bone | Electrolyte,Sarcoma/Bone,Electrolyte,3,Cluster 3,Intermediate peak
+Thoracic non-lung | Hematopoietic,Thoracic non-lung,Hematopoietic,3,Cluster 3,Intermediate peak
+Thoracic non-lung | CBC / immune,Thoracic non-lung,CBC / immune,3,Cluster 3,Intermediate peak
+Thoracic non-lung | Platelet,Thoracic non-lung,Platelet,3,Cluster 3,Intermediate peak
+Thoracic non-lung | Nutrition / protein,Thoracic non-lung,Nutrition / protein,2,Cluster 2,Late decline
+Thoracic non-lung | Liver injury,Thoracic non-lung,Liver injury,5,Cluster 5,Late rising
+Thoracic non-lung | Cholestatic / biliary,Thoracic non-lung,Cholestatic / biliary,5,Cluster 5,Late rising
+Thoracic non-lung | Bilirubin,Thoracic non-lung,Bilirubin,2,Cluster 2,Late decline
+Thoracic non-lung | Renal / metabolic,Thoracic non-lung,Renal / metabolic,2,Cluster 2,Late decline
+Thoracic non-lung | Electrolyte,Thoracic non-lung,Electrolyte,2,Cluster 2,Late decline

@@ -1,0 +1,72 @@
+dataset,variable,class,type,n_missing,n_unique,description
+timeline,xmin,numeric,double,0,4,
+timeline,xmax,numeric,double,0,4,
+timeline,time_window,character,character,0,4,Baseline-aligned longitudinal time window.
+timeline,y,numeric,double,0,1,
+timeline,time_mid_month,numeric,double,0,4,Midpoint of the time window in months from baseline.
+timeline,time_order,integer,integer,0,4,Ordinal order of longitudinal time window.
+pan_domain_trajectory,time_window,character,character,0,4,Baseline-aligned longitudinal time window.
+pan_domain_trajectory,time_mid_month,numeric,double,0,4,Midpoint of the time window in months from baseline.
+pan_domain_trajectory,time_order,integer,integer,0,4,Ordinal order of longitudinal time window.
+pan_domain_trajectory,Domain,character,character,0,12,Host-system domain.
+pan_domain_trajectory,mean_domain_score,numeric,double,0,48,Mean domain z-score.
+pan_domain_trajectory,se_domain_score,numeric,double,0,48,Standard error of mean domain z-score.
+pan_domain_trajectory,mean_domain_burden,numeric,double,0,48,Mean absolute domain burden.
+pan_domain_trajectory,se_domain_burden,numeric,double,0,48,
+pan_domain_trajectory,n_patients,integer,integer,0,39,Number of patients contributing to the summary.
+pan_domain_trajectory,lower_score,numeric,double,0,48,Lower 95% confidence bound for mean domain score.
+pan_domain_trajectory,upper_score,numeric,double,0,48,Upper 95% confidence bound for mean domain score.
+pan_domain_trajectory,lower_burden,numeric,double,0,48,
+pan_domain_trajectory,upper_burden,numeric,double,0,48,
+domain_delta,Primary_cancer_group,character,character,0,11,Merged cancer group label.
+domain_delta,Domain,character,character,0,12,Host-system domain.
+domain_delta,0-3 m,numeric,double,0,119,
+domain_delta,12-24 m,numeric,double,0,119,
+domain_delta,domain_delta_late_vs_early,numeric,double,0,119,Late-window minus early-window mean domain score.
+domain_delta,Cancer_group_y,character,character,0,11,Cancer group factor/order used for y-axis plotting.
+domain_delta,delta_plot,numeric,double,0,119,Clipped delta value used for heatmap plotting.
+domain_delta,label,character,character,0,9,Text label used for plotting.
+burden_trajectory,Primary_cancer_group,character,character,0,8,Merged cancer group label.
+burden_trajectory,time_window,character,character,0,4,Baseline-aligned longitudinal time window.
+burden_trajectory,time_mid_month,numeric,double,0,4,Midpoint of the time window in months from baseline.
+burden_trajectory,time_order,integer,integer,0,4,Ordinal order of longitudinal time window.
+burden_trajectory,mean_host_system_burden,numeric,double,0,29,Mean host-system perturbation burden.
+burden_trajectory,se_host_system_burden,numeric,double,0,29,
+burden_trajectory,mean_host_system_domain_burden,numeric,double,0,29,
+burden_trajectory,n_patients,integer,integer,0,23,Number of patients contributing to the summary.
+burden_trajectory,sufficient_n,logical,logical,0,1,
+burden_trajectory,mean_host_system_burden_plot,numeric,double,0,29,Plotted host-system burden after sample-size filter.
+burden_trajectory,lower,numeric,double,0,29,
+burden_trajectory,upper,numeric,double,0,29,
+marker_trajectory,Primary_cancer_group,character,character,0,6,Merged cancer group label.
+marker_trajectory,Marker_clean,character,character,0,4,Standardized host-system laboratory marker.
+marker_trajectory,time_window,character,character,0,4,Baseline-aligned longitudinal time window.
+marker_trajectory,time_mid_month,numeric,double,0,4,Midpoint of the time window in months from baseline.
+marker_trajectory,time_order,integer,integer,0,4,Ordinal order of longitudinal time window.
+marker_trajectory,mean_marker_z,numeric,double,0,95,Mean marker z-score.
+marker_trajectory,se_marker_z,numeric,double,1,94,Standard error of mean marker z-score.
+marker_trajectory,n_patients,integer,integer,0,56,Number of patients contributing to the summary.
+marker_trajectory,sufficient_n,logical,logical,0,2,
+marker_trajectory,mean_marker_z_plot,numeric,double,23,72,Plotted marker z-score after sample-size filter.
+marker_trajectory,lower,numeric,double,1,94,
+marker_trajectory,upper,numeric,double,1,94,
+archetype_centers,cluster_id,integer,integer,0,5,K-means cluster identifier for trajectory archetype.
+archetype_centers,time_window,character,character,0,4,Baseline-aligned longitudinal time window.
+archetype_centers,time_order,integer,integer,0,4,Ordinal order of longitudinal time window.
+archetype_centers,time_mid_month,numeric,double,0,4,Midpoint of the time window in months from baseline.
+archetype_centers,center_value,numeric,double,0,20,Mean archetype center value at the time window.
+archetype_centers,se_value,numeric,double,0,20,Standard error of archetype center value.
+archetype_centers,n_trajectories.x,integer,integer,0,10,
+archetype_centers,Archetype_clean,character,character,0,5,Clean trajectory archetype label.
+archetype_centers,n_trajectories.y,integer,integer,0,5,
+archetype_centers,Archetype_label_with_n,character,character,0,5,Archetype label with trajectory count.
+archetype_centers,n_trajectories,integer,integer,0,5,Number of cancer-domain trajectories assigned to the archetype.
+archetype_assignment_matrix,Trajectory_ID,character,character,0,139,Cancer group and domain trajectory identifier.
+archetype_assignment_matrix,Primary_cancer_group,character,character,0,13,Merged cancer group label.
+archetype_assignment_matrix,Domain,character,character,0,12,Host-system domain.
+archetype_assignment_matrix,cluster_id,integer,integer,0,5,K-means cluster identifier for trajectory archetype.
+archetype_assignment_matrix,Archetype_raw,character,character,0,5,Raw cluster label.
+archetype_assignment_matrix,Archetype_clean,character,character,0,5,Clean trajectory archetype label.
+archetype_summary,Archetype_clean,character,character,0,5,Clean trajectory archetype label.
+archetype_summary,n_cancer_domain_trajectories,integer,integer,0,5,Number of cancer-domain trajectories in the archetype.
+archetype_summary,pct,numeric,double,0,5,Percentage of trajectories in the archetype.
