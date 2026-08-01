@@ -1,0 +1,16 @@
+Cancer_group,n_patients_host,n_markers_observed,n_domains_observed
+Lung,317,40,12
+Hepatobiliary,135,40,12
+Colorectal/Intestinal,118,40,12
+Esophageal,105,40,12
+Gastric/Cardia,82,40,12
+Head and neck,63,40,12
+Other/Unclassified,63,40,12
+Genitourinary,61,40,12
+Sarcoma/Bone,50,40,12
+Pancreatic,42,40,12
+Gynecologic,36,40,12
+CNS,24,40,12
+Breast,20,40,12
+Thoracic non-lung,17,40,12
+Hematologic,11,40,12

@@ -1,0 +1,11 @@
+item,value
+n_marker_coverage_rows,600
+n_domain_coverage_rows,180
+n_marker_domain_strip_rows,40
+n_marker_availability_bins,33
+n_domain_availability_bins,12
+n_cancer_groups,15
+n_markers,40
+n_domains,12
+total_patients_marker_histogram,1144
+total_patients_domain_histogram,1144

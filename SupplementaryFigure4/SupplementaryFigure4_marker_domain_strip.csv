@@ -1,0 +1,41 @@
+Marker_clean,Domain,global_n_patients,y
+Hematocrit,Hematopoietic,1046,Domain
+Hemoglobin,Hematopoietic,1045,Domain
+RBC,Hematopoietic,1045,Domain
+Lymphocyte %,CBC / immune,1045,Domain
+Lymphocyte absolute,CBC / immune,1045,Domain
+Monocyte %,CBC / immune,1045,Domain
+Monocyte absolute,CBC / immune,1045,Domain
+Neutrophil %,CBC / immune,1045,Domain
+Neutrophil absolute,CBC / immune,1045,Domain
+WBC,CBC / immune,1045,Domain
+Platelet,Platelet,1045,Domain
+MPV,Platelet,1043,Domain
+PDW,Platelet,1043,Domain
+Plateletcrit,Platelet,1043,Domain
+CRP,Inflammation,481,Domain
+Procalcitonin,Inflammation,341,Domain
+IL-6,Inflammation,245,Domain
+APTT,Coagulation,872,Domain
+Fibrinogen,Coagulation,872,Domain
+INR,Coagulation,872,Domain
+PT,Coagulation,872,Domain
+D-dimer,Coagulation,790,Domain
+FDP,Coagulation,781,Domain
+Albumin,Nutrition / protein,1012,Domain
+Prealbumin,Nutrition / protein,643,Domain
+BUN,Renal / metabolic,1031,Domain
+Creatinine,Renal / metabolic,1031,Domain
+Uric acid,Renal / metabolic,1029,Domain
+Chloride,Electrolyte,1014,Domain
+Sodium,Electrolyte,1014,Domain
+Calcium,Electrolyte,997,Domain
+Potassium,Electrolyte,997,Domain
+AST,Liver injury,1040,Domain
+ALT,Liver injury,1035,Domain
+ALP,Cholestatic / biliary,1035,Domain
+GGT,Cholestatic / biliary,1035,Domain
+Direct bilirubin,Bilirubin,1032,Domain
+Total bilirubin,Bilirubin,1032,Domain
+Indirect bilirubin,Bilirubin,331,Domain
+LDH,Tissue injury / LDH,599,Domain
