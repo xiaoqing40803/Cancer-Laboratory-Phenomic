@@ -1,0 +1,13 @@
+Model,Time_months,AUC,Method,N_evaluable,Time_label
+Clinical,12,0.6967630925141466,timeROC IPCW,1033,12 months
+Clinical,24,0.6752734594400407,timeROC IPCW,1033,24 months
+Clinical,36,0.685891919832298,timeROC IPCW,1033,36 months
+Clinical + core,12,0.7146487441967111,timeROC IPCW,998,12 months
+Clinical + core,24,0.6857645166834813,timeROC IPCW,998,24 months
+Clinical + core,36,0.6908058890584651,timeROC IPCW,998,36 months
+Clinical + extended,12,0.7387888324758879,timeROC IPCW,897,12 months
+Clinical + extended,24,0.6961545768515184,timeROC IPCW,897,24 months
+Clinical + extended,36,0.6967372466545663,timeROC IPCW,897,36 months
+Clinical + domains,12,0.7299710781216262,timeROC IPCW,372,12 months
+Clinical + domains,24,0.7240727468776613,timeROC IPCW,372,24 months
+Clinical + domains,36,0.7592436819335747,timeROC IPCW,372,36 months
