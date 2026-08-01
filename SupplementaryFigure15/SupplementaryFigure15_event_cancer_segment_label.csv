@@ -1,0 +1,31 @@
+Primary_cancer_group,y_id,Outcome_status,xpos,ypos,show_label,segment_label
+Hematologic,1,Death,2.5,1,FALSE,5
+CNS,2,Death,3,2,FALSE,6
+Thoracic non-lung,3,Death,3.5,3,FALSE,7
+Breast,4,Death,5,4,FALSE,10
+Gynecologic,5,Death,9.5,5,TRUE,19
+Sarcoma/Bone,6,Death,8.5,6,TRUE,17
+Pancreatic,7,Death,9,7,TRUE,18
+Genitourinary,8,Death,17.5,8,TRUE,35
+Head and neck,9,Death,17,9,TRUE,34
+Other/Unclassified,10,Death,14,10,TRUE,28
+Gastric/Cardia,11,Death,21.5,11,TRUE,43
+Esophageal,12,Death,27.5,12,TRUE,55
+Colorectal/Intestinal,13,Death,27,13,TRUE,54
+Hepatobiliary,14,Death,33.5,14,TRUE,67
+Lung,15,Death,94,15,TRUE,188
+Hematologic,1,Censored,7,1,FALSE,4
+CNS,2,Censored,9.5,2,FALSE,7
+Thoracic non-lung,3,Censored,10,3,FALSE,6
+Breast,4,Censored,15,4,FALSE,10
+Gynecologic,5,Censored,25.5,5,TRUE,13
+Sarcoma/Bone,6,Censored,26,6,TRUE,18
+Pancreatic,7,Censored,27.5,7,TRUE,19
+Genitourinary,8,Censored,46.5,8,TRUE,23
+Head and neck,9,Censored,48,9,TRUE,28
+Other/Unclassified,10,Censored,45,10,TRUE,34
+Gastric/Cardia,11,Censored,59,11,TRUE,32
+Esophageal,12,Censored,75,12,TRUE,40
+Colorectal/Intestinal,13,Censored,80,13,TRUE,52
+Hepatobiliary,14,Censored,94.5,14,TRUE,55
+Lung,15,Censored,241,15,TRUE,106

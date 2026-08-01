@@ -1,0 +1,11 @@
+item,verification_value
+survival_cohort_n,1033
+survival_event_n,586
+survival_censor_n,447
+n_followup_histogram_bins,35
+n_cancer_groups,15
+sum_event_cancer_total,1033
+sum_event_n,586
+sum_censor_n,447
+n_missingness_variables,10
+max_missing_percent,13.165537270087125

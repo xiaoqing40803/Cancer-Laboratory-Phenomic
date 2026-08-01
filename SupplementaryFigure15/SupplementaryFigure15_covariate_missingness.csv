@@ -1,0 +1,11 @@
+Variable,Variable_label,Missing_percent,Available_percent,Missing_label
+Age_num,Age,0,100,0.0%
+Sex_factor,Sex,0,100,0.0%
+Primary_cancer_group,Cancer group,0,100,0.0%
+received_chemo,Chemotherapy,0,100,0.0%
+received_immuno,Immunotherapy,0,100,0.0%
+received_radiotherapy,Radiotherapy,0,100,0.0%
+OS_time_months,OS time,0,100,0.0%
+OS_event,OS event,0,100,0.0%
+Core_systemic_vulnerability_v2,Core vulnerability,3.3881897386253628,96.61181026137464,3.4%
+Extended_systemic_vulnerability_v2,Extended vulnerability,13.165537270087125,86.83446272991287,13.2%
