@@ -1,0 +1,23 @@
+"node_name","label","node_type","raw_name","node_size","x","y"
+"Cancer::Breast","Breast","Cancer","Breast",0.697386251377816,0,13
+"Cancer::CNS","CNS","Cancer","CNS",1.38939259089136,0,12
+"Cancer::Colorectal/Intestinal","Colorectal/Intestinal","Cancer","Colorectal/Intestinal",0.503601000294724,0,11
+"Cancer::Esophageal","Esophageal","Cancer","Esophageal",1.77573387895551,0,10
+"Cancer::Genitourinary","Genitourinary","Cancer","Genitourinary",0.279701483771767,0,9
+"Cancer::Gynecologic","Gynecologic","Cancer","Gynecologic",1.12678728748086,0,8
+"Cancer::Head and neck","Head and neck","Cancer","Head and neck",1.80287552269857,0,7
+"Cancer::Hematologic","Hematologic","Cancer","Hematologic",1.30984015420559,0,6
+"Cancer::Hepatobiliary","Hepatobiliary","Cancer","Hepatobiliary",3.31939970054673,0,5
+"Cancer::Lung","Lung","Cancer","Lung",0.927060885291941,0,4
+"Cancer::Pancreatic","Pancreatic","Cancer","Pancreatic",1.94612106530076,0,3
+"Cancer::Sarcoma/Bone","Sarcoma/Bone","Cancer","Sarcoma/Bone",1.9002744495366,0,2
+"Cancer::Thoracic non-lung","Thoracic non-lung","Cancer","Thoracic non-lung",0.98716175786129,0,1
+"Domain::Nutrition / protein","Nutrition","Domain","Nutrition / protein",1.54953710541821,1,9
+"Domain::Hematopoietic","Hematopoietic","Domain","Hematopoietic",3.4052381231108,1,8
+"Domain::Liver injury","Liver injury","Domain","Liver injury",2.85477170258238,1,7
+"Domain::Renal / metabolic","Renal/metabolic","Domain","Renal / metabolic",0.853053801193804,1,6
+"Domain::Inflammation","Inflammation","Domain","Inflammation",1.34145985504198,1,5
+"Domain::Coagulation","Coagulation","Domain","Coagulation",0.596873521593961,1,4
+"Domain::Tissue injury / LDH","LDH/injury","Domain","Tissue injury / LDH",1.30050635340248,1,3
+"Domain::Cholestatic / biliary","Cholestasis","Domain","Cholestatic / biliary",3.13927522910905,1,2
+"Domain::Bilirubin","Bilirubin","Domain","Bilirubin",2.92462033676085,1,1
