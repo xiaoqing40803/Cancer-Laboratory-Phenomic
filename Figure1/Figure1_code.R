@@ -470,7 +470,7 @@ p_fig1B <- treatment_heatmap_data %>%
   ) +
   scale_y_discrete(drop = FALSE) +
   labs(
-    title = "B  Treatment exposure",
+    title = "B Recorded Treatment (%)",
     x = NULL,
     y = NULL
   ) +
@@ -529,11 +529,6 @@ sample_count_top <- sample_count_by_group %>%
     SAMPLE = factor(
       SAMPLE,
       levels = top_samples
-    ),
-    label = ifelse(
-      count >= 10000,
-      scales::comma(count),
-      ""
     )
   )
 
@@ -551,16 +546,11 @@ p_fig1C <- sample_count_top %>%
     width = 0.96,
     height = 0.96
   ) +
-  geom_text(
-    aes(label = label),
-    size = 3.5,
-    fontface = "bold",
-    color = "grey10"
-  ) +
   scale_fill_gradientn(
     colors = c("#2166AC", "#67A9CF", "#D1E5F0", "#FFFFBF", "#FDAE61", "#D73027"),
     name = "Records",
     trans = "log10",
+    limits = c(1, 100000),
     breaks = c(1, 10, 100, 1000, 10000, 100000),
     labels = scales::comma
   ) +
