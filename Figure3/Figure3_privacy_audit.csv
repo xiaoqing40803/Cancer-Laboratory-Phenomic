@@ -1,6 +1,0 @@
-dataset,n_rows,n_cols,flagged_columns,privacy_audit_pass
-density,60,4,,TRUE
-domain_coverage,180,6,,TRUE
-sampling_sensitivity,173,10,,TRUE
-treatment_domain,96,6,,TRUE
-treatment_adjusted_effects,178,8,,TRUE
