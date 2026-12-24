@@ -1,7 +1,0 @@
-Score_label,Treatment,Interaction_P
-Core vulnerability,Chemotherapy,0.051333650234645825
-Core vulnerability,Immunotherapy,0.9139599567066081
-Core vulnerability,Radiotherapy,0.3788606251849217
-Extended vulnerability,Chemotherapy,0.013653746962222999
-Extended vulnerability,Immunotherapy,0.3997393709900317
-Extended vulnerability,Radiotherapy,0.3152801487611765

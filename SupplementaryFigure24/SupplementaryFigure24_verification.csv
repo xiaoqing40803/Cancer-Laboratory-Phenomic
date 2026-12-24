@@ -1,8 +1,0 @@
-item,verification_value
-n_complete_case_benchmark_rows,15
-n_nested_benchmark_rows,6
-n_individual_benchmark_rows,9
-n_treatment_subgroup_rows,12
-n_treatment_interaction_rows,6
-n_early_death_rows,8
-n_diagnostics_rows,16
