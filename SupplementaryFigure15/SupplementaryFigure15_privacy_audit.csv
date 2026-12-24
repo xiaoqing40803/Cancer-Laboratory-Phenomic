@@ -1,8 +1,0 @@
-dataset,n_rows,n_cols,raw_flagged_columns,non_allowlisted_flagged_columns,privacy_audit_pass
-followup_histogram_bins,35,5,,,TRUE
-followup_summary,1,7,,,TRUE
-event_cancer_summary,15,6,,,TRUE
-event_cancer_rect,30,11,,,TRUE
-event_cancer_segment_label,30,7,,,TRUE
-event_cancer_total_label,15,7,,,TRUE
-covariate_missingness,10,5,,,TRUE
