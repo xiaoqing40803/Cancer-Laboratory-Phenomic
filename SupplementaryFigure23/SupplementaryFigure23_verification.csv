@@ -1,7 +1,0 @@
-item,verification_value
-n_loo_rows,30
-n_absolute_risk_rows,27
-n_sparse_hr_rows,4
-n_sparse_km_curve_rows,525
-n_sparse_risk_rows,18
-sparse_logrank_p,0.006121086597895865
