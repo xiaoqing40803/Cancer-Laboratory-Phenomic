@@ -1,8 +1,0 @@
-Primary_cancer_group,N_patients,N_events,N_censored,Event_rate
-Pancreatic,37,18,19,0.4864864864864865
-Sarcoma/Bone,35,17,18,0.4857142857142857
-Gynecologic,32,19,13,0.59375
-Breast,20,10,10,0.5
-CNS,13,6,7,0.46153846153846156
-Thoracic non-lung,13,7,6,0.5384615384615384
-Hematologic,9,5,4,0.5555555555555556

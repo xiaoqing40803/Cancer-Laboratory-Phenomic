@@ -1,6 +1,0 @@
-Model_id,Panel_title,Model_label
-A,A  Unadjusted model,Unadjusted
-B,B  Age/sex-adjusted model,Age + sex
-C,C  Age/sex/cancer-adjusted model,Age + sex + cancer
-D,D  Fully adjusted model with treatment,Age + sex + cancer + treatment
-E,E  Excluding small cancer groups,Fully adjusted; excluding small cancer groups
