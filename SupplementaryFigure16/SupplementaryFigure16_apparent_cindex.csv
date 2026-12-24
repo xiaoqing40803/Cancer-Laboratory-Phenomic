@@ -1,5 +1,0 @@
-Model,C_index,N_model,Events_model,C_label
-Clinical,0.6342256442990505,1033,586,0.634
-Clinical + core,0.6439806831001719,998,562,0.644
-Clinical + extended,0.6540329326476237,897,497,0.654
-Clinical + domains,0.6655965872366096,372,209,0.666
