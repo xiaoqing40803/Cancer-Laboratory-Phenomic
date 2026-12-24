@@ -1,7 +1,0 @@
-Model,Temporal_split,N,Events,C_index
-Clinical,Development: 2020-2023,704,516,0.6217673465404508
-Clinical + Core,Development: 2020-2023,679,493,0.63391766357334145
-Clinical + Extended,Development: 2020-2023,610,437,0.6304832891659239
-Clinical,Validation: 2024-2026,329,70,0.6533486267762697
-Clinical + Core,Validation: 2024-2026,319,69,0.6805768845563197
-Clinical + Extended,Validation: 2024-2026,287,60,0.7088704857850252
