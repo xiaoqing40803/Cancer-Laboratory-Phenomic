@@ -1,3 +1,0 @@
-Contrast,hazard_ratio,conf_low,conf_high,p_value,N_model,Events_model,Model_status,HR_label,P_label,Text_label
-Worsening vs non-worsening,1.2459039603015707,0.9545168687413981,1.6262433165187857,0.10577037555698929,448,247,Estimated,1.25 (0.95-1.63),P=0.106,"1.25 (0.95-1.63)
-P=0.106"
