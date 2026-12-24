@@ -1,3 +1,0 @@
-Variable,Label,N,Events,hazard_ratio,conf_low,conf_high,p_value
-std_Core_residual_after_indices,Core residual,821,445,1.0700677042497295,0.9723660250150581,1.1775862815245464,0.16565093340388443
-std_Extended_residual_after_indices,Extended residual,821,445,1.0993782102676124,0.9971302493243823,1.2121109053006285,0.05713678403252949
