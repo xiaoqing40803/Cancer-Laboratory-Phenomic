@@ -1,9 +1,0 @@
-item,value
-n_marker_dictionary_rows,40
-n_domain_summary_rows,12
-n_tile_data_rows,40
-n_unique_markers,40
-n_unique_domains,12
-total_records_domain_summary,298372
-total_patient_marker_pairs_domain_summary,39204
-max_patient_coverage_percent,98.86578449905483
